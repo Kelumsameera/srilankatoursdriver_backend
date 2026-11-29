@@ -554,6 +554,7 @@ export const HOME_SECTIONS: SectionSeed[] = [
 
 export const SYSTEM_PAGES: { slug: string; title: string; subtitle: string; sections?: SectionSeed[] }[] = [
   { slug: "home", title: "Sri Lanka Tours Driver", subtitle: "Private chauffeur-guided tours across Sri Lanka", sections: HOME_SECTIONS },
+  { slug: "about", title: "About Us", subtitle: "Private chauffeur-guided tours and personalized travel experiences across Sri Lanka." },
   {
     slug: "tours",
     title: "Sri Lanka Tours",
@@ -570,6 +571,7 @@ export const SYSTEM_PAGES: { slug: string; title: string; subtitle: string; sect
   },
   { slug: "destinations", title: "Destinations", subtitle: "Explore Sri Lanka's most beautiful places." },
   { slug: "excursions", title: "Excursions", subtitle: "Day trips and experiences across the island." },
+  { slug: "offers", title: "Special Offers", subtitle: "Exclusive seasonal packages, early-bird deals and private tour discounts." },
   { slug: "vehicles", title: "Our Vehicles", subtitle: "Comfortable, air-conditioned vehicles for every group size." },
   {
     slug: "tailor-made-tours",

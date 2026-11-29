@@ -31,9 +31,9 @@ export async function purgeCmsContent(module: CmsModule, id: string) {
   const doc = await model.findOne({ _id: id, deletedAt: { $ne: null } }).lean();
   if (!doc) throw ApiError.notFound("Trashed content not found");
   if (module === "pages") await PageSection.deleteMany({ page: id });
-  else await RESOURCES[module].onDelete?.(id);
+  else await (RESOURCES as Record<string, any>)[module]?.onDelete?.(id);
   const { deleteTranslationsFor } = await import("../../services/translation/translation.service.js");
-  const type = module === "pages" ? "page" : RESOURCES[module].translatable;
+  const type = module === "pages" ? "page" : (RESOURCES as Record<string, any>)[module]?.translatable;
   if (type) await deleteTranslationsFor(type, id);
   await model.deleteOne({ _id: id, deletedAt: { $ne: null } });
   await ContentRevision.deleteMany({ module, record: id });

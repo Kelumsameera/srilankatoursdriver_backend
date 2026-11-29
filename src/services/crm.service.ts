@@ -345,7 +345,7 @@ export async function updateCrm(kind: CrmKind, id: string, patch: AnyRecord, use
     if (patch.tour && !await Tour.exists({ _id: patch.tour })) throw ApiError.badRequest("Tour not found");
     if (["driver", "dispatchVehicle", "startDate", "endDate", "status"].some(key => key in patch)) {
       const conflicts = await dispatchConflicts(id, { ...doc.toObject(), ...patch });
-      if (conflicts.length && patch.dispatchOverride !== true) throw ApiError.conflict(`Dispatch override confirmation required: overlaps ${conflicts.map(row => row.reference).join(", ")}`);
+      if (conflicts.length && patch.dispatchOverride !== true) throw ApiError.conflict(`Dispatch override confirmation required: overlaps ${conflicts.map((row: any) => row.reference).filter(Boolean).join(", ")}`);
     }
   }
   delete patch.dispatchOverride;

@@ -31,11 +31,11 @@ export async function validatePublication(data: Row) {
 export async function recordRevision(modelName: string, snapshot: Row, author?: string, reason = "Saved") {
   const module = cmsModule(modelName);
   if (!module) return;
-  await ContentRevision.create({ module, record: snapshot._id, version: snapshot.contentVersion ?? 0, snapshot, author, reason });
-  const old = await ContentRevision.find({ module, record: snapshot._id }).sort({ version: -1 }).skip(20).select("_id").lean();
-  if (old.length) await ContentRevision.deleteMany({ _id: { $in: old.map(row => row._id) } });
+  await ContentRevision.create({ module, record: snapshot._id as any, version: Number(snapshot.contentVersion) || 0, snapshot, author: author as any, reason });
+  const old = await ContentRevision.find({ module, record: snapshot._id as any }).sort({ version: -1 }).skip(20).select("_id").lean();
+  if (old.length) await ContentRevision.deleteMany({ _id: { $in: old.map((row: any) => row._id) } });
 }
-export async function softDelete(model: Model<unknown>, id: string) {
+export async function softDelete(model: Model<any>, id: string) {
   const doc = await model.findOne({ _id: id, deletedAt: null });
   if (!doc) throw ApiError.notFound("Content not found");
   if (doc.get("isSystem")) throw ApiError.badRequest("System pages cannot be trashed");
