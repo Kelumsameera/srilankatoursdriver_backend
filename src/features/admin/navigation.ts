@@ -9,6 +9,7 @@ import {
   Globe2,
   Image as ImageIcon,
   LayoutDashboard,
+  Mail,
   Map,
   MapPin,
   MessageSquare,
@@ -52,6 +53,29 @@ export const ADMIN_NAV: NavGroup[] = [
   { section: "Bookings & Enquiries", label: "Contact Messages", icon: MessageSquare, href: "/admin/messages", perm: "contacts:read" },
   { section: "Bookings & Enquiries", label: "Customers", icon: UserRound, href: "/admin/customers", perm: "customers:read" },
   { section: "Bookings & Enquiries", label: "AI Chats", icon: Bot, href: "/admin/chats", perm: "bookings:read" },
+
+  // EMAIL MANAGEMENT
+  {
+    section: "Email",
+    label: "Email Management",
+    icon: Mail,
+    href: "/admin/email",
+    perm: "contacts:read",
+    children: [
+      { label: "Inbox", href: "/admin/email?folder=INBOX", perm: "contacts:read" },
+      { label: "Sent", href: "/admin/email?folder=SENT", perm: "contacts:read" },
+      { label: "Drafts", href: "/admin/email?folder=DRAFT", perm: "contacts:read" },
+      { label: "Starred", href: "/admin/email?folder=STARRED", perm: "contacts:read" },
+      { label: "Archive", href: "/admin/email?folder=ARCHIVE", perm: "contacts:read" },
+      { label: "Spam", href: "/admin/email?folder=SPAM", perm: "contacts:read" },
+      { label: "Trash", href: "/admin/email?folder=TRASH", perm: "contacts:read" },
+      { label: "All Mail", href: "/admin/email?folder=ALL", perm: "contacts:read" },
+      { label: "Custom folders and labels", href: "/admin/email", perm: "contacts:read" },
+      { label: "Email Templates", href: "/admin/email/templates", perm: "contacts:read" },
+      { label: "Email Signatures", href: "/admin/email/signatures", perm: "contacts:read" },
+      { label: "Email Settings", href: "/admin/email/settings", perm: "contacts:update" },
+    ],
+  },
 
   // CONTENT
   {
