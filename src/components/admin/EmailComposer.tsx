@@ -126,7 +126,7 @@ export function EmailComposer({
     setSending(true);
     try {
       const form = new FormData();
-      form.set("from", JSON.stringify({ address: fromAddress, name: account?.displayName ?? "" }));
+      form.set("from", fromAddress);
       form.set("to", to);
       form.set("cc", cc);
       form.set("bcc", bcc);
