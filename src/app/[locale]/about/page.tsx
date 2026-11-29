@@ -64,7 +64,7 @@ export default async function AboutPage({ params }: Props) {
       {data && hasActiveHero(data.sections) ? (
         <PageRenderer sections={data.sections} settings={settings} part="hero" />
       ) : (
-        <PageHero title={page?.title || t("title")} subtitle={page?.subtitle || t("desc1")} image={storyImage} />
+        <PageHero title={page?.title || t("title")} subtitle={page?.subtitle || t("desc1")} image={storyImage} banner="default" videos={page?.heroVideos} />
       )}
 
       <section className="bg-surface py-20 sm:py-28">

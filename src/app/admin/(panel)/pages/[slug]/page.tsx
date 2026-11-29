@@ -94,7 +94,7 @@ export default function PageEditor({ params }: { params: Promise<{ slug: string 
     }
   };
 
-  const publicUrl = page.slug === "home" ? "/en" : ["tours", "destinations", "excursions", "vehicles", "tailor-made-tours", "gallery", "blog", "reviews", "contact", "booking", "faqs"].includes(page.slug) || !page.isSystem ? `/en/${page.slug}` : null;
+  const publicUrl = page.slug === "home" ? "/en" : ["tours", "destinations", "excursions", "vehicles", "tailor-made-tours", "gallery", "blog", "reviews", "contact", "booking", "faqs", "offers"].includes(page.slug) || !page.isSystem ? `/en/${page.slug}` : null;
 
   return (
     <div className="space-y-6">

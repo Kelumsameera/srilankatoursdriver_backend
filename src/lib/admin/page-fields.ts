@@ -290,9 +290,9 @@ export const pageForm: FormSection[] = [
   },
 ];
 
-/** Page form for one page: the tours page also gets its list of header videos that take turns. */
+/** Page form for one page: pages get a list of rotating header videos (except homepage which uses Hero Media slides). */
 export function pageFormFor(slug: string): FormSection[] {
-  if (slug !== "tours") return pageForm;
+  if (slug === "home") return pageForm;
   const [header, ...rest] = pageForm;
   const videos: FieldDef = {
     name: "heroVideos",
@@ -301,7 +301,7 @@ export function pageFormFor(slug: string): FormSection[] {
     accept: "video",
     folder: "pages",
     span: 2,
-    hint: "they take turns like the homepage hero (up to 8); a selected tour category still shows its own video",
+    hint: "Upload or select multiple videos to rotate in the page hero. If empty, bundled default videos will play.",
   };
   return [{ ...header, fields: [...header.fields.slice(0, 3), videos, ...header.fields.slice(3)] }, ...rest];
 }

@@ -30,7 +30,7 @@ export default async function ReviewsPage({ params, searchParams }: Props) {
   ]);
   return (
     <>
-      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} />}
+      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} videos={data?.page.heroVideos} />}
       <section className="py-14 sm:py-20">
         <div className="container-page">
           {list?.items.length ? (

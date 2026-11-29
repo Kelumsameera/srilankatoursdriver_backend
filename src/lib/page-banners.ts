@@ -57,6 +57,14 @@ const banners = {
     focus: "45% 60%",
     credit: { author: "dronepicr", ...BY2, source: commons("Mirissa_beach_aerial_(29448581263).jpg") },
   },
+  offers: {
+    src: "/images/banners/tours-banner.webp",
+    alt: "Scenic hill country and coastline tours in Sri Lanka",
+    width: 1752,
+    height: 1168,
+    focus: "62% 50%",
+    credit: { author: "Tuderna", ...BY3, source: commons("Demodara_Nine_Arch_Bridge_-_panoramio.jpg") },
+  },
   excursions: {
     src: "/images/editorial/excursions/kandy-v2.webp",
     alt: "AI-generated illustrative view of the Temple of the Sacred Tooth Relic beside Kandy Lake",

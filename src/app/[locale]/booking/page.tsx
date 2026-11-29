@@ -33,7 +33,7 @@ export default async function BookingPage({ params, searchParams }: Props) {
 
   return (
     <>
-      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} />}
+      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} videos={data?.page.heroVideos} />}
       <section className="py-14 sm:py-20">
         <div className="container-page grid grid-cols-1 gap-10 lg:grid-cols-[1fr_340px]">
           <BookingForm

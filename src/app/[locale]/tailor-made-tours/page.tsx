@@ -21,7 +21,7 @@ export default async function TailorMadePage({ params }: Props) {
   const [data, settings] = await Promise.all([getPage("tailor-made-tours", locale), getSiteSettings(locale)]);
   return (
     <>
-      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} banner="tailor-made-tours" />}
+      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} banner="tailor-made-tours" videos={data?.page.heroVideos} />}
       <section className="py-14 sm:py-20">
         <div className="container-page max-w-5xl">
           {data?.page.content && <Markdown content={data.page.content} className="mb-10" />}

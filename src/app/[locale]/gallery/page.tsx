@@ -31,7 +31,7 @@ export default async function GalleryPage({ params, searchParams }: Props) {
   ]);
   return (
     <>
-      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} banner="gallery" />}
+      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data?.page.title ?? ""} subtitle={data?.page.subtitle} image={data?.page.heroImage} banner="gallery" videos={data?.page.heroVideos} />}
       <section className="py-14 sm:py-20">
         <div className="container-page">
           <CategoryFilter basePath="/gallery" categories={categories ?? []} active={category} />

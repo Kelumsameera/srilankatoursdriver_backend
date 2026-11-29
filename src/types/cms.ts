@@ -473,7 +473,7 @@ export interface CmsPage {
   title: string;
   subtitle?: string;
   heroImage?: MediaAsset | null;
-  /** Tours page: header videos that take turns. */
+  /** Page-header videos; tours takes turns, destinations/excursions use the first video. */
   heroVideos?: MediaAsset[];
   content?: string;
   seo?: Seo;

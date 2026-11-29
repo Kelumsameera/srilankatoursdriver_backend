@@ -15,7 +15,7 @@ export function generateStaticParams() {
 }
 
 // System pages have their own routes; only custom CMS pages (privacy-policy, about-us …) render here.
-const SYSTEM = new Set(["home", "about", "tours", "destinations", "excursions", "vehicles", "tailor-made-tours", "gallery", "blog", "reviews", "contact", "booking", "faqs"]);
+const SYSTEM = new Set(["home", "about", "tours", "destinations", "excursions", "vehicles", "tailor-made-tours", "gallery", "blog", "reviews", "contact", "booking", "faqs", "offers"]);
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
@@ -33,7 +33,7 @@ export default async function CmsPage({ params }: Props) {
   if (!data) notFound();
   return (
     <>
-      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data.page.title} subtitle={data.page.subtitle} image={data.page.heroImage} />}
+      {data && hasActiveHero(data.sections) ? <PageRenderer sections={data.sections} settings={settings} part="hero" /> : <PageHero title={data.page.title} subtitle={data.page.subtitle} image={data.page.heroImage} videos={data.page.heroVideos} />}
       {data.page.content && (
         <section className="py-14 sm:py-20">
           <div className="container-page max-w-3xl">

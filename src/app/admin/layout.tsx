@@ -8,7 +8,7 @@ import "./admin.css";
 export const metadata: Metadata = {
   title: { default: "Admin", template: "%s · Admin" },
   robots: { index: false, follow: false },
-  icons: { icon: "/favicon-fallback.svg" },
+  icons: { icon: "/favicon.ico" },
 };
 
 export default async function AdminRootLayout({ children }: { children: ReactNode }) {
