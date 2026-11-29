@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+// eslint-disable-next-line @typescript-eslint/no-deprecated
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { MapPin, Navigation } from "lucide-react";
 import { getDetail, getPage, getSiteSettings } from "@/lib/api/server";
@@ -50,9 +51,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // This is a server component (no "use client"): the excursion is fetched on the server,
 // so Google sees the full description in the HTML.
-export default async function ExcursionDetailPage({ params }: Props) {
+export default async function ExcursionDetailPage({ params }: Readonly<Props>) {
   const { locale, slug } = await params;
   // Tells next-intl which language this page is rendered in
+  // eslint-disable-next-line @typescript-eslint/no-deprecated
   setRequestLocale(locale);
 
   const [data, listingPage, settings, t, tCommon, tTour, tDestination] = await Promise.all([
@@ -71,6 +73,8 @@ export default async function ExcursionDetailPage({ params }: Props) {
   const excursion = data.item;
   const heroImage = heroImageFor(excursion);
   const whatsappMessage = `${settings?.whatsappMessage ?? ""} ${excursion.title}`.trim();
+  // Destructure to PascalCase so JSX linters treat it as a valid component name
+  const { whatsapp: WhatsAppIcon } = SocialIcons;
   // Our own Sri Lanka map with a pin (Admin → Excursions → Map location); hidden when there is no pin
   const placeName = excursion.location || excursion.title;
   const hasPin = !!destinationMarker(excursion.coordinates);
@@ -134,7 +138,7 @@ export default async function ExcursionDetailPage({ params }: Props) {
               </ButtonLink>
               {settings?.whatsapp && (
                 <a href={whatsappLink(settings.whatsapp, whatsappMessage)} target="_blank" rel="noopener noreferrer" className={buttonClass("whatsapp", "lg", "w-full")}>
-                  <SocialIcons.whatsapp className="h-5 w-5" /> {tCommon("chatOnWhatsapp")}
+                  <WhatsAppIcon className="h-5 w-5" /> {tCommon("chatOnWhatsapp")}
                 </a>
               )}
             </div>

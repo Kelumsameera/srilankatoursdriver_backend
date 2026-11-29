@@ -69,10 +69,20 @@ export default async function ExcursionsPage({ params, searchParams }: Props) {
     getTranslations("common"),
   ]);
 
+  const heroVideos: { url: string; resourceType: "video" }[] =
+    (pageData?.page.heroVideos ?? []).filter((v): v is { url: string; resourceType: "video" } => Boolean(v?.url) && v?.resourceType === "video").length > 0
+      ? (pageData!.page.heroVideos!.filter((v): v is { url: string; resourceType: "video" } => Boolean(v?.url) && v?.resourceType === "video"))
+      : [
+          { url: "/videos/tours/mirissa.mp4", resourceType: "video" },
+          { url: "/videos/tours/ella.mp4", resourceType: "video" },
+          { url: "/videos/tours/sigiriya.mp4", resourceType: "video" },
+          { url: "/videos/tours/sri-lanka-fishing.mp4", resourceType: "video" },
+        ];
+
   return (
     <>
       {/* HERO */}
-      {pageData && hasActiveHero(pageData.sections) ? <PageRenderer sections={pageData.sections} settings={settings} part="hero" /> : <PageHero title={pageData?.page.title ?? ""} subtitle={pageData?.page.subtitle} image={pageData?.page.heroImage} banner="excursions" />}
+      {pageData && hasActiveHero(pageData.sections) ? <PageRenderer sections={pageData.sections} settings={settings} part="hero" /> : <PageHero title={pageData?.page.title ?? ""} subtitle={pageData?.page.subtitle} image={pageData?.page.heroImage} banner="excursions" videos={heroVideos} />}
 
       {/* EXCURSION LIST: location chips, cards, pages */}
       <section className="py-section">
