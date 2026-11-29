@@ -79,9 +79,15 @@ export function BookingForm({ tours, excursions, vehicles, initial }: Props) {
   const lengths = priced ? tours.filter((x) => x.family === priced.family && x.groupPrices?.length && x.days).sort((a, b) => a.days! - b.days!) : [];
   const count = (n: number | undefined) => (typeof n === "number" && Number.isFinite(n) ? n : 0);
   const persons = count(adults) + count(children);
-  const priceRow = groupPriceFor(priced?.groupPrices, persons);
+  const pricingVehicle = useWatch({ control, name: "pricingVehicle" });
+  const pricingVehicles = [...new Set((priced?.groupPrices ?? []).filter((row) => row.persons === persons && row.vehicle).map((row) => row.vehicle!))];
+  const priceRow = groupPriceFor(priced?.groupPrices, persons, pricingVehicle);
   const maxPersons = maxGroupSize(priced?.groupPrices);
   const money = (amount: number) => formatPrice(amount, priced?.currency ?? "USD", locale);
+
+  useEffect(() => {
+    setValue("pricingVehicle", "");
+  }, [tourId, persons, setValue]);
 
   // Fill the end date from the start date and the tour's length
   useEffect(() => {
@@ -213,6 +219,14 @@ export function BookingForm({ tours, excursions, vehicles, initial }: Props) {
           ))}
         </fieldset>
       )}
+      {pricingVehicles.length > 0 && (
+        <Field label={t("vehicle")} htmlFor="pricingVehicle" className="sm:col-span-2" error={e.pricingVehicle?.message}>
+          <Select id="pricingVehicle" {...register("pricingVehicle")}>
+            <option value="">{t("select")}</option>
+            {pricingVehicles.map((vehicle) => <option key={vehicle} value={vehicle}>{vehicle}</option>)}
+          </Select>
+        </Field>
+      )}
       {priced && persons >= 1 && (
         <div className="rounded-2xl border border-gold-400/40 bg-sand-50 p-5 sm:col-span-2" aria-live="polite" data-testid="booking-price">
           {priceRow ? (
@@ -227,7 +241,7 @@ export function BookingForm({ tours, excursions, vehicles, initial }: Props) {
               <p className="mt-3 text-xs text-muted">{t("estimateNote")}</p>
             </>
           ) : (
-            <p className="text-sm text-ink">{t("largeGroup", { max: maxPersons })}</p>
+            <p className="text-sm text-ink">{persons > maxPersons ? t("largeGroup", { max: maxPersons }) : tc("priceOnRequest")}</p>
           )}
         </div>
       )}

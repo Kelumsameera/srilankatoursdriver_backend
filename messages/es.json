@@ -206,7 +206,7 @@
     "next": "Siguiente",
     "listEyebrow": "Descubra Sri Lanka",
     "listIntro": "De ciudades sagradas y tierras de té entre la niebla a parques nacionales salvajes y playas con palmeras: elija los lugares que desea ver y diseñaremos el viaje a su alrededor.",
-    "filterLabel": "Filtrar destinos por categoría",
+    "filterLabel": "Filtrar destinos por ubicación",
     "allCategories": "Todos",
     "resultsCount": "{count, plural, one {# destino} other {# destinos}}",
     "noMatches": "Ningún destino coincide con este filtro."
@@ -375,7 +375,9 @@
     },
     "transportMethods": {
       "driver": "Solo conductor y vehículo",
-      "driverGuide": "Conductor, Vehículo con Guía"
+      "driverGuide": "Conductor, Vehículo con Guía",
+      "driverAccommodation": "Conductor, vehículo y alojamiento",
+      "driverGuideAccommodation": "Conductor, vehículo, guía y alojamiento"
     },
     "holidayTypes": {
       "nature": "Naturaleza, vida salvaje y safari",
@@ -403,7 +405,9 @@
     },
     "extraServices": {
       "trainTickets": "Billetes de tren",
-      "entranceTickets": "Boletos de entrada y actividades",
+      "entranceTickets": "Todas las entradas",
+      "jeepSafari": "Safari en jeep",
+      "boatSafari": "Safari en barco",
       "airportTransfer": "Traslado al aeropuerto"
     }
   },
@@ -461,9 +465,9 @@
     "banner": "Modo vista previa: las secciones desactivadas son visibles. Esta página no es pública."
   },
   "about": {
-    "teamLabel": "Our team",
-    "teamTitle": "Meet the people behind your journey",
-    "teamLanguages": "Speaks",
+    "teamLabel": "Nuestro equipo",
+    "teamTitle": "Conoce a las personas que hacen posible tu viaje",
+    "teamLanguages": "Habla",
     "title": "Sobre Sri Lanka Tours Driver",
     "awardsTitle": "Reconocidos por quienes viajan",
     "awardsSubtitle": "Nos enorgullece recibir los premios Travelers’ Choice de Tripadvisor, que celebran los viajes inolvidables de nuestros huéspedes.",

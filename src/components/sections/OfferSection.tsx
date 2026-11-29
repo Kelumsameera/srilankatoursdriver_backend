@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Check, Star } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { reveal } from "@/lib/reveal";
 import { Buttons, type SectionProps } from "./sectionParts";
 
 // "offer" section: a package card with what's included, bonuses (items with the "star" icon) and the price
@@ -21,16 +22,16 @@ export async function OfferSection({ section, ctx }: SectionProps) {
               {section.badge}
             </p>
           )}
-          {section.title && <h3 className="mb-6 text-center text-3xl max-sm:mb-3 max-sm:text-2xl text-heading lg:text-start lg:text-5xl">{section.title}</h3>}
-          {section.subtitle && <p className="mb-12 max-w-2xl text-center text-lead leading-relaxed text-muted max-sm:mb-5 max-sm:text-sm max-sm:leading-6 lg:text-start">{section.subtitle}</p>}
+          {section.title && <h3 className="mb-6 text-center text-3xl max-sm:mb-3 max-sm:text-2xl text-heading lg:text-start lg:text-5xl" {...reveal("mask", { baseDelay: 60 })}>{section.title}</h3>}
+          {section.subtitle && <p className="mb-12 max-w-2xl text-center text-lead leading-relaxed text-muted max-sm:mb-5 max-sm:text-sm max-sm:leading-6 lg:text-start" {...reveal("fade", { baseDelay: 140 })}>{section.subtitle}</p>}
           <div className="grid grid-cols-1 gap-12 max-sm:gap-5 lg:grid-cols-2 lg:gap-16">
             {/* INCLUDED */}
             {included.length > 0 && (
               <div>
-                <h4 className="mb-6 font-sans text-h3 font-semibold text-heading max-sm:mb-3 max-sm:text-base">{tOffer("included")}</h4>
+                <h4 className="mb-6 font-sans text-h3 font-semibold text-heading max-sm:mb-3 max-sm:text-base" {...reveal("fade")}>{tOffer("included")}</h4>
                 <ul className="space-y-4 max-sm:space-y-2">
                   {included.map((it, i) => (
-                    <li key={`${it.title}-${i}`} className="flex items-center gap-3 text-ink max-sm:items-start max-sm:gap-2 max-sm:text-sm max-sm:leading-5">
+                    <li key={`${it.title}-${i}`} className="flex items-center gap-3 text-ink max-sm:items-start max-sm:gap-2 max-sm:text-sm max-sm:leading-5" {...reveal("rise", { index: i, perRow: 1, step: 55, baseDelay: 80 })}>
                       <Check className="h-5 w-5 shrink-0 max-sm:mt-0.5 max-sm:h-4 max-sm:w-4 text-forest-600" aria-hidden /> {it.title}
                     </li>
                   ))}
@@ -42,10 +43,10 @@ export async function OfferSection({ section, ctx }: SectionProps) {
             <div>
               {bonuses.length > 0 && (
                 <>
-                  <h4 className="mb-6 font-sans text-h3 font-semibold text-heading max-sm:mb-3 max-sm:text-base">{tOffer("bonuses")}</h4>
+                  <h4 className="mb-6 font-sans text-h3 font-semibold text-heading max-sm:mb-3 max-sm:text-base" {...reveal("fade")}>{tOffer("bonuses")}</h4>
                   <ul className="space-y-4 max-sm:space-y-2">
                     {bonuses.map((it, i) => (
-                      <li key={`${it.title}-${i}`} className="flex items-center gap-3 text-ink max-sm:items-start max-sm:gap-2 max-sm:text-sm max-sm:leading-5">
+                      <li key={`${it.title}-${i}`} className="flex items-center gap-3 text-ink max-sm:items-start max-sm:gap-2 max-sm:text-sm max-sm:leading-5" {...reveal("rise", { index: i, perRow: 1, step: 55, baseDelay: 80 })}>
                         <Star className="h-5 w-5 shrink-0 max-sm:mt-0.5 max-sm:h-4 max-sm:w-4 fill-gold-500 text-gold-500" aria-hidden /> {it.title}
                       </li>
                     ))}

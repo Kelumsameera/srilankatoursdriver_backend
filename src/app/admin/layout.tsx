@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { AdminProviders } from "@/components/admin/AdminProviders";
 import { getAdminLocale } from "@/lib/admin/locale";
 import { ADMIN_THEME_SCRIPT } from "@/features/admin/theme";
+import "./admin.css";
 
 export const metadata: Metadata = {
   title: { default: "Admin", template: "%s · Admin" },

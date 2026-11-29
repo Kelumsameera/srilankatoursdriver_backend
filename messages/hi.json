@@ -206,7 +206,7 @@
     "next": "अगला",
     "listEyebrow": "श्रीलंका खोजें",
     "listIntro": "पवित्र नगरों और धुंध भरे चाय बागानों से लेकर वन्य राष्ट्रीय उद्यानों और ताड़ से घिरे समुद्र तटों तक – जो जगहें आप देखना चाहते हैं उन्हें चुनें, हम उनके इर्द-गिर्द यात्रा बनाएँगे।",
-    "filterLabel": "श्रेणी के अनुसार गंतव्य फ़िल्टर करें",
+    "filterLabel": "स्थान के अनुसार गंतव्य फ़िल्टर करें",
     "allCategories": "सभी",
     "resultsCount": "{count, plural, one {# गंतव्य} other {# गंतव्य}}",
     "noMatches": "इस फ़िल्टर से कोई गंतव्य मेल नहीं खाता।"
@@ -375,7 +375,9 @@
     },
     "transportMethods": {
       "driver": "केवल ड्राइवर और वाहन",
-      "driverGuide": "ड्राइवर, गाइड के साथ वाहन"
+      "driverGuide": "ड्राइवर, गाइड के साथ वाहन",
+      "driverAccommodation": "ड्राइवर, वाहन और आवास",
+      "driverGuideAccommodation": "ड्राइवर, वाहन, गाइड और आवास"
     },
     "holidayTypes": {
       "nature": "प्रकृति, वन्य जीवन और सफारी",
@@ -403,7 +405,9 @@
     },
     "extraServices": {
       "trainTickets": "रेल टिकट",
-      "entranceTickets": "प्रवेश एवं गतिविधि टिकट",
+      "entranceTickets": "सभी प्रवेश टिकट",
+      "jeepSafari": "जीप सफारी",
+      "boatSafari": "बोट सफारी",
       "airportTransfer": "हवाई अड्डा स्थानांतरण"
     }
   },
@@ -461,9 +465,9 @@
     "banner": "पूर्वावलोकन मोड – निष्क्रिय अनुभाग दिखाई दे रहे हैं। यह पृष्ठ सार्वजनिक नहीं है।"
   },
   "about": {
-    "teamLabel": "Our team",
-    "teamTitle": "Meet the people behind your journey",
-    "teamLanguages": "Speaks",
+    "teamLabel": "हमारी टीम",
+    "teamTitle": "आपकी यात्रा को साकार करने वाले लोगों से मिलें",
+    "teamLanguages": "बोली जाने वाली भाषाएँ",
     "title": "श्रीलंका टूर्स ड्राइवर के बारे में",
     "awardsTitle": "यात्रियों की पसंद से सम्मानित",
     "awardsSubtitle": "हमें Tripadvisor Travelers’ Choice पुरस्कार मिलने पर गर्व है—यह हमारे मेहमानों की यादगार यात्राओं का सम्मान है।",

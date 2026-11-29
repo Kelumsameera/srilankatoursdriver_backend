@@ -140,7 +140,7 @@ export function CrmDetail({ id, endpoint, listHref, listLabel, permission, statu
                   <Select id="crm-status" value={r.status} onChange={(e) => patch({ status: e.target.value }, `Status → ${e.target.value}`)} disabled={busy} data-testid="crm-status">
                     {statuses.map((s) => (
                       <option key={s} value={s}>
-                        {s}
+                        {s === "pending" ? "Pending (legacy)" : s.replaceAll("_", " ")}
                       </option>
                     ))}
                   </Select>

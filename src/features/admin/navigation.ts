@@ -46,6 +46,8 @@ export const ADMIN_NAV: NavGroup[] = [
 
   // BOOKINGS & ENQUIRIES (the status tabs are on each list page)
   { section: "Bookings & Enquiries", label: "Bookings", icon: CalendarCheck, href: "/admin/bookings", perm: "bookings:read" },
+  { section: "Bookings & Enquiries", label: "Trip Calendar", icon: CalendarCheck, href: "/admin/calendar", perm: "bookings:read" },
+  { section: "Bookings & Enquiries", label: "Drivers", icon: Users, href: "/admin/content/drivers", perm: "bookings:read" },
   { section: "Bookings & Enquiries", label: "Tailor-Made Enquiries", icon: Wand2, href: "/admin/tailor-made", perm: "enquiries:read" },
   { section: "Bookings & Enquiries", label: "Contact Messages", icon: MessageSquare, href: "/admin/messages", perm: "contacts:read" },
   { section: "Bookings & Enquiries", label: "Customers", icon: UserRound, href: "/admin/customers", perm: "customers:read" },
@@ -58,6 +60,7 @@ export const ADMIN_NAV: NavGroup[] = [
     icon: Map,
     children: [
       { label: "All Tours", href: "/admin/content/tours", perm: "tours:read" },
+      { label: "Tour Pricing", href: "/admin/tour-pricing", perm: "tours:read" },
       { label: "Add Tour", href: "/admin/content/tours/new", perm: "tours:create" },
       { label: "Categories", href: "/admin/content/tour-categories", perm: "categories:read" },
       { label: "Itineraries", href: "/admin/itineraries", perm: "tours:read" },

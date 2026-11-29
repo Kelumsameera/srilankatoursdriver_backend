@@ -80,6 +80,37 @@ export function CategoryFilter({ basePath, categories, active, query = {}, class
   );
 }
 
+/** Location filter chips for the excursions page (links, so they work without JS and are crawlable). */
+export function LocationFilter({ basePath, locations, active, query = {}, className, inline }: { basePath: string; locations: string[]; active?: string; query?: Record<string, string | undefined>; className?: string; inline?: boolean }) {
+  const t = useTranslations("common");
+  if (!locations.length) return null;
+  return (
+    <>
+      <form method="get" className="mb-6 sm:hidden">
+        {Object.entries(query).map(([key, value]) => value ? <input key={key} type="hidden" name={key} value={value} /> : null)}
+        <label htmlFor="excursion-location-filter" className="sr-only">Filter by location</label>
+        <select
+          id="excursion-location-filter"
+          name="location"
+          defaultValue={active ?? ""}
+          className="w-full rounded-xl border border-sand-200 bg-surface px-4 py-3 text-sm font-semibold text-brand shadow-card outline-none focus:border-brand"
+        >
+          <option value="">{t("all")}</option>
+          {locations.map((location) => <option key={location} value={location}>{location}</option>)}
+        </select>
+      </form>
+      <div className="hidden sm:block">
+        <ChipRow label="Filter" className={className} inline={inline}>
+          <FilterChip href={listHref(basePath, query)} label={t("all")} selected={!active} />
+          {locations.map((location) => (
+            <FilterChip key={location} href={listHref(basePath, { location, ...query })} label={location} selected={active === location} />
+          ))}
+        </ChipRow>
+      </div>
+    </>
+  );
+}
+
 /** ?days= values of the tour length chips – must match `days` in backend/src/validations/public.ts. */
 export const TOUR_DAY_OPTIONS = ["5", "8", "10", "12", "14", "1", "other"] as const;
 

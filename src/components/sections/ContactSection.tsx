@@ -3,6 +3,7 @@ import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { telLink, whatsappLink } from "@/lib/utils";
 import { Section } from "@/components/ui/misc";
 import { SocialIcons } from "@/components/ui/icons";
+import { reveal3d } from "@/lib/reveal";
 import { Heading, sectionTheme, type SectionProps } from "./sectionParts";
 
 // "contact" section: phone, WhatsApp, e-mail, opening hours and address from the site settings, as small cards
@@ -34,7 +35,7 @@ export function ContactSection({ section, ctx }: SectionProps) {
               </>
             );
             return (
-              <li key={i} className="rounded-2xl bg-surface p-5 shadow-card">
+              <li key={i} className="rounded-2xl bg-surface p-5 shadow-card" {...reveal3d(i, 4)}>
                 {r.href ? (
                   <a href={r.href} className="flex min-h-11 items-start gap-3 text-heading hover:text-forest-600" target={r.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer">
                     {inner}

@@ -2,6 +2,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { Input } from "@/components/admin/ui";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { Button, Card, Empty, ErrorBlock, Label, LoadingBlock, Modal, PageHeader, PaginationBar, Select, StatusBadge, Textarea } from "@/components/admin/ui";
@@ -80,7 +82,7 @@ function ChatModal({ id, onClose }: { id: string; onClose: () => void }) {
       ) : isLoading || !chat ? (
         <LoadingBlock />
       ) : (
-        <div className="space-y-4">
+        <div className="space-y-4"><Link href={`/admin/chats/${id}`} className="text-sm text-forest-700 underline">Open full conversation and convert to enquiry</Link>
           {/* LEAD */}
           <div className="grid gap-3 sm:grid-cols-2">
             <div>
@@ -134,12 +136,13 @@ export default function ChatsPage() {
   const { can } = useAuth();
   const [page, setPage] = useState(1);
   const [leadStatus, setLeadStatus] = useState("");
+  const [search, setSearch] = useState("");
   const [handoff, setHandoff] = useState(false);
   const [openId, setOpenId] = useState<string | null>(null);
 
   const list = useQuery({
-    queryKey: ["chats", page, leadStatus, handoff],
-    queryFn: () => api.get<ChatRow[]>(`/admin/chats${qs({ page, leadStatus: leadStatus || undefined, handoff: handoff ? "true" : undefined })}`),
+    queryKey: ["chats", page, leadStatus, handoff, search],
+    queryFn: () => api.get<ChatRow[]>(`/admin/chats${qs({ page, search, leadStatus: leadStatus || undefined, handoff: handoff ? "true" : undefined })}`),
   });
   const usage = useQuery({ queryKey: ["chats", "usage"], queryFn: () => api.get<Usage>("/admin/chats/usage?days=30"), enabled: can("analytics:read") });
   const u = usage.data?.data;
@@ -168,7 +171,7 @@ export default function ChatsPage() {
 
       {/* FILTERS */}
       <div className="flex flex-wrap items-center gap-3">
-        <Select aria-label="Lead status" value={leadStatus} onChange={(e) => (setLeadStatus(e.target.value), setPage(1))} className="w-48">
+        <Input aria-label="Search conversations" placeholder="Search conversations" value={search} onChange={(event) => { setSearch(event.target.value); setPage(1); }} className="max-w-sm" /><Select aria-label="Lead status" value={leadStatus} onChange={(e) => (setLeadStatus(e.target.value), setPage(1))} className="w-48">
           <option value="">All lead statuses</option>
           {LEAD_STATUSES.map((s) => (
             <option key={s} value={s}>

@@ -18,6 +18,12 @@ Update the environment variables for the backend, application origin and integra
 
 ## Available commands
 
+### Backend URL for builds
+
+Set `NEXT_PUBLIC_API_URL` to the Express API base URL, including `/api`, before running a production build (for example `https://api.example.com/api`). The value is public and must never contain credentials. Next.js embeds it at build time, so rebuild after changing it. The default `http://localhost:5000/api` is for local development only; start the backend before building if public pages need local CMS data.
+
+Keep `NEXT_PUBLIC_API_PROXY=true` for first-party admin session cookies. `API_URL_INTERNAL` may optionally point server-side requests at a private backend address. These examples do not change deployment configuration.
+
 - `npm run dev` — development server
 - `npm run build` — production build
 - `npm run start` — run production build

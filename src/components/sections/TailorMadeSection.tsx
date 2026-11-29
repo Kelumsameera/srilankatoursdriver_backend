@@ -6,6 +6,7 @@ import { CmsLink } from "@/components/ui/CmsLink";
 import { Markdown } from "@/components/ui/Markdown";
 import { bannerMedia, pageBanner } from "@/lib/page-banners";
 import { GoldText } from "./home/Decor";
+import { reveal, reveal3d } from "@/lib/reveal";
 import { Buttons, type SectionProps } from "./sectionParts";
 
 /** Interest tiles of the tailor-made section (keys of `tailorMade.interests`). */
@@ -53,13 +54,13 @@ export async function TailorMadeSection({ section, ctx }: SectionProps) {
         {/* TEXT: eyebrow, title, subtitle, content, chips, buttons */}
         <div className="px-5 py-section sm:px-10 lg:px-14 xl:px-20">
           <div className="max-w-xl">
-            {section.eyebrow && <p className={cn("eyebrow mb-4", light && "text-gold-400")}>{section.eyebrow}</p>}
+            {section.eyebrow && <p className={cn("eyebrow mb-4", light && "text-gold-400")} {...reveal("fade")}>{section.eyebrow}</p>}
             {section.title && (
-              <h2 className={cn("mb-5 text-3xl leading-tight sm:text-5xl", light ? "text-white" : "text-heading")}>
+              <h2 className={cn("mb-5 text-3xl leading-tight sm:text-5xl", light ? "text-white" : "text-heading")} {...reveal("mask", { baseDelay: 60 })}>
                 <GoldText text={section.title} goldClass="font-display italic text-gold-500" />
               </h2>
             )}
-            {section.subtitle && <p className={cn("mb-6 text-lead leading-relaxed", light ? "text-white/80" : "text-muted")}>{section.subtitle}</p>}
+            {section.subtitle && <p className={cn("mb-6 text-lead leading-relaxed", light ? "text-white/80" : "text-muted")} {...reveal("fade", { baseDelay: 140 })}>{section.subtitle}</p>}
             {section.content && <Markdown content={section.content} className={cn("mb-8", light && "[&_*]:text-white/85")} />}
             {section.items?.length ? (
               <ul className="mb-8 flex flex-wrap gap-2">
@@ -75,7 +76,7 @@ export async function TailorMadeSection({ section, ctx }: SectionProps) {
             {/* INTEREST TILES: each one opens the tailor-made form */}
             <ul className={cn("mt-10 grid grid-cols-2 border-t pt-8 sm:grid-cols-4", light ? "border-white/15" : "border-forest-950/10")}>
               {INTEREST_TILES.map(({ key, icon: Icon }, i) => (
-                <li key={key} className={cn(i > 0 && "sm:border-s", light ? "border-white/15" : "border-forest-950/10")}>
+                <li key={key} className={cn(i > 0 && "sm:border-s", light ? "border-white/15" : "border-forest-950/10")} {...reveal3d(i, 4)}>
                   <CmsLink
                     href="/tailor-made-tours"
                     className={cn(

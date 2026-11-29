@@ -5,6 +5,7 @@ import type { SiteSettings } from "@/types/cms";
 import { telLink, whatsappLink } from "@/lib/utils";
 import { CmsImage } from "@/components/ui/CmsImage";
 import { SocialIcons } from "@/components/ui/icons";
+import { reveal3d } from "@/lib/reveal";
 
 const NETWORK_LABEL: Record<string, string> = {
   facebook: "Facebook",
@@ -55,7 +56,7 @@ export async function TrustBar({ settings }: { settings: SiteSettings }) {
 
             {partners.length > 0 && (
               <ul className="mb-4 grid grid-cols-3 gap-2 sm:mb-6 sm:gap-3 lg:grid-cols-5">
-                {partners.map((p) => {
+                {partners.map((p, i) => {
                   const inner = p.logo?.url ? (
                     <CmsImage
                       media={p.logo}
@@ -77,7 +78,7 @@ export async function TrustBar({ settings }: { settings: SiteSettings }) {
                     />
                   );
                   return (
-                    <li key={p.name}>
+                    <li key={p.name} {...reveal3d(i, 5)}>
                       {p.url ? (
                         <a href={p.url} target="_blank" rel="noopener noreferrer" className={cls} aria-label={p.name} title={p.name}>
                           {shine}

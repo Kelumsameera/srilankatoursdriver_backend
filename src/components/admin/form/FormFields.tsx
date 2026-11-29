@@ -178,6 +178,13 @@ function ObjectList({ field, path }: { field: Extract<FieldDef, { type: "objectL
             </div>
             {isOpen && (
               <div className="grid gap-4 border-t border-slate-200 bg-white p-4 sm:grid-cols-2">
+                {path === "groupPrices" && Number(items?.[i]?.persons) > 0 && Number.isFinite(Number(items?.[i]?.price)) && (
+                  <p className="rounded-lg bg-slate-50 p-3 text-sm text-slate-700 sm:col-span-2">
+                    {String(watch("title") || "This package")} · {String(items?.[i]?.persons)} travellers · {String(items?.[i]?.vehicle || "Any vehicle")}
+                    <br />Total = {String(items?.[i]?.price)} {String(watch("currency") || "USD")}
+                    <br />Per person = {String(items?.[i]?.price)} ÷ {String(items?.[i]?.persons)} = {(Number(items?.[i]?.price) / Number(items?.[i]?.persons)).toFixed(2)} {String(watch("currency") || "USD")}
+                  </p>
+                )}
                 {field.fields.map((sub) => (
                   <FormField key={sub.name} field={sub} path={`${path}.${i}.${sub.name}`} />
                 ))}

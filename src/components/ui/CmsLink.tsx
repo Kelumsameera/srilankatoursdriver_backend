@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { isExternal, whatsappLink } from "@/lib/utils";
 
@@ -12,18 +12,21 @@ interface Props {
   ariaLabel?: string;
   /** Marks the link for the current page (internal links only). */
   current?: boolean;
+  style?: CSSProperties;
+  /** `data-*` attributes (e.g. scroll-reveal props from lib/reveal) forwarded to the rendered element. */
+  [key: `data-${string}`]: unknown;
 }
 
 /**
  * Renders CMS-provided links. Internal paths ("/tours") get the current locale prefix;
  * external URLs open normally; the special value "whatsapp" opens a WhatsApp chat
- * with the number from Site Settings.
+ * with the number from Site Settings. `style` and `data-*` attributes are forwarded.
  */
-export function CmsLink({ href, children, className, newTab, whatsapp, ariaLabel, current }: Props) {
+export function CmsLink({ href, children, className, newTab, whatsapp, ariaLabel, current, style, ...rest }: Props) {
   const url = href?.trim() || "/";
   if (url === "whatsapp") {
     return (
-      <a href={whatsappLink(whatsapp?.phone, whatsapp?.message)} target="_blank" rel="noopener noreferrer" className={className} aria-label={ariaLabel}>
+      <a href={whatsappLink(whatsapp?.phone, whatsapp?.message)} target="_blank" rel="noopener noreferrer" className={className} style={style} aria-label={ariaLabel} {...rest}>
         {children}
       </a>
     );
@@ -34,7 +37,9 @@ export function CmsLink({ href, children, className, newTab, whatsapp, ariaLabel
       <a
         href={url}
         className={className}
+        style={style}
         aria-label={ariaLabel}
+        {...rest}
         {...(newTab || external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       >
         {children}
@@ -42,7 +47,7 @@ export function CmsLink({ href, children, className, newTab, whatsapp, ariaLabel
     );
   }
   return (
-    <Link href={url} className={className} aria-label={ariaLabel} aria-current={current ? "page" : undefined} {...(newTab ? { target: "_blank" } : {})}>
+    <Link href={url} className={className} style={style} aria-label={ariaLabel} aria-current={current ? "page" : undefined} {...rest} {...(newTab ? { target: "_blank" } : {})}>
       {children}
     </Link>
   );

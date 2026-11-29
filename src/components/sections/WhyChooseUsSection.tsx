@@ -6,6 +6,7 @@ import { Markdown } from "@/components/ui/Markdown";
 import { FeatureIcon } from "@/components/ui/icons";
 import { GoldText } from "./home/Decor";
 import { FernBranch } from "./home/Foliage";
+import { reveal, reveal3d } from "@/lib/reveal";
 import { Buttons, distinctPhotos, sectionTheme, type SectionProps } from "./sectionParts";
 
 /** Three overlapping photos (design: one large photo with two smaller cards laid over it at different angles). */
@@ -45,20 +46,20 @@ export function WhyChooseUsSection({ section, ctx }: SectionProps) {
       <div className={cn("container-page relative grid items-center gap-10 lg:gap-12", gallery.length && "md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]")}>
         {/* TEXT: eyebrow, title, subtitle, content, benefits, buttons */}
         <div>
-          {section.eyebrow && <p className={cn("eyebrow mb-4", light && "text-gold-400")}>{section.eyebrow}</p>}
+          {section.eyebrow && <p className={cn("eyebrow mb-4", light && "text-gold-400")} {...reveal("fade")}>{section.eyebrow}</p>}
           {section.title && (
-            <h2 className={cn("max-w-xl text-4xl leading-[1.08] sm:text-5xl", light ? "text-white" : "text-heading")}>
+            <h2 className={cn("max-w-xl text-4xl leading-[1.08] sm:text-5xl", light ? "text-white" : "text-heading")} {...reveal("mask", { baseDelay: 60 })}>
               <GoldText text={section.title} goldClass="font-display italic text-gold-600" />
             </h2>
           )}
-          {section.subtitle && <p className={cn("mt-5 max-w-xl text-lead leading-relaxed", light ? "text-white/75" : "text-muted")}>{section.subtitle}</p>}
+          {section.subtitle && <p className={cn("mt-5 max-w-xl text-lead leading-relaxed", light ? "text-white/75" : "text-muted")} {...reveal("fade", { baseDelay: 140 })}>{section.subtitle}</p>}
           {section.content && <Markdown content={section.content} className="mt-5 max-w-xl" />}
           {asChecklist ? (
             <ul className="mt-8 max-w-xl space-y-3">
               {items
                 .filter((it) => it.description)
                 .map((item, i) => (
-                  <li key={`${item.title}-${i}`} className={cn("flex items-start gap-3 text-[0.95rem] leading-snug", light ? "text-white/85" : "text-ink/85")}>
+                  <li key={`${item.title}-${i}`} className={cn("flex items-start gap-3 text-[0.95rem] leading-snug", light ? "text-white/85" : "text-ink/85")} {...reveal("rise", { index: i, perRow: 1, step: 70, baseDelay: 160 })}>
                     <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold-500 text-white" aria-hidden>
                       <Check className="h-3 w-3" strokeWidth={3} />
                     </span>
@@ -69,7 +70,7 @@ export function WhyChooseUsSection({ section, ctx }: SectionProps) {
           ) : items.length > 0 ? (
             <ul className={cn("mt-10 grid gap-x-6 gap-y-7 sm:grid-cols-2", !gallery.length && "lg:grid-cols-4")}>
               {items.map((item, i) => (
-                <li key={`${item.title}-${i}`} className="flex items-start gap-4">
+                <li key={`${item.title}-${i}`} className="flex items-start gap-4" {...reveal3d(i, !gallery.length ? 4 : 2)}>
                   <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold-500/50 bg-surface/60 text-gold-600">
                     <FeatureIcon name={item.icon} className="h-6 w-6" />
                   </span>
@@ -81,7 +82,7 @@ export function WhyChooseUsSection({ section, ctx }: SectionProps) {
               ))}
             </ul>
           ) : null}
-          <div className="mt-10">
+          <div className="mt-10" {...reveal("rise", { baseDelay: 200 })}>
             <Buttons section={section} ctx={ctx} light={light} />
           </div>
         </div>

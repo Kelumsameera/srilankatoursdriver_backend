@@ -206,7 +206,7 @@
     "next": "Вперёд",
     "listEyebrow": "Откройте Шри-Ланку",
     "listIntro": "От священных городов и туманных чайных плантаций до диких национальных парков и пальмовых пляжей — выберите места, которые хотите увидеть, а мы построим путешествие вокруг них.",
-    "filterLabel": "Фильтр направлений по категории",
+    "filterLabel": "Фильтр направлений по месту",
     "allCategories": "Все",
     "resultsCount": "{count, plural, one {# направление} few {# направления} many {# направлений} other {# направления}}",
     "noMatches": "Нет направлений по этому фильтру."
@@ -375,7 +375,9 @@
     },
     "transportMethods": {
       "driver": "Только водитель и автомобиль",
-      "driverGuide": "Водитель, Автомобиль с гидом"
+      "driverGuide": "Водитель, Автомобиль с гидом",
+      "driverAccommodation": "Водитель, автомобиль и проживание",
+      "driverGuideAccommodation": "Водитель, автомобиль, гид и проживание"
     },
     "holidayTypes": {
       "nature": "Природа, дикая природа и сафари",
@@ -403,7 +405,9 @@
     },
     "extraServices": {
       "trainTickets": "Билеты на поезд",
-      "entranceTickets": "Входные билеты и билеты на мероприятия",
+      "entranceTickets": "Все входные билеты",
+      "jeepSafari": "Сафари на джипе",
+      "boatSafari": "Сафари на лодке",
       "airportTransfer": "Трансфер из аэропорта"
     }
   },
@@ -461,9 +465,9 @@
     "banner": "Режим предпросмотра — отключённые разделы видны. Эта страница не опубликована."
   },
   "about": {
-    "teamLabel": "Our team",
-    "teamTitle": "Meet the people behind your journey",
-    "teamLanguages": "Speaks",
+    "teamLabel": "Наша команда",
+    "teamTitle": "Познакомьтесь с людьми, которые организуют ваше путешествие",
+    "teamLanguages": "Говорит на",
     "title": "О компании Sri Lanka Tours Driver",
     "awardsTitle": "Признание путешественников",
     "awardsSubtitle": "Мы гордимся наградами Tripadvisor Travelers’ Choice, отмечающими незабываемые путешествия наших гостей.",

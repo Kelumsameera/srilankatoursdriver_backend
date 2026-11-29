@@ -304,6 +304,7 @@ function GuestDrawer({ email, onClose, onOpenAccount, canUpdate, canErase, canBo
                   <a href={`mailto:${g.email}`} className="inline-flex items-center gap-1.5 text-forest-700 hover:underline">
                     <Mail className="h-3.5 w-3.5" /> {g.email}
                   </a>
+                  <Link href={`/admin/customers/guest/${encodeURIComponent(g.email)}`} className="block text-sm text-forest-700 underline">Open unified guest CRM profile</Link>
                   {g.phone && (
                     <a href={`tel:${g.phone}`} className="inline-flex items-center gap-1.5 text-forest-700 hover:underline">
                       <Phone className="h-3.5 w-3.5" /> {g.phone}

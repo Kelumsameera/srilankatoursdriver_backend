@@ -2,6 +2,8 @@
 
 import { use } from "react";
 import { CrmDetail, Detail } from "@/components/admin/CrmDetail";
+import { QuoteBuilder } from "@/components/admin/QuoteBuilder";
+import { EnquiryEditor } from "@/components/admin/EnquiryEditor";
 import { Card } from "@/components/admin/ui";
 import { formatDate } from "@/lib/utils";
 
@@ -18,6 +20,8 @@ const LABELS: Record<string, string> = {
   bus: "Bus",
   driver: "Driver and vehicle only",
   driverGuide: "Driver, vehicle with a guide",
+  driverAccommodation: "Driver, vehicle and accommodation",
+  driverGuideAccommodation: "Driver, vehicle, guide and accommodation",
   nature: "Nature, wildlife & safari",
   culture: "Cultural & heritage",
   beach: "Beach relaxing",
@@ -37,7 +41,9 @@ const LABELS: Record<string, string> = {
   hb: "Half board (H/B)",
   fb: "Full board (F/B)",
   trainTickets: "Train tickets",
-  entranceTickets: "Entrance & activity tickets",
+  entranceTickets: "All entrance tickets",
+  jeepSafari: "Jeep safari",
+  boatSafari: "Boat safari",
   airportTransfer: "Airport transfer",
 };
 const label = (v: unknown) => (typeof v === "string" ? (LABELS[v] ?? v) : "");
@@ -53,6 +59,7 @@ export default function TailorMadeDetailPage({ params }: { params: Promise<{ id:
       listLabel="Tailor-made enquiries"
       permission="enquiries"
       statuses={["new", "processing", "quoted", "confirmed", "closed"]}
+      showQuote={false}
       title={(r) => `Tailor-made – ${(r.personal as Rec)?.firstName ?? ""} ${(r.personal as Rec)?.lastName ?? ""}`}
       contact={(r) => {
         const p = (r.personal ?? {}) as Record<string, string>;
@@ -72,6 +79,8 @@ export default function TailorMadeDetailPage({ params }: { params: Promise<{ id:
         const transfer = (x: Rec) => [x.airport, x.flightNumber, x.time, x.needsTransfer ? "transfer needed" : null].filter(Boolean).join(" · ");
         return (
           <>
+            <QuoteBuilder id={id} quote={r.quote as Parameters<typeof QuoteBuilder>[0]["quote"]} convertedBooking={r.convertedBooking as string | undefined} reference={r.reference} />
+            <EnquiryEditor id={id} record={r} />
             <Card title="Contact">
               <Detail rows={[["Name", `${p.firstName} ${p.lastName ?? ""}`], ["Email", p.email], ["WhatsApp", p.whatsapp], ["Phone", p.phone], ["Country", p.country], ["Language", String(r.locale ?? "").toUpperCase()]]} />
             </Card>

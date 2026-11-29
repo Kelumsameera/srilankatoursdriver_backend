@@ -32,8 +32,8 @@ export const Button = forwardRef<HTMLButtonElement, ButtonHTMLAttributes<HTMLBut
         type={type}
         disabled={disabled || loading}
         className={cn(
-          "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50",
-          size === "sm" ? "px-2.5 py-1.5 text-xs" : "px-4 py-2 text-sm",
+          "inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-600 disabled:cursor-not-allowed disabled:opacity-50",
+          size === "sm" ? "min-h-9 px-3 py-2 text-xs" : "min-h-11 px-5 py-2.5 text-sm",
           variants[variant],
           className,
         )}
@@ -47,7 +47,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonHTMLAttributes<HTMLBut
 );
 
 const control =
-  "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-forest-600 focus:outline-none focus:ring-2 focus:ring-forest-600/15 disabled:bg-slate-50 aria-[invalid=true]:border-red-500";
+  "min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-forest-600 focus:outline-none focus:ring-2 focus:ring-forest-600/15 disabled:bg-slate-50 aria-[invalid=true]:border-red-500";
 
 export const Input = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLInputElement>>(function Input({ className, ...p }, ref) {
   return <input ref={ref} className={cn(control, className)} {...p} />;
@@ -61,7 +61,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectHTMLAttributes<HTMLSel
 
 export function Label({ children, htmlFor, required, hint }: { children: ReactNode; htmlFor?: string; required?: boolean; hint?: string }) {
   return (
-    <label htmlFor={htmlFor} className="mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-600">
+    <label htmlFor={htmlFor} className="mb-2 block text-sm font-medium text-slate-700">
       {children}
       {required && <span className="text-red-600"> *</span>}
       {hint && <span className="ms-2 font-normal normal-case tracking-normal text-slate-400">{hint}</span>}
@@ -94,14 +94,14 @@ export function Switch({ checked, onChange, label, disabled, id }: { checked: bo
 
 export function Card({ children, className, title, actions }: { children: ReactNode; className?: string; title?: ReactNode; actions?: ReactNode }) {
   return (
-    <section className={cn("rounded-xl border border-slate-200 bg-white shadow-sm", className)}>
+    <section className={cn("min-w-0 rounded-2xl border border-slate-200 bg-white shadow-[0_3px_16px_rgb(16_46_56/0.035)]", className)}>
       {(title || actions) && (
-        <header className="flex items-center justify-between gap-3 border-b border-slate-100 px-5 py-3.5">
-          <h2 className="font-sans text-sm font-semibold tracking-normal text-slate-800">{title}</h2>
+        <header className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 px-6 py-5">
+          <h2 className="font-sans text-base font-semibold tracking-normal text-slate-800">{title}</h2>
           {actions}
         </header>
       )}
-      <div className="p-5">{children}</div>
+      <div className="p-4 sm:p-6">{children}</div>
     </section>
   );
 }
@@ -110,7 +110,7 @@ export function PageHeader({ title, description, actions }: { title: string; des
   return (
     <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
       <div>
-        <h1 className="font-sans text-2xl font-semibold tracking-tight text-slate-900">{title}</h1>
+        <h1 className="font-sans text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">{title}</h1>
         {description && <p className="mt-1 text-sm text-slate-500">{description}</p>}
       </div>
       {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
@@ -194,7 +194,7 @@ export function Empty({ children }: { children: ReactNode }) {
 const modalStack: symbol[] = [];
 const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-export function Modal({ open, onClose, title, children, wide, footer }: { open: boolean; onClose: () => void; title: string; children: ReactNode; wide?: boolean; footer?: ReactNode }) {
+export function Modal({ open, onClose, title, children, wide, footer, drawer = false }: { open: boolean; onClose: () => void; title: string; children: ReactNode; wide?: boolean; footer?: ReactNode; drawer?: boolean }) {
   const t = useTranslations("common");
   const dialog = useRef<HTMLDivElement>(null);
   const titleId = useId();
@@ -240,14 +240,14 @@ export function Modal({ open, onClose, title, children, wide, footer }: { open: 
 
   if (!open) return null;
   return (
-    <div className="fixed inset-0 z-[60] flex items-start justify-center overflow-y-auto bg-slate-900/50 p-4 sm:p-8" onMouseDown={onClose}>
+    <div className={cn("fixed inset-0 z-[60] flex overflow-y-auto bg-slate-900/50", drawer ? "justify-end" : "items-start justify-center p-4 sm:p-8")} onMouseDown={onClose}>
       <div
         ref={dialog}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
-        className={cn("w-full rounded-2xl bg-white shadow-2xl focus:outline-none", wide ? "max-w-5xl" : "max-w-lg")}
+        className={cn("w-full bg-white shadow-2xl focus:outline-none", drawer ? "min-h-dvh max-w-lg" : "rounded-2xl", !drawer && (wide ? "max-w-5xl" : "max-w-lg"))}
         onMouseDown={(e) => e.stopPropagation()}
       >
         <header className="flex items-center justify-between border-b border-slate-100 px-5 py-4">

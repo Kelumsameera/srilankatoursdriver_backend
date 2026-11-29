@@ -206,7 +206,7 @@
     "next": "Next",
     "listEyebrow": "Discover Sri Lanka",
     "listIntro": "From sacred cities and misty tea country to wild national parks and palm-lined beaches, choose the places you'd love to see and we'll shape the journey around them.",
-    "filterLabel": "Filter destinations by category",
+    "filterLabel": "Filter destinations by location",
     "allCategories": "All",
     "resultsCount": "{count, plural, one {# destination} other {# destinations}}",
     "noMatches": "No destinations match this filter."
@@ -365,7 +365,9 @@
     },
     "transportMethods": {
       "driver": "Driver and vehicle only",
-      "driverGuide": "Driver, Vehicle with a Guide"
+      "driverGuide": "Driver, Vehicle with a Guide",
+      "driverAccommodation": "Driver, vehicle and accommodation",
+      "driverGuideAccommodation": "Driver, vehicle, guide and accommodation"
     },
     "holidayTypes": {
       "nature": "Nature, Wildlife & Safari",
@@ -393,7 +395,9 @@
     },
     "extraServices": {
       "trainTickets": "Train Tickets",
-      "entranceTickets": "Entrance & Activity Tickets",
+      "entranceTickets": "All entrance tickets",
+      "jeepSafari": "Jeep safari",
+      "boatSafari": "Boat safari",
       "airportTransfer": "Airport Transfer"
     }
   },

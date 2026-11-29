@@ -167,11 +167,11 @@ export const RESOURCES: Record<string, AdminResource> = {
           { name: "priceNote", label: "Price note", type: "text", span: 2, placeholder: "per person sharing" },
           {
             name: "groupPrices",
-            label: "Price list by group size",
+            label: "Package prices by people and vehicle",
             type: "objectList",
             itemTitle: "persons",
-            addLabel: "Add group size",
-            hint: "Whole-group price for each number of travellers. The booking form shows it automatically; leave empty for no automatic price.",
+            addLabel: "Add price variation",
+            hint: "Formula: total = saved price matching this tour package + traveller count + vehicle. Per person = total ÷ travellers. Add a row for each combination; prices cover the entire package, not each day. No matching row means price on request.",
             fields: [
               { name: "persons", label: "Travellers", type: "number", min: 1, required: true },
               { name: "price", label: "Price (whole group)", type: "number", min: 0, required: true },
@@ -807,4 +807,9 @@ RESOURCES.testimonials = {
   description: "Featured reviews shown as testimonials on the homepage.",
   fixedQuery: { featured: "true" },
   fixedValues: { featured: true },
+};
+RESOURCES.drivers = {
+  key: "drivers", title: "Drivers", singular: "Driver", endpoint: "/admin/drivers", permission: "bookings", titleKey: "name",
+  columns: [{ key: "name", label: "Name" }, { key: "phone", label: "Phone" }, { key: "active", label: "Active", kind: "bool" }],
+  defaults: { active: true }, sections: [{ title: "Driver details", fields: [{ name: "name", label: "Name", type: "text", required: true }, { name: "phone", label: "Phone", type: "text" }, { name: "whatsapp", label: "WhatsApp", type: "text" }, { name: "languages", label: "Languages", type: "tags" }, { name: "licenseNumber", label: "License number", type: "text" }, { name: "photo", label: "Photo", type: "media", folder: "general" }, { name: "active", label: "Active", type: "switch" }] }],
 };

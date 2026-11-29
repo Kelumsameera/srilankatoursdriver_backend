@@ -52,7 +52,7 @@ export function TourCard({ tour, hideDescription }: { tour: Tour; hideDescriptio
 
       <div className="flex flex-1 flex-col p-5">
         {/* TITLE */}
-        <h3 className="font-display text-xl leading-snug text-heading">
+        <h3 className="font-display text-2xl leading-snug text-heading sm:text-xl">
           {/* Stretched link: the whole card opens the tour. */}
           <CmsLink href={`/tours/${tour.slug}`} className="after:absolute after:inset-0 focus:outline-none">
             {tour.title}
@@ -61,25 +61,25 @@ export function TourCard({ tour, hideDescription }: { tour: Tour; hideDescriptio
 
         {/* DAYS + ROUTE */}
         {meta && (
-          <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted">
+          <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-muted sm:text-xs">
             {stops.length > 0 && <span className="sr-only">{tTour("route")}: </span>}
             {meta}
           </p>
         )}
 
         {/* DESCRIPTION: without route data the description is the only way to tell tours apart */}
-        {!stops.length && !hideDescription && tour.shortDescription && <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted">{tour.shortDescription}</p>}
+        {!stops.length && !hideDescription && tour.shortDescription && <p className="mt-2 line-clamp-2 text-base leading-relaxed text-muted sm:text-sm">{tour.shortDescription}</p>}
 
         {/* PRICE */}
         <div className="mt-auto flex items-end justify-between gap-3 border-t border-sand-100 pt-4">
           <div>
             {price ? (
-              <p className="text-sm text-muted">
+              <p className="text-base text-muted sm:text-sm">
                 {tCommon("from")} <span className="text-lg font-semibold text-gold-600">{price}</span>
-                {tour.priceNote && <span className="block text-xs">{tour.priceNote}</span>}
+                {tour.priceNote && <span className="block text-sm sm:text-xs">{tour.priceNote}</span>}
               </p>
             ) : (
-              <p className="text-sm font-medium text-brand-soft">{tour.priceNote || tCommon("priceOnRequest")}</p>
+              <p className="text-base font-medium text-brand-soft sm:text-sm">{tour.priceNote || tCommon("priceOnRequest")}</p>
             )}
           </div>
           <span

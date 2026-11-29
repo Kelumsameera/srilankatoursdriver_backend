@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useForm, useWatch, type FieldPath } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useLocale, useTranslations } from "next-intl";
@@ -25,7 +25,7 @@ import { Field, Honeypot, Input, Select, SuccessPanel, Textarea, applyServerErro
 import { track } from "@/lib/analytics";
 import { useValidationMessages } from "./useValidationMessages";
 
-const STEPS = ["trip", "holiday", "stay", "requirements", "dates", "contact"] as const;
+const STEPS = ["trip", "holiday", "stay", "dates", "requirements", "contact"] as const;
 type Step = (typeof STEPS)[number];
 
 const STEP_FIELDS: Record<Step, FieldPath<TailorMadeValues>[]> = {
@@ -33,7 +33,7 @@ const STEP_FIELDS: Record<Step, FieldPath<TailorMadeValues>[]> = {
   holiday: ["interests"],
   stay: ["accommodation", "mealPlan", "services"],
   requirements: ["additionalRequirements"],
-  dates: ["travelers.adults", "travelers.children", "travel.arrivalDate", "travel.departureDate"],
+  dates: ["travelers.adults", "travelers.children", "travelers.childAges", "travel.arrivalDate", "travel.departureDate"],
   contact: ["personal.firstName", "personal.email", "whatsappCountry", "whatsappNumber"],
 };
 
@@ -51,6 +51,15 @@ export function TailorMadeForm() {
   const [step, setStep] = useState(0);
   const [reference, setReference] = useState<string | null>(null);
   const [failure, setFailure] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!reference) return;
+    document.getElementById("tm-success")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    const timer = window.setTimeout(() => {
+      window.location.assign(window.location.pathname);
+    }, 5000);
+    return () => window.clearTimeout(timer);
+  }, [reference]);
 
   const {
     register,
@@ -82,6 +91,13 @@ export function TailorMadeForm() {
   const current = STEPS[step];
   const last = step === STEPS.length - 1;
   const values = useWatch({ control }) as TailorMadeValues;
+  const today = new Date();
+  const dateValue = (date: Date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+  const minimumArrival = dateValue(today);
+  const arrival = values.travel?.arrivalDate;
+  const departureStart = arrival && arrival >= minimumArrival ? new Date(`${arrival}T00:00:00`) : new Date(today);
+  if (arrival && arrival >= minimumArrival) departureStart.setDate(departureStart.getDate() + 1);
+  const minimumDeparture = dateValue(departureStart);
 
   const started = useRef(false);
   const next = async () => {
@@ -117,7 +133,7 @@ export function TailorMadeForm() {
           mealPlan: v.mealPlan,
           services: v.services,
           additionalRequirements: v.additionalRequirements,
-          travelers: v.travelers,
+          travelers: { ...v.travelers, childAges: (v.travelers.children ?? 0) > 0 ? v.travelers.childAges : undefined },
           travel: v.travel,
           personal: { ...v.personal, whatsapp: `${code} ${v.whatsappNumber}`.trim() },
           locale,
@@ -128,7 +144,6 @@ export function TailorMadeForm() {
         if (res.ok && res.data) {
           track("trip_inquiry_success", { form: "tailor_made" });
           setReference(res.data.reference);
-          document.getElementById("tm-top")?.scrollIntoView({ behavior: "smooth" });
         } else {
           const errs = res.errors.map((er) => ({ ...er, path: SERVER_PATHS[er.path] ?? er.path }));
           applyServerErrors(errs, setError as never);
@@ -147,7 +162,11 @@ export function TailorMadeForm() {
     ),
   );
 
-  if (reference) return <SuccessPanel title={t("successTitle")} text={t("success")} extra={tb("reference", { reference })} />;
+  if (reference) return (
+    <div id="tm-success" className="scroll-mt-28" role="status">
+      <SuccessPanel title={t("successTitle")} text={t("success")} extra={tb("reference", { reference })} />
+    </div>
+  );
 
   const e = errors;
   const chip = (selected: boolean) =>
@@ -337,11 +356,21 @@ export function TailorMadeForm() {
             <Field label={tb("children")} htmlFor="tmChildren">
               <Input id="tmChildren" type="number" min={0} {...register("travelers.children", { valueAsNumber: true })} />
             </Field>
+            {(values.travelers?.children ?? 0) > 0 && (
+              <Field label={tb("childAges")} htmlFor="tmChildAges" error={e.travelers?.childAges?.message} className="sm:col-span-2">
+                <Input id="tmChildAges" maxLength={120} {...register("travelers.childAges")} />
+              </Field>
+            )}
             <Field label={t("startDate")} htmlFor="arrivalDate" required error={e.travel?.arrivalDate?.message}>
-              <Input id="arrivalDate" type="date" {...register("travel.arrivalDate")} />
+              <Input id="arrivalDate" type="date" min={minimumArrival} {...register("travel.arrivalDate", {
+                onChange: (event) => {
+                  const departure = getValues("travel.departureDate");
+                  if (departure && departure <= event.target.value) setValue("travel.departureDate", "", { shouldDirty: true, shouldValidate: true });
+                },
+              })} />
             </Field>
             <Field label={t("endDate")} htmlFor="departureDate" required error={e.travel?.departureDate?.message}>
-              <Input id="departureDate" type="date" {...register("travel.departureDate")} />
+              <Input id="departureDate" type="date" min={minimumDeparture} {...register("travel.departureDate")} />
             </Field>
           </div>
         )}

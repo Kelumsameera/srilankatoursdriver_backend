@@ -284,7 +284,7 @@ function CustomerDrawer({ id, onClose, canUpdate, canDelete, canBookings }: { id
             <div className="flex flex-wrap items-center gap-4">
               <Avatar c={c} size="lg" />
               <div className="min-w-0 flex-1">
-                <p className="truncate text-lg font-semibold text-slate-900">{c.name}</p>
+                <p className="truncate text-lg font-semibold text-slate-900">{c.name}</p><Link href={`/admin/customers/${c._id}`} className="text-sm text-forest-700 underline">Open unified CRM profile</Link>
                 <a href={`mailto:${c.email}`} className="flex items-center gap-1.5 truncate text-sm text-forest-700 hover:underline">
                   <Mail className="h-3.5 w-3.5" />
                   {c.email}

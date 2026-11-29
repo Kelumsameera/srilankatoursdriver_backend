@@ -2,6 +2,7 @@
 
 import { Suspense } from "react";
 import { CrmList } from "@/components/admin/CrmList";
+import { BOOKING_STATUSES } from "@/features/admin/crm";
 import { formatDate } from "@/lib/utils";
 
 export default function BookingsPage() {
@@ -14,7 +15,7 @@ export default function BookingsPage() {
         detailBase="/admin/bookings"
         permission="bookings"
         exportName="bookings"
-        statuses={["new", "contacted", "quoted", "pending", "confirmed", "cancelled", "completed"]}
+        statuses={BOOKING_STATUSES}
         typeFilter={[
           { value: "tour", label: "Tours" },
           { value: "excursion", label: "Excursions" },

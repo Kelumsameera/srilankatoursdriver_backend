@@ -33,6 +33,7 @@ export function bookingSchema(m: ValidationMessages) {
       tour: z.string().optional(),
       excursion: z.string().optional(),
       vehicle: z.string().optional(),
+      pricingVehicle: z.string().trim().max(80).optional(),
       customer: z.object({
         name: z.string().trim().min(2, m.minLength(2)),
         email: z.string().trim().email(m.email),
@@ -68,11 +69,11 @@ export type BookingValues = z.input<ReturnType<typeof bookingSchema>>;
 /** Choices of the tailor-made form; the same keys are accepted by the API. */
 export const TRAVEL_TYPES = ["alone", "couple", "family", "friends"] as const;
 export const VEHICLE_TYPES = ["car", "van", "bus"] as const;
-export const TRANSPORT_METHODS = ["driver", "driverGuide"] as const;
+export const TRANSPORT_METHODS = ["driver", "driverGuide", "driverAccommodation", "driverGuideAccommodation"] as const;
 export const HOLIDAY_TYPES = ["nature", "culture", "beach", "trekking", "activity", "boat", "train", "factory", "waterSports", "diving", "whales"] as const;
 export const ACCOMMODATION_TYPES = ["3star", "4star", "5star", "own"] as const;
 export const MEAL_PLANS = ["bb", "hb", "fb"] as const;
-export const EXTRA_SERVICES = ["trainTickets", "entranceTickets", "airportTransfer"] as const;
+export const EXTRA_SERVICES = ["trainTickets", "entranceTickets", "jeepSafari", "boatSafari", "airportTransfer"] as const;
 
 /** A select that starts on "select.." (empty) but must end up on one of the choices. */
 const choice = <T extends readonly [string, ...string[]]>(values: T, m: ValidationMessages) =>
@@ -94,6 +95,7 @@ export function tailorMadeSchema(m: ValidationMessages) {
       travelers: z.object({
         adults: z.number({ error: m.required }).int().min(1, m.min(1)).max(100),
         children: optionalInt,
+        childAges: z.string().trim().max(120).optional(),
       }),
       travel: z.object({
         arrivalDate: z.string().min(1, m.required),

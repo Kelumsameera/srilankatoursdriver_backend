@@ -17,17 +17,19 @@ interface Props {
   readOnly?: boolean;
   aside?: ReactNode;
   extraActions?: ReactNode;
+  onDirtyChange?: (dirty: boolean) => void;
 }
 
 /**
  * Generic CMS editor: renders configured sections/fields with react-hook-form,
  * converts values to an API payload and maps server-side (Zod) validation errors back onto fields.
  */
-export function EntityForm({ sections, initial, onSubmit, submitLabel = "Save", readOnly, aside, extraActions }: Props) {
+export function EntityForm({ sections, initial, onSubmit, submitLabel = "Save", readOnly, aside, extraActions, onDirtyChange }: Props) {
   const fields = useMemo(() => allFields(sections), [sections]);
   const defaults = useMemo(() => toFormValues(fields, initial ?? {}), [fields, initial]);
   const methods = useForm({ defaultValues: defaults });
   const { handleSubmit, reset, setError, formState } = methods;
+  useEffect(() => { onDirtyChange?.(formState.isDirty); }, [formState.isDirty, onDirtyChange]);
 
   useEffect(() => {
     reset(defaults);

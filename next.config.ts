@@ -53,6 +53,7 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  devIndicators: { position: "bottom-right" },
   poweredByHeader: false,
   experimental: { agentUpgrade: "security" },
   // The production build type-checks only app code (not scripts/).

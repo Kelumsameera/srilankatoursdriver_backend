@@ -1,0 +1,50 @@
+/* Admin-only palette and interaction treatment, independent of visitor theme settings. */
+html[data-site="admin"] {
+  --brand-primary: #145b64;
+  --brand-secondary: #197f89;
+  --brand-darkest: #102e38;
+  --brand-dark: #153e48;
+  --brand-deep: #145b64;
+  --brand-accent: #d6aa4e;
+}
+html[data-site="admin"] body { background: #f0f5f7; }
+html[data-site="admin"][data-theme="dark"] body { background: #0c1b22; }
+.admin-shell { --admin-focus: #218e9a; }
+@media print {
+  .admin-sidebar, .admin-topbar, [data-sonner-toaster], nextjs-portal { display: none !important; }
+  .admin-shell > div { padding-inline-start: 0 !important; }
+  html[data-site="admin"] body { background: #fff !important; }
+  .booking-print { border: 0; box-shadow: none; background: #fff !important; max-width: none; }
+  .booking-print, .booking-print * { color: #000 !important; }
+  .booking-print table, .booking-print td, .booking-print th, .booking-print thead, .booking-print tr { background: #fff !important; }
+  @page { margin: 15mm; }
+}
+.admin-sidebar { background: #102e38; box-shadow: 4px 0 24px rgb(16 46 56 / 8%); }
+.admin-sidebar nav > p { letter-spacing: .02em; text-transform: none; color: rgb(255 255 255 / 55%); }
+.admin-sidebar a[aria-current="page"] { background: #216573; color: #fff; box-shadow: inset 3px 0 #e8bf65; }
+.admin-sidebar nav a, .admin-sidebar nav button { min-height: 40px; }
+.admin-sidebar nav a { border-radius: 10px; }
+.admin-sidebar nav ul { margin-top: 5px; margin-bottom: 10px; }
+.admin-sidebar nav > div > button:hover { background: rgb(255 255 255 / 7%); }
+.admin-sidebar nav :where(a, button):focus-visible { outline-color: #e8bf65; }
+.admin-sidebar { scrollbar-width: thin; scrollbar-color: #3c6470 #102e38; }
+.admin-sidebar > div { scrollbar-width: thin; scrollbar-color: #3c6470 #102e38; }
+.admin-login :where(button, a, input):focus-visible { outline: 2px solid #218e9a; outline-offset: 3px; }
+.admin-shell main :where(th) { text-transform: none; }
+.admin-topbar { box-shadow: 0 2px 12px rgb(16 46 56 / 3%); }
+.admin-shell :where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--admin-focus);
+  outline-offset: 3px;
+}
+.admin-shell main :where(table) { width: 100%; font-variant-numeric: tabular-nums; }
+.admin-shell main :where(thead) { background: #edf4f6; }
+.admin-shell main :where(th) { padding-top: 14px; padding-bottom: 14px; color: #36545f; font-size: 12px; letter-spacing: .02em; }
+.admin-shell main :where(td) { padding-top: 14px; padding-bottom: 14px; }
+.admin-shell main :where(tbody tr) { transition: background-color 120ms ease; }
+.admin-shell main :where(tbody tr:hover) { background: #f2f8f9; }
+html[data-site="admin"][data-theme="dark"] .admin-shell main :where(thead) { background: #19313b; }
+html[data-site="admin"][data-theme="dark"] .admin-shell main :where(th) { color: #bed6df; }
+html[data-site="admin"][data-theme="dark"] .admin-shell main :where(tbody tr:hover) { background: #183039; }
+@media (prefers-reduced-motion: reduce) {
+  .admin-shell *, .admin-shell *::before, .admin-shell *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}

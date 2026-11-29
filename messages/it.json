@@ -206,7 +206,7 @@
     "next": "Successivo",
     "listEyebrow": "Scopri lo Sri Lanka",
     "listIntro": "Dalle città sacre alle colline del tè avvolte nella nebbia, dai parchi nazionali alle spiagge di palme: scegliete i luoghi che desiderate vedere e costruiremo il viaggio intorno a loro.",
-    "filterLabel": "Filtra le destinazioni per categoria",
+    "filterLabel": "Filtra le destinazioni per località",
     "allCategories": "Tutte",
     "resultsCount": "{count, plural, one {# destinazione} other {# destinazioni}}",
     "noMatches": "Nessuna destinazione corrisponde a questo filtro."
@@ -375,7 +375,9 @@
     },
     "transportMethods": {
       "driver": "Solo conducente e veicolo",
-      "driverGuide": "Autista, veicolo con guida"
+      "driverGuide": "Autista, veicolo con guida",
+      "driverAccommodation": "Autista, veicolo e alloggio",
+      "driverGuideAccommodation": "Autista, veicolo, guida e alloggio"
     },
     "holidayTypes": {
       "nature": "Natura, fauna selvatica e safari",
@@ -403,7 +405,9 @@
     },
     "extraServices": {
       "trainTickets": "Biglietti del treno",
-      "entranceTickets": "Biglietti d''ingresso e attività",
+      "entranceTickets": "Tutti i biglietti d''ingresso",
+      "jeepSafari": "Safari in jeep",
+      "boatSafari": "Safari in barca",
       "airportTransfer": "Trasferimento aeroportuale"
     }
   },
@@ -461,9 +465,9 @@
     "banner": "Modalità anteprima – le sezioni disattivate sono visibili. Questa pagina non è pubblica."
   },
   "about": {
-    "teamLabel": "Our team",
-    "teamTitle": "Meet the people behind your journey",
-    "teamLanguages": "Speaks",
+    "teamLabel": "Il nostro team",
+    "teamTitle": "Conosci le persone che rendono possibile il tuo viaggio",
+    "teamLanguages": "Parla",
     "title": "Informazioni su Sri Lanka Tours Driver",
     "awardsTitle": "Riconosciuti dai viaggiatori",
     "awardsSubtitle": "Siamo orgogliosi dei premi Travelers’ Choice di Tripadvisor, che celebrano i viaggi indimenticabili dei nostri ospiti.",
