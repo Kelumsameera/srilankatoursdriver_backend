@@ -14,14 +14,14 @@ const SORTS: Record<string, Record<string, 1 | -1>> = {
 };
 
 function filterFor(q: Pick<ListQuery, "search" | "status" | "type">) {
-  const filter: AnyRecord = {};
+  const filter: AnyRecord = { mergedInto: null };
   if (q.status === "active" || q.status === "suspended") filter.status = q.status;
   if (q.status === "unverified") filter.emailVerified = { $ne: true };
   if (q.type === "google") filter.googleId = { $exists: true, $ne: null };
   if (q.type === "password") filter.passwordHash = { $exists: true, $ne: null };
   if (q.search) {
     const rx = new RegExp(escapeRegex(q.search), "i");
-    filter.$or = [{ name: rx }, { email: rx }];
+    filter.$or = [{ name: rx }, { email: rx }, { aliases: rx }];
   }
   return filter;
 }

@@ -36,6 +36,7 @@ export function crmController(kind: crm.CrmKind) {
       return ok(res, await crm.getCrm(kind, String(req.params.id)));
     },
     async update(req: Request, res: Response) {
+      const override = (req.validated?.body as Record<string, unknown>)?.dispatchOverride === true;
       const { before, after } = await crm.updateCrm(kind, String(req.params.id), req.validated?.body as Record<string, unknown>, req.user?.id);
       await logActivity(req, {
         action: "update",
@@ -43,6 +44,7 @@ export function crmController(kind: crm.CrmKind) {
         entityId: String(after._id),
         summary: before !== after.status ? `${ref(after)}: status ${before} → ${String(after.status)}` : `Updated ${ref(after)}`,
       });
+      if (override) await logActivity(req, { action: "update", entity, entityId: String(after._id), summary: `Explicitly confirmed dispatch conflict override for ${ref(after)}` });
       return ok(res, after, "Saved");
     },
     async addNote(req: Request, res: Response) {

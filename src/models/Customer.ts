@@ -19,6 +19,14 @@ const refreshTokenSchema = new Schema(
 const customerSchema = new Schema(
   {
     name: { type: String, required: true, trim: true, maxlength: 120 },
+    phone: { type: String, trim: true, maxlength: 30 },
+    whatsapp: { type: String, trim: true, maxlength: 30 },
+    country: { type: String, trim: true, maxlength: 80 },
+    tags: { type: [String], default: [] },
+    crmNotes: { type: String, maxlength: 10000 },
+    crmProfileUpdatedAt: Date,
+    mergedInto: { type: Schema.Types.ObjectId, ref: "Customer" },
+    aliases: { type: [String], default: [] },
     email: { type: String, required: true, trim: true, lowercase: true, unique: true, maxlength: 254 },
     /** Absent for accounts created with Google sign-in only. */
     passwordHash: { type: String, select: false },

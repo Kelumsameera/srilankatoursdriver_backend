@@ -33,6 +33,7 @@ const tourDay = z.object({
   title: shortText(200).min(1),
   description: longText(10_000).optional(),
   location: shortText(160).optional(),
+  destinations: z.array(objectId).max(60).optional(),
   overnight: shortText(160).optional(),
   distanceKm: optionalNumber,
   travelTime: shortText(80).optional(),
@@ -62,8 +63,11 @@ export const tourCreate = z.object({
       }),
     )
     .max(100)
+    .refine((rows) => new Set(rows.map((row) => JSON.stringify([row.persons, row.vehicle ?? ""]))).size === rows.length, "Each traveller count and vehicle combination must be unique")
     .optional(),
   startLocation: shortText(160).optional(),
+  relatedTours: z.array(objectId).max(30).optional(),
+  seasonalPrices: z.array(z.object({ name: shortText(80).optional(), from: z.coerce.date(), to: z.coerce.date(), mode: z.enum(["price", "percent", "fixed"]), amount: z.number().min(-10000000).max(10000000), vehicle: shortText(80).optional(), persons: z.number().int().min(1).max(100).nullable().optional() }).refine(v => v.to >= v.from && (v.mode !== "price" || v.amount >= 0) && (v.mode !== "percent" || v.amount >= -100), "Invalid seasonal range or adjustment")).max(100).optional(),
   endLocation: shortText(160).optional(),
   destinations: z.array(objectId).max(60).optional(),
   category: optionalRef,
@@ -213,6 +217,7 @@ export const galleryUpdate = galleryCreate.partial();
 
 /* ───────────── Blog ───────────── */
 export const blogCreate = z.object({
+  scheduledAt: optionalDate,
   title: shortText(200).min(2),
   slug: slugField,
   excerpt: shortText(500).optional(),
@@ -262,6 +267,7 @@ export const guestShortUpdate = guestShortBase.partial().superRefine((v, ctx) =>
 
 /* ───────────── Reviews ───────────── */
 export const reviewCreate = z.object({
+  scheduledAt: optionalDate,
   guestName: shortText(120).min(1),
   country: shortText(80).optional(),
   rating: z.number().int().min(1).max(5),
@@ -274,7 +280,7 @@ export const reviewCreate = z.object({
   tour: optionalRef,
   verified: z.boolean().optional(),
   featured: z.boolean().optional(),
-  status: z.enum(["pending", "published", "rejected"]).optional(),
+  status: z.enum(["draft", "published", "scheduled", "archived", "pending", "rejected"]).optional(),
   order: z.number().int().optional(),
 });
 export const reviewUpdate = reviewCreate.partial();
@@ -391,6 +397,7 @@ export const navigationUpdate = navigationCreate.partial();
 
 /* ───────────── Pages & sections ───────────── */
 export const pageCreate = z.object({
+  scheduledAt: optionalDate,
   slug: z
     .string()
     .trim()
@@ -404,7 +411,7 @@ export const pageCreate = z.object({
     .max(8)
     .optional(),
   content: longText(200_000).optional(),
-  status: z.enum(["draft", "published"]).optional(),
+  status: z.enum(["draft", "published", "scheduled", "archived"]).optional(),
   seo,
 });
 export const pageUpdate = pageCreate.partial();

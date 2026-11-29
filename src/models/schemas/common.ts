@@ -51,7 +51,7 @@ export const faqItemSchema = new Schema(
   { _id: false },
 );
 
-export const CONTENT_STATUSES = ["draft", "published", "archived"] as const;
+export const CONTENT_STATUSES = ["draft", "published", "scheduled", "archived"] as const;
 export type ContentStatus = (typeof CONTENT_STATUSES)[number];
 
 /** Fields shared by most publishable content types. */
@@ -62,6 +62,10 @@ export const publishableFields = {
 };
 
 export const auditFields = {
+  scheduledAt: Date,
+  deletedAt: { type: Date, default: null, index: true },
+  trashedStatus: String,
+  contentVersion: { type: Number, default: 0 },
   createdBy: { type: Schema.Types.ObjectId, ref: "User" },
   updatedBy: { type: Schema.Types.ObjectId, ref: "User" },
 };

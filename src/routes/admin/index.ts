@@ -28,6 +28,10 @@ import { chatAdminList, chatAdminUpdate, chatUsageQuery } from "../../validation
 import { analyticsQuery, customerAdminUpdate, guestParams, guestUpdate } from "../../validations/analytics.js";
 import { MEDIA_FOLDERS } from "../../services/cloudinary/index.js";
 import { SUPPORTED_LOCALES } from "../../config/locales.js";
+import { crmWorkspace } from "./crmWorkspace.js";
+import { guestProfiles } from "./guestProfiles.js";
+import { cmsWorkspace } from "./cmsWorkspace.js";
+import { crmCorrections } from "./crmCorrections.js";
 
 const id = validate({ params: z.object({ id: objectId }) });
 
@@ -41,6 +45,10 @@ adminRouter.use((_req, res, next) => {
 
 // Every admin route requires a valid session; each route then checks its own permission.
 adminRouter.use(authenticate);
+adminRouter.use(crmCorrections);
+adminRouter.use(crmWorkspace);
+adminRouter.use(cmsWorkspace);
+adminRouter.use("/customer-profiles", guestProfiles);
 
 /* ───────────── Dashboard & system ───────────── */
 adminRouter.get("/dashboard", can("dashboard:read"), system.dashboard);
@@ -146,7 +154,7 @@ adminRouter.post("/media/:id/replace", can("media:update"), uploadLimiter, id, c
 adminRouter.delete(
   "/media/:id",
   can("media:delete"),
-  validate({ params: z.object({ id: objectId }), query: z.object({ force: z.enum(["true", "false"]).optional() }) }),
+  validate({ params: z.object({ id: objectId }), query: z.object({}).strict() }),
   media.remove,
 );
 

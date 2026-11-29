@@ -1,5 +1,5 @@
 import { Schema, model } from "mongoose";
-import { mediaAssetSchema, seoSchema, auditFields } from "./schemas/common.js";
+import { mediaAssetSchema, seoSchema, auditFields, CONTENT_STATUSES } from "./schemas/common.js";
 
 /**
  * A website page. System pages (home, tours, …) map to fixed routes; custom pages
@@ -15,7 +15,7 @@ const pageSchema = new Schema(
     heroVideos: { type: [mediaAssetSchema], default: [] },
     content: { type: String, default: "" },
     isSystem: { type: Boolean, default: false },
-    status: { type: String, enum: ["draft", "published"], default: "published", index: true },
+    status: { type: String, enum: CONTENT_STATUSES, default: "published", index: true },
     seo: { type: seoSchema, default: () => ({}) },
     ...auditFields,
   },

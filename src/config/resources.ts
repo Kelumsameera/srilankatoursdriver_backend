@@ -44,7 +44,7 @@ export const RESOURCES = {
     defaultSort: { order: 1, createdAt: -1 },
     filters: { status: "status", category: "category", featured: "featured", destination: "destinations" },
     populate: [categoryPopulate],
-    listSelect: "title slug status featured order durationDays durationNights price currency heroMedia category updatedAt",
+    listSelect: "title slug status featured order durationDays durationNights price currency groupPrices heroMedia category updatedAt",
     cacheTags: [CACHE_TAGS.tours],
     translatable: "tour",
     publishField: "status",

@@ -7,11 +7,11 @@ export type EnquiryStatus = (typeof ENQUIRY_STATUSES)[number];
 /** Choices of the public tailor-made form (labels live in the frontend messages). */
 export const TRAVEL_TYPES = ["alone", "couple", "family", "friends"] as const;
 export const VEHICLE_TYPES = ["car", "van", "bus"] as const;
-export const TRANSPORT_METHODS = ["driver", "driverGuide"] as const;
+export const TRANSPORT_METHODS = ["driver", "driverGuide", "driverAccommodation", "driverGuideAccommodation"] as const;
 export const HOLIDAY_TYPES = ["nature", "culture", "beach", "trekking", "activity", "boat", "train", "factory", "waterSports", "diving", "whales"] as const;
 export const ACCOMMODATION_TYPES = ["3star", "4star", "5star", "own"] as const;
 export const MEAL_PLANS = ["bb", "hb", "fb"] as const;
-export const EXTRA_SERVICES = ["trainTickets", "entranceTickets", "airportTransfer"] as const;
+export const EXTRA_SERVICES = ["trainTickets", "entranceTickets", "jeepSafari", "boatSafari", "airportTransfer"] as const;
 
 const transferSchema = new Schema(
   {
@@ -26,6 +26,10 @@ const transferSchema = new Schema(
 const tailorMadeEnquirySchema = new Schema(
   {
     reference: { type: String, required: true, unique: true },
+    convertedBooking: { type: Schema.Types.ObjectId, ref: "Booking" },
+    sourceContact: { type: Schema.Types.ObjectId, ref: "ContactMessage", unique: true, sparse: true },
+    sourceChat: { type: Schema.Types.ObjectId, ref: "ChatConversation", unique: true, sparse: true },
+    quote: { currency: { type: String, default: "USD" }, items: [{ description: { type: String, required: true, maxlength: 300 }, quantity: { type: Number, min: 0, required: true }, unitPrice: { type: Number, min: 0, required: true } }], discount: { type: Number, default: 0 }, validUntil: Date, notes: { type: String, maxlength: 4000 }, total: Number, sentAt: Date },
     personal: {
       firstName: { type: String, required: true, trim: true },
       lastName: { type: String, trim: true, default: "" },

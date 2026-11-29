@@ -6,6 +6,7 @@ import { passwordRouter } from "./passwordRouter.js";
 import { publicRouter } from "./public/index.js";
 import { adminRouter } from "./admin/index.js";
 import { chatRouter } from "./chatRouter.js";
+import { cmsPreview } from "./admin/cmsWorkspace.js";
 
 export const apiRouter = Router();
 
@@ -20,3 +21,4 @@ apiRouter.use("/password", passwordRouter);
 apiRouter.use("/admin", adminRouter);
 apiRouter.use("/chat", chatRouter);
 apiRouter.use("/", publicRouter);
+apiRouter.use(cmsPreview);

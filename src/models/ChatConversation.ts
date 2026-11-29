@@ -21,6 +21,7 @@ const chatConversationSchema = new Schema(
     locale: { type: String, default: "en" },
     /** Signed-in website customer this chat belongs to (set by POST /api/customer/chat/link); unset for guests. */
     customerId: { type: Schema.Types.ObjectId, ref: "Customer", required: false, index: true },
+    convertedEnquiry: { type: Schema.Types.ObjectId, ref: "TailorMadeEnquiry" },
     messages: { type: [chatMessageSchema], default: [] },
     status: { type: String, enum: ["open", "closed"], default: "open", index: true },
     /** Booking request the assistant prepared; only saved as a Booking when the visitor presses Confirm. */
@@ -31,7 +32,7 @@ const chatConversationSchema = new Schema(
     handoff: { requested: { type: Boolean, default: false, index: true }, reason: { type: String, default: "" }, at: Date },
     /** Lead management in the admin inbox. */
     leadStatus: { type: String, enum: ["none", "new", "contacted", "converted", "closed"], default: "none", index: true },
-    contact: { name: { type: String, default: "" }, email: { type: String, default: "" } },
+    contact: { name: { type: String, default: "" }, email: { type: String, default: "" }, phone: { type: String, default: "", maxlength: 30 } },
     staffNote: { type: String, default: "", maxlength: 4000 },
     inputTokens: { type: Number, default: 0 },
     outputTokens: { type: Number, default: 0 },

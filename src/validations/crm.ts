@@ -35,6 +35,7 @@ export const bookingCreate = z
     tour: optionalRef,
     excursion: optionalRef,
     vehicle: optionalRef,
+    pricingVehicle: shortText(80).optional(),
     customer: z.object({
       name: shortText(120).min(2, "Please enter your name"),
       email: z.email("Please enter a valid email").max(254),
@@ -70,6 +71,19 @@ export const bookingCreate = z
 export const bookingAdminUpdate = z
   .object({
     status: z.enum(BOOKING_STATUSES),
+    driver: optionalRef,
+    dispatchVehicle: optionalRef,
+    dispatchOverride: z.boolean().optional(),
+    totalPrice: z.number().finite().min(0).max(100000000),
+    depositAmount: z.number().finite().min(0).max(100000000),
+    dropLocation: shortText(200),
+    pickupTime: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$|^$/),
+    dropTime: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$|^$/),
+    flightNumber: shortText(40),
+    luggage: shortText(200),
+    specialRequests: shortText(4000),
+    itineraryUrl: z.union([z.literal(""), z.url().refine((value) => /^https?:\/\//.test(value), "Use an HTTP or HTTPS URL")]),
+    tour: optionalRef,
     assignedTo: optionalRef,
     quotedAmount: optionalNumber,
     currency: z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/),
@@ -145,6 +159,10 @@ export const tailorMadeAdminUpdate = z
     status: z.enum(ENQUIRY_STATUSES),
     assignedTo: optionalRef,
     quotedAmount: optionalNumber,
+    personal: z.object({ firstName: shortText(80).min(1), lastName: shortText(80), email: z.email(), phone, whatsapp: phone, country: shortText(80) }).partial(),
+    travel: z.object({ arrivalDate: optionalDate, departureDate: optionalDate }).partial(),
+    travelers: z.object({ adults: z.number().int().min(1).max(100), children: z.number().int().min(0).max(100), infants: z.number().int().min(0).max(50), childAges: shortText(120) }).partial(),
+    additionalRequirements: shortText(5000),
   })
   .partial();
 
@@ -159,4 +177,4 @@ export const contactCreate = z.object({
   website: honeypot,
 });
 
-export const contactAdminUpdate = z.object({ status: z.enum(["new", "read", "replied", "archived"]) });
+export const contactAdminUpdate = z.object({ status: z.enum(["new", "read", "replied", "archived", "spam"]).optional(), starred: z.boolean().optional() });

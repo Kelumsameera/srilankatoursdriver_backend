@@ -37,7 +37,8 @@ export function renderTourCard(context: TourBookingEmailContext, frontendUrl: st
   });
   if (!tour.title.trim() || !tour.slug.trim() || tour.slug === "." || tour.slug === ".." || /[\\/]/.test(tour.slug) || hasControlCharacter) return undefined;
   const origin = parsePublicHttpsUrl(frontendUrl) ?? new URL("https://srilankatoursdriver.com");
-  const locale = isLocale(context.locale) ? context.locale : "en";
+  // Keep the original language on historical Sinhala booking enquiries.
+  const locale = context.locale === "si" || isLocale(context.locale) ? context.locale : "en";
   let encodedSlug: string;
   try {
     encodedSlug = encodeURIComponent(tour.slug);

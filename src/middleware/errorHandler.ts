@@ -34,6 +34,8 @@ export function errorHandler(err: unknown, req: Request, res: Response, _next: N
     );
   } else if (err instanceof mongoose.Error.CastError) {
     apiError = ApiError.badRequest(`Invalid value for ${err.path}`);
+  } else if (err instanceof mongoose.Error.VersionError) {
+    apiError = ApiError.conflict("This record changed while you were editing it. Reload and review the latest version.");
   } else if ((err as MongoServerErrorLike)?.code === 11000) {
     const fields = Object.keys((err as MongoServerErrorLike).keyValue ?? {});
     apiError = ApiError.conflict(

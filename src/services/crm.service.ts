@@ -5,6 +5,7 @@ import { assertObjectId, escapeRegex, fingerprint, generateReference, sha256, to
 import type { ListQuery } from "../validations/common.js";
 import { env } from "../config/env.js";
 import { groupPriceFor, type GroupPrice } from "../utils/group-price.js";
+import { dispatchConflicts } from "./dispatch.service.js";
 import { notifyNewSubmission } from "./email/email.service.js";
 import type { TourBookingEmailContext } from "./email/tour-card.js";
 
@@ -66,7 +67,7 @@ export async function createBooking(input: AnyRecord, accountId?: string) {
       .lean();
     if (!tour) throw ApiError.badRequest("Selected tour is not available");
     itemTitle = tour.title;
-    const row = groupPriceFor(tour.groupPrices as GroupPrice[] | undefined, persons);
+    const row = groupPriceFor(tour.groupPrices as GroupPrice[] | undefined, persons, typeof data.pricingVehicle === "string" ? data.pricingVehicle : undefined);
     if (row) listPrice = { price: row.price, vehicle: row.vehicle, currency: tour.currency ?? "USD" };
     bookingEmailContext = {
       tour: {
@@ -302,7 +303,6 @@ export async function getCrm(kind: CrmKind, id: string) {
   query = query.populate({ path: "notes.author", select: "name" });
   const doc = await query.lean();
   if (!doc) throw ApiError.notFound(`${cfg.label} not found`);
-  if (kind === "contacts" && (doc as AnyRecord).status === "new") await ContactMessage.updateOne({ _id: id }, { status: "read" });
   return doc;
 }
 
@@ -316,9 +316,39 @@ export async function updateCrm(kind: CrmKind, id: string, patch: AnyRecord, use
     if (!user) throw ApiError.badRequest("Assigned user not found");
   }
   const before = doc.get("status");
+  if (kind === "enquiries") {
+    if (doc.get("convertedBooking") && ["personal", "travel", "travelers", "additionalRequirements"].some((key) => key in patch)) throw ApiError.conflict("Edit the linked booking after conversion");
+    for (const field of ["personal", "travel", "travelers"]) if (patch[field]) patch[field] = { ...(doc.get(field)?.toObject?.() ?? doc.get(field)), ...patch[field] };
+    const travel = patch.travel ?? doc.get("travel");
+    if (travel?.arrivalDate && travel?.departureDate && new Date(travel.departureDate) < new Date(travel.arrivalDate)) throw ApiError.badRequest("Departure must be on or after arrival");
+  }
   if (patch.customer && typeof patch.customer === "object") {
     patch = { ...patch, customer: { ...(doc.get("customer")?.toObject?.() ?? doc.get("customer")), ...(patch.customer as AnyRecord) } };
   }
+  if (kind === "bookings") {
+    const start = patch.startDate ?? doc.get("startDate");
+    const end = patch.endDate ?? doc.get("endDate") ?? start;
+    if (start && end && new Date(end) < new Date(start)) throw ApiError.badRequest("End date must be on or after start date");
+    const total = patch.totalPrice ?? doc.get("totalPrice") ?? patch.quotedAmount ?? doc.get("quotedAmount") ?? 0;
+    const deposit = patch.depositAmount ?? doc.get("depositAmount") ?? 0;
+    const paid = (doc.get("payments") ?? []).reduce((sum: number, payment: { amount: number }) => sum + payment.amount, 0);
+    const effectiveStatus = patch.status ?? doc.get("status");
+    if (effectiveStatus === "fully_paid" && (!(total > 0) || paid + 0.005 < total)) throw ApiError.badRequest("Record all payments before marking fully paid");
+    if (effectiveStatus === "deposit_paid" && (!(deposit > 0) || paid + 0.005 < deposit)) throw ApiError.badRequest("Record the required deposit before marking deposit paid");
+    if (deposit > total) throw ApiError.badRequest("Deposit cannot exceed total price");
+    if (patch.currency && patch.currency !== doc.get("currency") && doc.get("payments")?.length) throw ApiError.conflict("Currency cannot change after payments have been recorded");
+    if (patch.driver) {
+      const { Driver } = await import("../models/Driver.js");
+      if (!await Driver.exists({ _id: patch.driver, active: true })) throw ApiError.badRequest("Choose an active driver");
+    }
+    if (patch.dispatchVehicle && !await Vehicle.exists({ _id: patch.dispatchVehicle })) throw ApiError.badRequest("Vehicle not found");
+    if (patch.tour && !await Tour.exists({ _id: patch.tour })) throw ApiError.badRequest("Tour not found");
+    if (["driver", "dispatchVehicle", "startDate", "endDate", "status"].some(key => key in patch)) {
+      const conflicts = await dispatchConflicts(id, { ...doc.toObject(), ...patch });
+      if (conflicts.length && patch.dispatchOverride !== true) throw ApiError.conflict(`Dispatch override confirmation required: overlaps ${conflicts.map(row => row.reference).join(", ")}`);
+    }
+  }
+  delete patch.dispatchOverride;
   doc.set(patch);
   if (patch.status && patch.status !== before && doc.schema.path("statusHistory")) {
     doc.get("statusHistory").push({ status: patch.status, changedBy: userId, changedAt: new Date() });

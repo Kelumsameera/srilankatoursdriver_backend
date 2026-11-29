@@ -7,6 +7,9 @@ import type { PaginationMeta } from "../../utils/response.js";
 import type { PermissionModule } from "../../config/permissions.js";
 import type { TranslatableType } from "../translation/registry.js";
 import { deleteTranslationsFor } from "../translation/translation.service.js";
+import { sanitizeContent } from "../../utils/rich-text.js";
+import { recordRevision, softDelete, validatePublication } from "../cms-lifecycle.service.js";
+import { cmsModule } from "../cms-registry.js";
 
 type AnyRecord = Record<string, unknown>;
 
@@ -46,14 +49,14 @@ export interface ResourceConfig {
 }
 
 export class CrudService {
-  constructor(readonly cfg: ResourceConfig) {}
+  constructor(readonly cfg: ResourceConfig) { if (cmsModule(cfg.model.modelName)) cfg.model.schema.set("optimisticConcurrency", true); }
 
   private get model() {
     return this.cfg.model;
   }
 
   private buildFilter(q: Partial<ListQuery>): AnyRecord {
-    const filter: AnyRecord = {};
+    const filter: AnyRecord = this.model.schema.path("deletedAt") ? { deletedAt: q.trash === "true" ? { $ne: null } : null } : {};
     if (q.search && this.cfg.searchFields.length) {
       const rx = new RegExp(escapeRegex(q.search), "i");
       filter.$or = this.cfg.searchFields.map((f) => ({ [f]: rx }));
@@ -96,7 +99,7 @@ export class CrudService {
   async getById(id: string): Promise<AnyRecord> {
     assertObjectId(id);
     const doc = await this.model.findById(id).lean();
-    if (!doc) throw ApiError.notFound(`${this.cfg.label} item not found`);
+    if (!doc || doc.deletedAt) throw ApiError.notFound(`${this.cfg.label} item not found`);
     return doc as AnyRecord;
   }
 
@@ -113,7 +116,7 @@ export class CrudService {
   }
 
   async create(input: AnyRecord, userId?: string): Promise<AnyRecord> {
-    const data: AnyRecord = { ...input };
+    const data: AnyRecord = sanitizeContent({ ...input });
     if (this.cfg.slugFrom) {
       const explicit = typeof data.slug === "string" && data.slug.length > 0;
       data.slug = await this.uniqueSlug(explicit ? String(data.slug) : String(data[this.cfg.slugFrom] ?? ""), data);
@@ -126,23 +129,30 @@ export class CrudService {
       const last = await this.model.findOne({}).sort({ order: -1 }).select("order").lean<{ order?: number }>();
       data.order = (last?.order ?? 0) + 1;
     }
+    if (cmsModule(this.model.modelName)) await validatePublication(data);
     const doc = await this.model.create(data);
+    await recordRevision(this.model.modelName, doc.toObject() as AnyRecord, userId, "Created");
     return doc.toObject() as AnyRecord;
   }
 
   async update(id: string, input: AnyRecord, userId?: string): Promise<{ before: AnyRecord; after: AnyRecord }> {
     assertObjectId(id);
     const doc = await this.model.findById(id);
-    if (!doc) throw ApiError.notFound(`${this.cfg.label} item not found`);
+    if (!doc || doc.get("deletedAt")) throw ApiError.notFound(`${this.cfg.label} item not found`);
     const before = doc.toObject() as AnyRecord;
-    const data: AnyRecord = { ...input };
+    const data: AnyRecord = sanitizeContent({ ...input });
     if (this.cfg.slugFrom && "slug" in data) {
       const desired = typeof data.slug === "string" && data.slug ? String(data.slug) : String(data[this.cfg.slugFrom] ?? doc.get(this.cfg.slugFrom));
       data.slug = desired === doc.get("slug") ? desired : await this.uniqueSlug(desired, { ...before, ...data }, id);
     }
     if (this.model.schema.path("updatedBy") && userId) data.updatedBy = userId;
+    if (cmsModule(this.model.modelName)) {
+      await validatePublication({ ...before, ...data });
+      data.contentVersion = Number(before.contentVersion ?? 0) + 1;
+    }
     doc.set(data);
     await doc.save();
+    await recordRevision(this.model.modelName, doc.toObject() as AnyRecord, userId);
     return { before, after: doc.toObject() as AnyRecord };
   }
 
@@ -151,6 +161,7 @@ export class CrudService {
     const doc = await this.model.findById(id).lean<AnyRecord>();
     if (!doc) throw ApiError.notFound(`${this.cfg.label} item not found`);
     await this.cfg.beforeDelete?.(doc);
+    if (this.model.schema.path("deletedAt")) return softDelete(this.model, id);
     await this.model.deleteOne({ _id: id });
     if (this.cfg.translatable) await deleteTranslationsFor(this.cfg.translatable, id);
     await this.cfg.onDelete?.(id);
@@ -164,6 +175,10 @@ export class CrudService {
     delete copy.createdAt;
     delete copy.updatedAt;
     delete copy.__v;
+    delete copy.contentVersion;
+    delete copy.scheduledAt;
+    delete copy.deletedAt;
+    delete copy.trashedStatus;
     const titleField = this.cfg.duplicateTitleField ?? this.cfg.slugFrom;
     if (titleField && typeof copy[titleField] === "string") copy[titleField] = `${copy[titleField]} (Copy)`;
     if ("slug" in copy) copy.slug = "";

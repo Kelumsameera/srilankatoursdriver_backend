@@ -29,8 +29,8 @@ function groupByMonth(dates: Date[]) {
   return months;
 }
 
-const WON = new Set(["confirmed", "completed"]);
-const LOST = new Set(["cancelled"]);
+const WON = new Set(["confirmed", "deposit_paid", "fully_paid", "completed"]);
+const LOST = new Set(["cancelled", "no_show"]);
 
 interface AnalyticsRow {
   createdAt: Date;
@@ -129,6 +129,7 @@ export async function getDashboardStats() {
     bookingsByMonth,
     registeredCustomers,
     upcomingTrips,
+    upcomingTripsNext7Days,
   ] = await Promise.all([
     Tour.countDocuments(),
     Tour.countDocuments({ status: "published" }),
@@ -136,7 +137,7 @@ export async function getDashboardStats() {
     Vehicle.countDocuments(),
     Booking.countDocuments(),
     Booking.countDocuments({ status: "new" }),
-    Booking.countDocuments({ status: "confirmed" }),
+    Booking.countDocuments({ status: { $in: ["confirmed", "deposit_paid", "fully_paid"] } }),
     TailorMadeEnquiry.countDocuments(),
     TailorMadeEnquiry.countDocuments({ status: "new" }),
     GalleryItem.countDocuments(),
@@ -155,7 +156,8 @@ export async function getDashboardStats() {
       .select("createdAt status type itemTitle adults children quotedAmount currency account customer.country")
       .lean<AnalyticsRow[]>(),
     Customer.countDocuments(),
-    Booking.countDocuments({ status: "confirmed", startDate: { $gte: new Date(), $lte: new Date(Date.now() + 30 * 24 * 3600 * 1000) } }),
+    Booking.countDocuments({ status: { $in: ["confirmed", "deposit_paid", "fully_paid"] }, startDate: { $gte: new Date(), $lte: new Date(Date.now() + 30 * 24 * 3600 * 1000) } }),
+    Booking.find({ status: { $in: ["confirmed", "deposit_paid", "fully_paid"] }, startDate: { $gte: new Date(), $lte: new Date(Date.now() + 7 * 24 * 3600 * 1000) } }).sort({ startDate: 1 }).limit(20).select("reference customer.name itemTitle startDate status").lean(),
   ]);
 
   return {
@@ -176,6 +178,7 @@ export async function getDashboardStats() {
       newMessages,
     },
     recentBookings,
+    upcomingTripsNext7Days,
     recentEnquiries,
     recentActivity,
     bookingsByMonth: groupByMonth(bookingsByMonth.map((b) => b.createdAt)),

@@ -88,9 +88,10 @@ export const link = z.object({
   openInNewTab: z.boolean().optional(),
 });
 
-export const contentStatus = z.enum(["draft", "published", "archived"]);
+export const contentStatus = z.enum(["draft", "published", "scheduled", "archived"]);
 
 export const publishable = {
+  scheduledAt: optionalDate,
   status: contentStatus.optional(),
   featured: z.boolean().optional(),
   order: z.number().int().min(-100000).max(100000).optional(),
@@ -106,6 +107,8 @@ export const slugField = z
   .or(z.literal(""));
 
 export const listQuery = z.object({
+  unused: z.enum(["true", "false"]).optional(),
+  trash: z.enum(["true", "false"]).optional(),
   page: z.coerce.number().int().min(1).max(10_000).default(1),
   limit: z.coerce.number().int().min(1).max(100).default(20),
   search: z.string().trim().max(120).optional(),

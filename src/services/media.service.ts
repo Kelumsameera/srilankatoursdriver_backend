@@ -17,6 +17,8 @@ import {
 } from "./cloudinary/index.js";
 import { DIRECT_IMAGE_FORMATS, MAX_IMAGE_BYTES, MAX_VIDEO_BYTES, VIDEO_FORMATS, inspectUploadedFile, type InspectedFile } from "../middleware/upload.js";
 import { env } from "../config/env.js";
+import { revalidateFrontend } from "./revalidate.service.js";
+import { CMS, cmsModule, editorHref } from "./cms-registry.js";
 
 interface MetaInput {
   title?: string;
@@ -114,13 +116,19 @@ export async function uploadFiles(files: Express.Multer.File[], folder: MediaFol
   return results;
 }
 
-export async function listMedia(q: { page: number; limit: number; search?: string; resourceType?: string; folder?: string }) {
+export async function listMedia(q: { page: number; limit: number; search?: string; resourceType?: string; folder?: string; unused?: string }) {
   const filter: Record<string, unknown> = {};
   if (q.resourceType) filter.resourceType = q.resourceType;
   if (q.folder) filter.folder = new RegExp(`/${escapeRegex(q.folder)}$`);
   if (q.search) {
     const rx = new RegExp(escapeRegex(q.search), "i");
     filter.$or = [{ title: rx }, { originalFilename: rx }, { altText: rx }, { tags: rx }];
+  }
+  if (q.unused === "true") {
+    const candidates = await Media.find(filter).select("publicId").lean();
+    const unused = [];
+    for (const candidate of candidates) if (!(await findMediaUsage(candidate.publicId, 1)).length) unused.push(candidate._id);
+    filter._id = { $in: unused };
   }
   const [items, total] = await Promise.all([
     Media.find(filter).sort({ createdAt: -1 }).skip((q.page - 1) * q.limit).limit(q.limit).lean(),
@@ -139,6 +147,8 @@ export async function getMedia(id: string) {
 
 export async function updateMediaMeta(id: string, meta: MetaInput) {
   assertObjectId(id);
+  const current = await getMedia(id);
+  if (meta.altText !== undefined && !meta.altText.trim() && (await findMediaUsage(current.publicId, 1)).length) throw ApiError.conflict("This image is in use. Keep descriptive alt text.");
   const doc = await Media.findByIdAndUpdate(id, { $set: meta }, { returnDocument: "after", runValidators: true }).lean();
   if (!doc) throw ApiError.notFound("Media not found");
   return doc;
@@ -155,6 +165,8 @@ export async function replaceMediaFile(id: string, file: Express.Multer.File) {
     const info = await inspectUploadedFile(file, folder || "general");
     if (existing.resourceType !== info.resourceType) throw ApiError.badRequest(`Replacement must also be a ${existing.resourceType}`);
     const asset = await replaceMedia(existing.publicId, file.path, existing.resourceType as ResourceType);
+    await updateEmbeddedMedia(existing.publicId, asset.secureUrl, asset.version);
+    revalidateFrontend(...Object.keys(CMS));
     return persist(asset, {}, undefined);
   } finally {
     await fs.unlink(file.path).catch(() => undefined);
@@ -183,11 +195,13 @@ export interface MediaUsage {
   model: string;
   id: string;
   label: string;
+  href: string;
 }
 
 /** Finds content that embeds this asset (tours, pages, branding, SEO …). */
-export async function findMediaUsage(publicId: string, max = 20): Promise<MediaUsage[]> {
+export async function findMediaUsage(publicId: string, max = Number.MAX_SAFE_INTEGER): Promise<MediaUsage[]> {
   const usages: MediaUsage[] = [];
+  const asset = await Media.findOne({ publicId }).select("secureUrl").lean();
   for (const name of mongoose.modelNames()) {
     if (name === "Media") continue;
     const model = mongoose.model(name);
@@ -196,15 +210,20 @@ export async function findMediaUsage(publicId: string, max = 20): Promise<MediaU
       paths = publicIdPaths(model.schema as unknown as WalkableSchema);
       usagePathCache.set(name, paths);
     }
-    if (paths.length === 0) continue;
+    const mixed = ["PageSection", "ContentRevision", "ContentDraft", "Translation"].includes(name);
+    if (paths.length === 0 && !cmsModule(name) && !mixed) continue;
     const docs = await model
-      .find({ $or: paths.map((p) => ({ [p]: publicId })) })
-      .select("title name label question guestName slug key type")
-      .limit(max)
+      .find({})
       .lean<Record<string, unknown>[]>();
     for (const d of docs) {
+      const json = JSON.stringify(d);
+      if (!json.includes(publicId) && !(asset?.secureUrl && json.includes(asset.secureUrl))) continue;
       const label = ["title", "name", "label", "question", "guestName", "slug", "key", "type"].map((k) => d[k]).find((v) => typeof v === "string" && v);
-      usages.push({ model: name, id: String(d._id), label: String(label ?? d._id) });
+      const module = cmsModule(name) ?? (typeof d.module === "string" ? d.module : undefined);
+      const target = String(d.record ?? d._id);
+      const href = module ? editorHref(module, target, String(d.slug ?? (d.snapshot as Record<string, unknown> | undefined)?.slug ?? "")) : name === "Driver" ? `/admin/content/drivers/${target}` : name === "PageSection" ? "/admin/pages" : name === "BrandSetting" ? "/admin/branding" : "/admin/settings";
+      usages.push({ model: name, id: String(d._id), label: String(label ?? `${name}${d.version !== undefined ? ` version ${d.version}` : ""}`), href });
+      if (usages.length >= max) return usages;
     }
     if (usages.length >= max) break;
   }
@@ -221,19 +240,38 @@ export async function getMediaUsage(id: string) {
  * (Cloudinary answers "not found", which counts as success). Assets still used by content are only
  * deleted when `force` is set.
  */
-export async function removeMedia(id: string, opts: { force?: boolean } = {}) {
+export async function removeMedia(id: string) {
   const doc = await getMedia(id);
-  if (!opts.force) {
     const usage = await findMediaUsage(doc.publicId, 5);
     if (usage.length > 0) {
       throw ApiError.conflict(
-        `This file is still used by ${usage.map((u) => `${u.model} “${u.label}”`).join(", ")}. Remove it there first, or delete anyway.`,
+        `This file is in use. Open "Used in places" to review its references. In-use images cannot be deleted.`,
         usage.map((u) => ({ path: `${u.model}:${u.id}`, message: u.label })),
       );
     }
-  }
   if (!doc.publicId.startsWith(`${env.CLOUDINARY_ROOT_FOLDER}/`)) throw ApiError.forbidden("Media does not belong to this site");
   await deleteMedia(doc.publicId, doc.resourceType as ResourceType);
   await Media.deleteOne({ _id: doc._id });
   return doc;
+}
+
+/** Updates versioned URLs in embedded assets, rich text, revisions, translations and autosaves. */
+export async function updateEmbeddedMedia(publicId: string, secureUrl: string, version?: number) {
+  const rewrite = (value: unknown): unknown => {
+    if (typeof value === "string") return value.replace(/https?:\/\/[^\s"'<>]+/g, url => url.includes(publicId) && version ? url.replace(/\/v\d+\//, `/v${version}/`) : url);
+    if (Array.isArray(value)) return value.map(rewrite);
+    if (!value || typeof value !== "object" || value instanceof Date || value instanceof mongoose.Types.ObjectId) return value;
+    const row = value as Record<string, unknown>;
+    return { ...Object.fromEntries(Object.entries(row).map(([key, item]) => [key, rewrite(item)])), ...(row.publicId === publicId ? { url: secureUrl } : {}) };
+  };
+  for (const name of mongoose.modelNames()) {
+    if (name === "Media" || (!cmsModule(name) && !publicIdPaths(mongoose.model(name).schema).length && !["PageSection", "ContentRevision", "ContentDraft", "Translation"].includes(name))) continue;
+    const model = mongoose.model(name);
+    for await (const doc of model.find({}).lean().cursor()) {
+      if (!JSON.stringify(doc).includes(publicId)) continue;
+      const changed = rewrite(doc) as Record<string, unknown>;
+      delete changed._id; delete changed.__v;
+      await model.collection.updateOne({ _id: doc._id }, { $set: changed });
+    }
+  }
 }

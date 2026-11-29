@@ -2,6 +2,8 @@ import { Page, PageSection } from "../models/index.js";
 import { ApiError } from "../utils/ApiError.js";
 import { assertObjectId } from "../utils/helpers.js";
 import { deleteTranslationsFor } from "./translation/translation.service.js";
+import { sanitizeContent } from "../utils/rich-text.js";
+import { recordRevision, softDelete, validatePublication } from "./cms-lifecycle.service.js";
 
 type AnyRecord = Record<string, unknown>;
 
@@ -21,7 +23,7 @@ export const SYSTEM_PAGES = [
 ] as const;
 
 export async function listPages() {
-  const pages = await Page.find({}).sort({ isSystem: -1, title: 1 }).lean();
+  const pages = await Page.find({ deletedAt: null }).sort({ isSystem: -1, title: 1 }).lean();
   const counts = await PageSection.aggregate<{ _id: unknown; count: number }>([{ $group: { _id: "$page", count: { $sum: 1 } } }]);
   const map = new Map(counts.map((c) => [String(c._id), c.count]));
   return pages.map((p) => ({ ...p, sectionCount: map.get(String(p._id)) ?? 0 }));
@@ -30,23 +32,30 @@ export async function listPages() {
 export async function getPageWithSections(id: string) {
   assertObjectId(id);
   const page = await Page.findById(id).lean();
-  if (!page) throw ApiError.notFound("Page not found");
+  if (!page || page.deletedAt) throw ApiError.notFound("Page not found");
   const sections = await PageSection.find({ page: page._id }).sort({ order: 1 }).lean();
   return { ...page, sections };
 }
 
 export async function createPage(data: AnyRecord, userId?: string) {
   if ((SYSTEM_PAGES as readonly string[]).includes(String(data.slug))) throw ApiError.conflict("That slug is reserved for a system page");
-  return (await Page.create({ ...data, isSystem: false, createdBy: userId, updatedBy: userId })).toObject();
+  const clean = sanitizeContent(data);
+  await validatePublication(clean);
+  const doc = await Page.create({ ...clean, isSystem: false, createdBy: userId, updatedBy: userId });
+  await recordRevision("Page", doc.toObject(), userId, "Created");
+  return doc.toObject();
 }
 
 export async function updatePage(id: string, data: AnyRecord, userId?: string) {
   assertObjectId(id);
   const page = await Page.findById(id);
-  if (!page) throw ApiError.notFound("Page not found");
+  if (!page || page.deletedAt) throw ApiError.notFound("Page not found");
   if (page.isSystem && data.slug && data.slug !== page.slug) throw ApiError.badRequest("System page slugs cannot be changed");
-  page.set({ ...data, updatedBy: userId });
+  const clean = sanitizeContent(data);
+  await validatePublication({ ...page.toObject(), ...clean });
+  page.set({ ...clean, updatedBy: userId, contentVersion: (page.contentVersion ?? 0) + 1 });
   await page.save();
+  await recordRevision("Page", page.toObject(), userId);
   return page.toObject();
 }
 
@@ -55,12 +64,7 @@ export async function deletePage(id: string) {
   const page = await Page.findById(id);
   if (!page) throw ApiError.notFound("Page not found");
   if (page.isSystem) throw ApiError.badRequest("System pages cannot be deleted – disable their sections instead");
-  const sections = await PageSection.find({ page: page._id }).select("_id").lean();
-  await PageSection.deleteMany({ page: page._id });
-  await Promise.all(sections.map((s) => deleteTranslationsFor("pageSection", String(s._id))));
-  await deleteTranslationsFor("page", id);
-  await page.deleteOne();
-  return page.toObject();
+  return softDelete(Page, id);
 }
 
 /* ───────────── Sections ───────────── */

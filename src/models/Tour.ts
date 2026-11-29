@@ -38,6 +38,8 @@ const tourSchema = new Schema(
     priceNote: { type: String, trim: true, default: "" },
     /** Booking form price list: price by number of travellers (empty → no automatic price). */
     groupPrices: { type: [groupPriceSchema], default: [] },
+    seasonalPrices: { type: [{ name: String, from: { type: Date, required: true }, to: { type: Date, required: true }, mode: { type: String, enum: ["price", "percent", "fixed"], required: true }, amount: { type: Number, required: true }, vehicle: String, persons: Number }], default: [] },
+    relatedTours: [{ type: Schema.Types.ObjectId, ref: "Tour" }],
     startLocation: { type: String, trim: true, default: "" },
     endLocation: { type: String, trim: true, default: "" },
     destinations: [{ type: Schema.Types.ObjectId, ref: "Destination" }],

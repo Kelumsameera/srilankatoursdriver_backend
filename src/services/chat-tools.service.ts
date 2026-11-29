@@ -189,7 +189,7 @@ export async function prepareBooking(args: unknown, ctx: ToolContext) {
 
   const draft = { ...parsed.data, startDate: parsed.data.startDate.toISOString(), tourTitle: tour.title, tourSlug: a.tourSlug };
   ctx.chat.bookingDraft = draft;
-  ctx.chat.contact = { name: parsed.data.customer.name, email: parsed.data.customer.email };
+  ctx.chat.contact = { name: parsed.data.customer.name, email: parsed.data.customer.email, phone: parsed.data.customer.phone ?? "" };
   if (ctx.chat.leadStatus === "none") ctx.chat.leadStatus = "new";
   return { ok: true, status: "draft_waiting_for_visitor", note: "Tell the visitor to check the details and press Confirm below. Nothing is booked yet." };
 }

@@ -1,7 +1,7 @@
 import { Schema, model } from "mongoose";
 import { auditFields, mediaAssetSchema } from "./schemas/common.js";
 
-export const REVIEW_STATUSES = ["pending", "published", "rejected"] as const;
+export const REVIEW_STATUSES = ["draft", "published", "scheduled", "archived", "pending", "rejected"] as const;
 
 /** Genuine guest reviews only – either submitted by guests or entered by admins from a real source. */
 const reviewSchema = new Schema(

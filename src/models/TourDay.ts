@@ -12,6 +12,7 @@ export const tourDaySchema = new Schema(
     title: { type: String, required: true, trim: true },
     description: { type: String, trim: true, default: "" },
     location: { type: String, trim: true, default: "" },
+    destinations: [{ type: Schema.Types.ObjectId, ref: "Destination" }],
     overnight: { type: String, trim: true, default: "" },
     distanceKm: Number,
     travelTime: { type: String, trim: true, default: "" },

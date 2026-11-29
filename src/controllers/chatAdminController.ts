@@ -3,6 +3,8 @@ import { ChatConversation, ChatUsage } from "../models/index.js";
 import { logActivity } from "../services/activity.service.js";
 import { ApiError } from "../utils/ApiError.js";
 import { noContent, ok } from "../utils/response.js";
+import { escapeRegex } from "../utils/helpers.js";
+import { Customer } from "../models/Customer.js";
 
 /*
  * Admin → AI Chats: the conversation inbox, lead status and Gemini usage.
@@ -16,8 +18,9 @@ const USD_PER_M_OUTPUT = 2.5;
 // GET /api/admin/chats - newest chats first, filter by lead status or "wants a person"
 export async function listChats(req: Request, res: Response, next: NextFunction) {
   try {
-    const q = req.validated?.query as { page: number; limit: number; leadStatus?: string; handoff?: string };
+    const q = req.validated?.query as { page: number; limit: number; leadStatus?: string; handoff?: string; search?: string };
     const filter: Record<string, unknown> = {};
+    if (q.search) { const pattern = new RegExp(escapeRegex(q.search), "i"); filter.$or = [{ "contact.name": pattern }, { "contact.email": pattern }, { "messages.text": pattern }]; }
     if (q.leadStatus) filter.leadStatus = q.leadStatus;
     if (q.handoff) filter["handoff.requested"] = true;
     const [rows, total] = await Promise.all([
@@ -46,7 +49,12 @@ export async function getChatForAdmin(req: Request, res: Response, next: NextFun
   try {
     const chat = await ChatConversation.findById(req.params.id).lean();
     if (!chat) throw ApiError.notFound("Chat not found");
-    ok(res, chat);
+    const draft = chat.bookingDraft as { customer?: { email?: string; phone?: string } } | null;
+    const email = chat.contact?.email || draft?.customer?.email;
+    const phone = chat.contact?.phone || draft?.customer?.phone;
+    const matches = [...(email ? [{ email: email.toLowerCase() }] : []), ...(phone ? [{ phone }] : [])];
+    const customer = !chat.customerId && matches.length ? await Customer.findOne({ mergedInto: null, $or: matches }).select("_id").lean() : null;
+    ok(res, { ...chat, customerId: chat.customerId ?? customer?._id });
   } catch (error) {
     next(error);
   }
