@@ -1,0 +1,20 @@
+# Optional: local MongoDB for development (single-node replica set so transactions work).
+#   docker compose up -d
+#   MONGODB_URI=mongodb://127.0.0.1:27017/srilankatoursdriver?replicaSet=rs0&directConnection=true
+services:
+  mongo:
+    image: mongo:7
+    container_name: sltd-mongo
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "try { rs.status().ok } catch (e) { rs.initiate({_id:'rs0',members:[{_id:0,host:'127.0.0.1:27017'}]}).ok }"]
+      interval: 5s
+      timeout: 10s
+      retries: 20
+
+volumes:
+  mongo-data:

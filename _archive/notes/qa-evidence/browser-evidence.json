@@ -1,0 +1,1824 @@
+{
+  "results": [
+    {
+      "locale": "en",
+      "dir": "ltr",
+      "heading": "Colombo City",
+      "canonical": "http://localhost:3000/en/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Colombo City",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Colombo City",
+          "description": "Colombo is Sri Lanka's commercial capital blending colonial heritage, modern skyscrapers, beaches, shopping malls, and vibrant nightlife. Landmarks include the Lotus Tower, Galle Face Green, Pettah Market, and Beira Lake.",
+          "url": "http://localhost:3000/en/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "http://localhost:3000/en"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Destinations",
+              "item": "http://localhost:3000/en/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Colombo City"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          },
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "si",
+      "dir": "ltr",
+      "heading": "කොළඹ නගරය",
+      "canonical": "http://localhost:3000/si/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "කොළඹ නගරය",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "කොළඹ නගරය",
+          "description": "කොළඹ ශ්‍රී ලංකාවේ වාණිජ අගනුවරය. යටත් විජිත උරුමය, නූතන গগනතලය, වෙරළ, සාප්පු සංකීර්ණ සහ ජීවමාන රාත්‍රී ජීවිතය එකට ගෙන ගොස් ඇත. ලෝටස් ටවර්, ගාලු රශ් හරිත, පේටා වෙළඳ සංකීර්ණය සහ බේරා විල ප්‍රධාන ස්ථාන වේ.",
+          "url": "http://localhost:3000/si/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "මුල් පිටුව",
+              "item": "http://localhost:3000/si"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Destinations",
+              "item": "http://localhost:3000/si/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "කොළඹ නගරය"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          },
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "ta",
+      "dir": "ltr",
+      "heading": "கொழும்பு நகரம்",
+      "canonical": "http://localhost:3000/ta/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "கொழும்பு நகரம்",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "கொழும்பு நகரம்",
+          "description": "கொழும்பு இலங்கையின் வணிக தலைநகரம். காலனித்துவ பாரம்பரியம், நவீன கட்டிடங்கள், கடற்கரைகள், கொள்முதல் மையங்கள் மற்றும் இரவு நேர வாழ்க்கையை ஒருங்கிணைக்கிறது. முக்கிய இடங்கள்: லோட்டஸ் டவர், கால்லே பேஸ் கிரீன், பெட்டா சந்தை மற்றும் பெய்ரா ஏரி.",
+          "url": "http://localhost:3000/ta/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "முகப்பு",
+              "item": "http://localhost:3000/ta"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "இடங்கள்",
+              "item": "http://localhost:3000/ta/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "கொழும்பு நகரம்"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "de",
+      "dir": "ltr",
+      "heading": "Colombo Stadt",
+      "canonical": "http://localhost:3000/de/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Colombo Stadt",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Colombo Stadt",
+          "description": "Colombo, die Handelshauptstadt Sri Lankas, verbindet koloniales Erbe, moderne Hochhäuser, Strände, Einkaufszentren und lebhaftes Nachtleben. Zu den Sehenswürdigkeiten gehören der Lotus Turm, die Galle Face Green, der Pettah Markt und der Beira See.",
+          "url": "http://localhost:3000/de/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Startseite",
+              "item": "http://localhost:3000/de"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Reiseziele",
+              "item": "http://localhost:3000/de/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Colombo Stadt"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "fr",
+      "dir": "ltr",
+      "heading": "Ville de Colombo",
+      "canonical": "http://localhost:3000/fr/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Ville de Colombo",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Ville de Colombo",
+          "description": "Colombo, la capitale commerciale du Sri Lanka, mêle patrimoine colonial, gratte ciels modernes, plages, centres commerciaux et vie nocturne animée. Parmi ses monuments : la Tour du Lotus, Galle Face Green, le marché de Pettah et le lac Beira.",
+          "url": "http://localhost:3000/fr/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "http://localhost:3000/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Destinations",
+              "item": "http://localhost:3000/fr/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Ville de Colombo"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "es",
+      "dir": "ltr",
+      "heading": "Ciudad de Colombo",
+      "canonical": "http://localhost:3000/es/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Ciudad de Colombo",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Ciudad de Colombo",
+          "description": "Colombo, la capital comercial de Sri Lanka, mezcla patrimonio colonial, rascacielos modernos, playas, centros comerciales y animada vida nocturna. Sus monumentos incluyen la Torre del Loto, Galle Face Green, el Mercado Pettah y el Lago Beira.",
+          "url": "http://localhost:3000/es/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "http://localhost:3000/es"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Destinos",
+              "item": "http://localhost:3000/es/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Ciudad de Colombo"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "it",
+      "dir": "ltr",
+      "heading": "Città di Colombo",
+      "canonical": "http://localhost:3000/it/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Città di Colombo",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Città di Colombo",
+          "description": "Colombo, capitale commerciale dello Sri Lanka, fonde patrimonio coloniale, grattacieli moderni, spiagge, centri commerciali e vivace vita notturna. Tra i punti di riferimento: la Torre del Loto, Galle Face Green, il Mercato di Pettah e il Lago Beira.",
+          "url": "http://localhost:3000/it/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "http://localhost:3000/it"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Destinazioni",
+              "item": "http://localhost:3000/it/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Città di Colombo"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "zh",
+      "dir": "ltr",
+      "heading": "科伦坡市",
+      "canonical": "http://localhost:3000/zh/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "科伦坡市",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "科伦坡市",
+          "description": "科伦坡是斯里兰卡的商业首都，融合了殖民遗产、现代摩天大楼、海滩、购物中心和充满活力的夜生活。著名景点包括莲花塔、加勒费斯绿地、佩塔市场和贝拉湖。",
+          "url": "http://localhost:3000/zh/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "http://localhost:3000/zh"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "目的地",
+              "item": "http://localhost:3000/zh/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "科伦坡市"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "ja",
+      "dir": "ltr",
+      "heading": "コロンボ市",
+      "canonical": "http://localhost:3000/ja/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "コロンボ市",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "コロンボ市",
+          "description": "コロンボはスリランカの商業首都で、植民地遺産、近代的な高層ビル、ビーチ、ショッピングモール、活気ある夜の街が共存しています。主な名所はロータスタワー、ガレ・フェイス・グリーン、ペタ市場、ベイラ湖などです。",
+          "url": "http://localhost:3000/ja/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "ホーム",
+              "item": "http://localhost:3000/ja"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "旅行先",
+              "item": "http://localhost:3000/ja/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "コロンボ市"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "ko",
+      "dir": "ltr",
+      "heading": "콜롬보 시",
+      "canonical": "http://localhost:3000/ko/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "콜롬보 시",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "콜롬보 시",
+          "description": "콜롬보는 스리랑카의 상업 수도로, 식민지 유산, 현대적인 고층 빌딩, 해변, 쇼핑몰, 활기찬 나이트라이프가 어우러져 있습니다. 주요 명소로는 로터스 타워, 갈레 페이스 그린, 페타 시장, 베이라 호수 등이 있습니다.",
+          "url": "http://localhost:3000/ko/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "홈",
+              "item": "http://localhost:3000/ko"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "여행지",
+              "item": "http://localhost:3000/ko/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "콜롬보 시"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "ru",
+      "dir": "ltr",
+      "heading": "Город Коломбо",
+      "canonical": "http://localhost:3000/ru/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Город Коломбо",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Город Коломбо",
+          "description": "Коломбо — коммерческая столица Шри Ланки, где сочетаются колониальное наследие, современные небоскрёбы, пляжи, торговые центры и яркая ночная жизнь. Среди достопримечательностей — Башня Лотоса, Галле Фэйс Грин, рынок Петтах и озеро Бейра.",
+          "url": "http://localhost:3000/ru/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "http://localhost:3000/ru"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Направления",
+              "item": "http://localhost:3000/ru/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Город Коломбо"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "ar",
+      "dir": "rtl",
+      "heading": "مدينة كولومبو",
+      "canonical": "http://localhost:3000/ar/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "مدينة كولومبو",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "مدينة كولومبو",
+          "description": "كولومبو، العاصمة التجارية لسريلانكا، تمزج بين الإرث الاستعماري والناطحات السحاب الحديثة والشواطئ والمراكز التجارية والحياة الليلية النابضة. تشمل المعالم برج اللوتس وغالي فيس غرين وسوق بيتاه وبحيرة بييرا.",
+          "url": "http://localhost:3000/ar/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "الرئيسية",
+              "item": "http://localhost:3000/ar"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "الوجهات",
+              "item": "http://localhost:3000/ar/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "مدينة كولومبو"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "hi",
+      "dir": "ltr",
+      "heading": "कोलंबो शहर",
+      "canonical": "http://localhost:3000/hi/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "कोलंबो शहर",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "कोलंबो शहर",
+          "description": "कोलंबो श्रीलंका की वाणिज्यिक राजधानी है जो औपनिवेशिक विरासत, आधुनिक ऊंची इमारतों, समुद्र तटों, शॉपिंग मॉल और जीवंत नाइटलाइफ का मिश्रण है। प्रमुख स्थलों में लोटस टॉवर, गैले फेस ग्रीन, पेट्टाह बाज़ार और बीरा झील शामिल हैं।",
+          "url": "http://localhost:3000/hi/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "होम",
+              "item": "http://localhost:3000/hi"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "गंतव्य",
+              "item": "http://localhost:3000/hi/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "कोलंबो शहर"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    },
+    {
+      "locale": "pt",
+      "dir": "ltr",
+      "heading": "Cidade de Colombo",
+      "canonical": "http://localhost:3000/pt/destinations/colombo-city",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        },
+        {
+          "locale": "si-LK",
+          "href": "http://localhost:3000/si/destinations/colombo-city"
+        },
+        {
+          "locale": "ta-LK",
+          "href": "http://localhost:3000/ta/destinations/colombo-city"
+        },
+        {
+          "locale": "de",
+          "href": "http://localhost:3000/de/destinations/colombo-city"
+        },
+        {
+          "locale": "fr",
+          "href": "http://localhost:3000/fr/destinations/colombo-city"
+        },
+        {
+          "locale": "es",
+          "href": "http://localhost:3000/es/destinations/colombo-city"
+        },
+        {
+          "locale": "it",
+          "href": "http://localhost:3000/it/destinations/colombo-city"
+        },
+        {
+          "locale": "zh-CN",
+          "href": "http://localhost:3000/zh/destinations/colombo-city"
+        },
+        {
+          "locale": "ja",
+          "href": "http://localhost:3000/ja/destinations/colombo-city"
+        },
+        {
+          "locale": "ko",
+          "href": "http://localhost:3000/ko/destinations/colombo-city"
+        },
+        {
+          "locale": "ru",
+          "href": "http://localhost:3000/ru/destinations/colombo-city"
+        },
+        {
+          "locale": "ar",
+          "href": "http://localhost:3000/ar/destinations/colombo-city"
+        },
+        {
+          "locale": "hi",
+          "href": "http://localhost:3000/hi/destinations/colombo-city"
+        },
+        {
+          "locale": "pt",
+          "href": "http://localhost:3000/pt/destinations/colombo-city"
+        },
+        {
+          "locale": "x-default",
+          "href": "http://localhost:3000/en/destinations/colombo-city"
+        }
+      ],
+      "ogTitle": "Cidade de Colombo",
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          "name": "Cidade de Colombo",
+          "description": "Colombo, a capital comercial do Sri Lanka, combina património colonial, arranha céus modernos, praias, centros comerciais e vida noturna animada. Os principais pontos de interesse incluem a Torre do Lótus, Galle Face Green, o Mercado de Pettah e o Lago Beira.",
+          "url": "http://localhost:3000/pt/destinations/colombo-city",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403409/srilankatoursdriver/destinations/zip-destinationscolombo-city.jpg"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "http://localhost:3000/pt"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Destinos",
+              "item": "http://localhost:3000/pt/destinations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Cidade de Colombo"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "Sri Lanka Tours Driver",
+          "url": "https://www.srilankatoursdriver.com",
+          "logo": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "image": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+          "email": "info@srilankatoursdriver.com",
+          "telephone": "+94769300334",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No:96, Maddawaththa, Halthota, Bandaragama, Sri Lanka, 12530",
+            "addressCountry": "LK"
+          },
+          "hasMap": "https://goo.gl/maps/jyHJkiXsQ3Vz1JTQA",
+          "sameAs": [
+            "https://web.facebook.com/srilankatoursdriver?_rdc=1&_rdr#",
+            "https://www.instagram.com/srilankatoursdriver/",
+            "https://www.youtube.com/channel/UC2CNnfA5zDLKQjtV7ogxwdA",
+            "https://www.tripadvisor.com/Profile/SLankaToursDriver?fid=c58b99c2-c43f-4520-8ae6-7d237b607543",
+            "https://x.com/SLToursDriver"
+          ]
+        }
+      ],
+      "brokenImages": []
+    }
+  ],
+  "accessibility": [
+    {
+      "page": "home-desktop",
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "page": "home-mobile",
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "page": "destination-desktop",
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "page": "destination-mobile",
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "page": "home-landscape",
+      "violations": [],
+      "overflow": false
+    }
+  ],
+  "pageErrors": []
+}

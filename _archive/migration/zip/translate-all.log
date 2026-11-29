@@ -1,0 +1,2510 @@
+    [35mdb[39m: "test"
+✓ tour Galle One Day Tour (13 fields)
+✓ tour Kandy One Day Tour (13 fields)
+✓ tour Sigiriya One Day Tour (85 fields)
+✓ tour Udawalawa One Day Tour (85 fields)
+✓ tour 05 Days Down South Tour (89 fields)
+✓ tour 05 Days Down South Tour with Hotels (198 fields)
+✓ tour 05 Days East Coast Tour (152 fields)
+✓ tour 05 Days East Coast Tour with Hotels (202 fields)
+✓ tour 08 Days Down South Tour (101 fields)
+✓ tour 08 Days Down South Tour with Hotels (161 fields)
+✓ tour 08 Days East Coast Tour (481 fields)
+✓ tour 08 Days East Coast Tour with Hotels (419 fields)
+✓ tour 10 Days Down South Tour (132 fields)
+✓ tour 10 Days Down South Tour with Hotels (313 fields)
+[03:02:26] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ tour 10 Days East Coast Tour (401 fields)
+[03:02:35] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ tour 10 Days East Coast Tour with Hotels (401 fields)
+[03:02:46] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ tour 12 Days Down South Tour (712 fields)
+[03:03:03] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ tour 12 Days South Coast Tour with Hotels (527 fields)
+[03:03:17] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ tour 12 Days East Coast Tour (540 fields)
+[03:03:30] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ tour 12 Days East Coast Tour with Hotels (540 fields)
+✓ destination Old Parliament Building (10 fields)
+✓ destination Jami Ul-Alfar Mosque (7 fields)
+✓ destination Colombo City (9 fields)
+✓ destination Gangaramaya Temple (7 fields)
+✓ destination Galle Face Green (17 fields)
+✓ destination Kelaniya Raja Maha Viharaya (15 fields)
+✓ destination Yala National Park (12 fields)
+✓ destination St Marys Church Negombo (10 fields)
+[03:04:12] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Colombo Airport (12 fields)
+[03:04:20] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Colombo (22 fields)
+[03:04:29] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Kandy (22 fields)
+[03:04:38] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Galle (22 fields)
+[03:04:46] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Ella (22 fields)
+[03:04:55] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Nuwara Eliya (22 fields)
+[03:05:03] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Sigiriya (22 fields)
+[03:05:12] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Anuradhapura (22 fields)
+✓ excursion Polonnaruwa (10 fields)
+[03:05:25] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Mirissa (22 fields)
+[03:05:33] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Hikkaduwa (22 fields)
+[03:05:41] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Trincomalee (22 fields)
+[03:05:50] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Pasikuda (22 fields)
+✓ excursion Tissamaharama (Yala) (10 fields)
+[03:06:03] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Udawalawa (22 fields)
+[03:06:11] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Negombo (22 fields)
+[03:06:20] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ excursion Kalutara (22 fields)
+✓ excursion Jaffna (10 fields)
+[03:06:33] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Honda Fit Shuttle (25 fields)
+[03:06:44] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Toyota Prius (25 fields)
+[03:06:55] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Toyota Axio (25 fields)
+[03:07:05] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Honda Grace (25 fields)
+[03:07:16] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Toyota KDH Highroof (33 fields)
+[03:07:26] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Toyota KDH Flatroof VIP Van (33 fields)
+[03:07:36] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ vehicle Toyota Coaster AC Bus (32 fields)
+[03:07:47] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ faq How do I book a tour? (36 fields)
+[03:07:55] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ faq Can I change the itinerary? (36 fields)
+[03:08:04] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ faq Can you pick me up from the airport? (36 fields)
+[03:08:12] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ faq What vehicles do you use? (36 fields)
+[03:08:20] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ faq When is the best time to visit Sri Lanka? (36 fields)
+[03:08:29] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ faq How can I contact you? (36 fields)
+[03:08:37] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ heroMedia Discover Sri Lanka with your own private driver (60 fields)
+[03:08:45] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ heroMedia Ancient kingdoms and the Lion Rock (60 fields)
+[03:08:53] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ heroMedia Misty hills and the Nine Arch Bridge (60 fields)
+[03:09:00] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ heroMedia Golden beaches and whale watching (60 fields)
+[03:09:08] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Sri Lanka Tours Driver (24 fields)
+[03:09:15] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Sri Lanka Tours (24 fields)
+[03:09:39] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Destinations (24 fields)
+[03:09:46] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Excursions (24 fields)
+[03:09:53] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Our Vehicles (24 fields)
+[03:10:01] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Tailor-Made Tours (24 fields)
+[03:10:09] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Gallery (24 fields)
+[03:10:16] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Travel Blog (24 fields)
+[03:10:23] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Guest Reviews (24 fields)
+[03:10:31] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Contact Us (24 fields)
+[03:10:38] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Book Your Trip (24 fields)
+[03:10:45] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Frequently Asked Questions (24 fields)
+[03:10:52] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Privacy Policy (24 fields)
+[03:11:03] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Terms & Conditions (24 fields)
+[03:11:14] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ page Cookie Policy (24 fields)
+[03:11:25] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Design your perfect Sri Lanka journey (60 fields)
+[03:11:33] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Find us on TripAdvisor (36 fields)
+[03:11:40] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Our vehicles (48 fields)
+[03:11:48] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection What our guests say (36 fields)
+[03:11:54] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Your island, your pace, your driver (132 fields)
+[03:12:03] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Gallery (48 fields)
+[03:12:09] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Excursions & activities (48 fields)
+[03:12:17] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Tips & inspiration (36 fields)
+[03:12:24] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Guest shorts (36 fields)
+[03:12:31] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Popular tours (48 fields)
+[03:12:39] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Discover Sri Lanka (48 fields)
+[03:12:47] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Ready to explore Sri Lanka? (48 fields)
+[03:12:55] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ pageSection Can't find the perfect tour? (36 fields)
+[03:13:02] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Vehicles (12 fields)
+[03:13:09] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Blog (12 fields)
+[03:13:15] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Tours (12 fields)
+[03:13:22] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Home (12 fields)
+[03:13:28] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Excursions (12 fields)
+[03:13:34] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Tailor-Made Tours (12 fields)
+[03:13:41] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Contact (12 fields)
+[03:13:47] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Book Now (12 fields)
+[03:13:54] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Destinations (12 fields)
+[03:14:00] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ navigationItem Gallery (12 fields)
+[03:14:06] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Safari (12 fields)
+[03:14:13] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Wildlife (12 fields)
+[03:14:19] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Beach (12 fields)
+[03:14:26] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Hiking (12 fields)
+[03:14:32] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Surfing (12 fields)
+[03:14:39] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Culture (12 fields)
+[03:14:45] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Adventure (12 fields)
+[03:14:54] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Tea (12 fields)
+[03:15:00] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Food (12 fields)
+[03:15:07] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Whale Watching (12 fields)
+[03:15:13] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Water Sports (12 fields)
+[03:15:20] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Cultural & Heritage (12 fields)
+[03:15:27] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Hill Country (12 fields)
+[03:15:33] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Beach & Coast (12 fields)
+[03:15:40] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Wildlife & Nature (12 fields)
+[03:15:46] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Round Tours (12 fields)
+[03:15:52] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Cultural Triangle (12 fields)
+[03:15:59] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Hill Country (12 fields)
+[03:16:05] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category South Coast (12 fields)
+[03:16:12] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category West Coast (12 fields)
+[03:16:19] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category National Parks (12 fields)
+[03:16:25] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Car (12 fields)
+[03:16:32] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Van (12 fields)
+[03:16:39] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Coach (12 fields)
+[03:16:45] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category SUV (12 fields)
+[03:16:52] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Travel Tips (12 fields)
+[03:16:58] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Destinations (12 fields)
+[03:17:04] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Culture & Food (12 fields)
+[03:17:11] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Itineraries (12 fields)
+[03:17:18] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Landscapes (12 fields)
+[03:17:24] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Wildlife (12 fields)
+[03:17:31] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Culture (12 fields)
+[03:17:37] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Beaches (12 fields)
+[03:17:44] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Guests (12 fields)
+[03:17:52] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Heritage (12 fields)
+[03:18:00] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Religious (12 fields)
+[03:18:07] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category City (12 fields)
+[03:18:14] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Nature (12 fields)
+[03:18:20] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Wildlife (12 fields)
+[03:18:26] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category City (12 fields)
+[03:18:33] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Nature (12 fields)
+[03:18:39] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Day Tours (12 fields)
+[03:18:46] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category Down South Tours (12 fields)
+[03:18:52] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ category East Coast Tours (12 fields)
+[03:18:59] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Sigiriya Rock Fortress (36 fields)
+[03:19:07] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Kandy Temple of the Tooth (36 fields)
+[03:19:15] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Ella Nine Arch Bridge (36 fields)
+[03:19:22] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Mirissa Beach (36 fields)
+[03:19:29] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Udawalawe Safari (36 fields)
+[03:19:36] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Luxury Hotel in Habarana (36 fields)
+[03:19:43] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Kandy Hotel View (36 fields)
+[03:19:51] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Ella Mountain View (36 fields)
+[03:19:58] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Beach Hotel Mirissa (36 fields)
+[03:20:06] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Negombo Lagoon (36 fields)
+[03:20:13] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Dambulla Cave Temple (36 fields)
+[03:20:20] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Ella Rock View (36 fields)
+[03:20:27] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Yala Safari Jeep (36 fields)
+[03:20:35] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Pasikuda Beach (36 fields)
+[03:20:42] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ galleryItem Pigeon Island (36 fields)
+[03:20:49] [33mWARN[39m (26472): [36mTranslation failed[39m
+    [35mlocale[39m: "si"
+    err: {
+      "type": "ApiError",
+      "message": "Free Google Translate error (302)",
+      "stack":
+          ApiError: Free Google Translate error (302)
+              at Object.translate (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\providers.ts:151:37)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async generateTranslations (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\src\services\translation\translation.service.ts:220:40)
+              at async <anonymous> (C:\Users\samee\OneDrive\Documents\code\srilankatoursdriver\backend\migration\zip\scripts\translate-all.ts:31:19)
+      "aggregateErrors": [],
+      "statusCode": 502,
+      "errors": [],
+      "code": "TRANSLATION_ERROR",
+      "name": "ApiError"
+    }
+✗ siteSetting srilankatoursdriver (216 fields)
+{
+ "items": 161,
+ "deeplChars": 248430,
+ "freeGoogleChars": 21474,
+ "failures": 136
+}
+tour "10 Days East Coast Tour" si: Free Google Translate error (302)
+tour "10 Days East Coast Tour with Hotels" si: Free Google Translate error (302)
+tour "12 Days Down South Tour" si: Free Google Translate error (302)
+tour "12 Days South Coast Tour with Hotels" si: Free Google Translate error (302)
+tour "12 Days East Coast Tour" si: Free Google Translate error (302)
+tour "12 Days East Coast Tour with Hotels" si: Free Google Translate error (302)
+excursion "Colombo Airport" si: Free Google Translate error (302)
+excursion "Colombo" si: Free Google Translate error (302)
+excursion "Kandy" si: Free Google Translate error (302)
+excursion "Galle" si: Free Google Translate error (302)
+excursion "Ella" si: Free Google Translate error (302)
+excursion "Nuwara Eliya" si: Free Google Translate error (302)
+excursion "Sigiriya" si: Free Google Translate error (302)
+excursion "Anuradhapura" si: Free Google Translate error (302)
+excursion "Mirissa" si: Free Google Translate error (302)
+excursion "Hikkaduwa" si: Free Google Translate error (302)
+excursion "Trincomalee" si: Free Google Translate error (302)
+excursion "Pasikuda" si: Free Google Translate error (302)
+excursion "Udawalawa" si: Free Google Translate error (302)
+excursion "Negombo" si: Free Google Translate error (302)
+excursion "Kalutara" si: Free Google Translate error (302)
+vehicle "Honda Fit Shuttle" si: Free Google Translate error (302)
+vehicle "Toyota Prius" si: Free Google Translate error (302)
+vehicle "Toyota Axio" si: Free Google Translate error (302)
+vehicle "Honda Grace" si: Free Google Translate error (302)
+vehicle "Toyota KDH Highroof" si: Free Google Translate error (302)
+vehicle "Toyota KDH Flatroof VIP Van" si: Free Google Translate error (302)
+vehicle "Toyota Coaster AC Bus" si: Free Google Translate error (302)
+faq "How do I book a tour?" si: Free Google Translate error (302)
+faq "Can I change the itinerary?" si: Free Google Translate error (302)

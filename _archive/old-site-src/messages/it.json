@@ -1,0 +1,446 @@
+{
+  "nav": {
+    "home": "Home",
+    "tours": "Tour",
+    "destinations": "Destinazioni",
+    "excursions": "Escursioni",
+    "vehicles": "Veicoli",
+    "tailorMade": "Tour su Misura",
+    "contact": "Contatti",
+    "about": "Chi Siamo",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "tagline": "Esperienza di Lusso",
+    "brand": "Miglior Autista e Guida dello Sri Lanka",
+    "subtitle": "Scopri la Perla dell'Oceano Indiano",
+    "cta": "Esplora i Tour",
+    "ctaContact": "Contattaci"
+  },
+  "tours": {
+    "sectionLabel": "Consigliati",
+    "tagline": "Tour Privato con Autista e Guida · Sri Lanka",
+    "heading": "Pacchetti Tour Esclusivi",
+    "season": "(da Novembre ad Aprile)",
+    "seasonDesc": "Il periodo migliore per visitare la costa meridionale dello Sri Lanka è tra novembre e metà maggio, con un clima perfetto e mari calmi. Lo Sri Lanka è una destinazione per tutto l'anno!",
+    "viewAll": "Vedi Tutti i Tour",
+    "viewDetails": "Vedi Dettagli →",
+    "from": "Da",
+    "days": "Giorni",
+    "day": "Giorno",
+    "maxPeople": "Max {count} Persone",
+    "perPerson": "/ persona",
+    "duration": "Durata",
+    "priceFrom": "Prezzo da",
+    "maxGroup": "Gruppo Max",
+    "pricePerPerson": "Prezzo per persona",
+    "minimumPeople": "Minimo {count} persone",
+    "minAge": "Età Min",
+    "pax": "pers.",
+    "overview": "Panoramica del Tour",
+    "itinerary": "Itinerario Dettagliato",
+    "included": "Cosa è Incluso",
+    "notIncluded": "Non Incluso",
+    "similarTours": "Ti Potrebbe Piacere Anche",
+    "similarDesc": "Tour simili che consigliamo",
+    "bookThis": "Prenota questo Tour",
+    "sending": "Invio della richiesta...",
+    "sent": "✓ Richiesta Inviata",
+    "error": "Errore – Riprova",
+    "reserveYour": "Prenota il tuo Tour",
+    "noPayment": "🔒 Nessun pagamento richiesto ora",
+    "freeCancellation": "Cancellazione gratuita",
+    "fastResponse": "Risposta rapida",
+    "contactDirectly": "O contattaci direttamente:",
+    "exploreTour": "Esplora il Tour",
+    "planPrivate": "Pianifica un Tour Privato di un Giorno",
+    "luxuryDayTrips": "Gite di un giorno di lusso",
+    "oneDayPackages": "Pacchetti premium di un giorno",
+    "oneDayDesc": "Poco tempo ma tanta voglia di avventura? Le nostre escursioni di un giorno sono pensate per mostrarvi il meglio dello Sri Lanka in un unico, indimenticabile giorno.",
+    "upToGuests": "Fino a {count} Ospiti"
+  },
+  "vehicles": {
+    "whatsNew": "Novità",
+    "heading": "La Migliore Flotta di Veicoli a Noleggio in Sri Lanka",
+    "desc": "Forniamo i migliori autisti multilingue per",
+    "viewAll": "Visualizza tutti i veicoli",
+    "viewDetails": "Visualizza dettagli",
+    "rentalInSL": "Noleggio in Sri Lanka",
+    "overview": "Panoramica",
+    "features": "Caratteristiche principali",
+    "passengers": "Passeggeri",
+    "transmission": "Trasmissione",
+    "fuel": "Carburante",
+    "rating": "Valutazione",
+    "driverTitle": "Autista esperto",
+    "experience": "Esperienza",
+    "included": "Cosa è incluso",
+    "excluded": "Esclusioni",
+    "parkingFees": "Parcheggi e pedaggi",
+    "entryTickets": "Biglietti d'ingresso",
+    "startsFrom": "A partire da",
+    "day": "giorno",
+    "minBooking": "Prenotazione min.",
+    "mileage": "Limite chilometraggio",
+    "disclaimer": "* Nessun costo nascosto. Pagamento diretto all'autista.",
+    "auto": "Automatico",
+    "petrol": "Benzina"
+  },
+  "about": {
+    "title": "Informazioni su Sri Lanka Tours Driver",
+    "label": "Chi Siamo",
+    "heading": "Ti Aiutiamo nella",
+    "headingHighlight": "Pianificazione",
+    "headingEnd": "del tuo Viaggio",
+    "desc1": "Sole tutto l'anno, spiagge dorate, città antiche, safari e persone meravigliose in un paradiso tropicale: lo Sri Lanka offre un'esperienza di viaggio indimenticabile. Siamo un team autorizzato con sede a Colombo.",
+    "desc2": "Con oltre un decennio di esperienza, creiamo viaggi privati e personalizzati che ti connettono con il vero cuore dello Sri Lanka.",
+    "checklist": {
+      "item1": "Guide professioniste autorizzate dal governo",
+      "item2": "Tour privati — nessun gruppo condiviso",
+      "item3": "Disponibili 24/7 per la tua assistenza",
+      "item4": "Prezzi trasparenti e tutto incluso"
+    },
+    "cta": "Contattaci"
+  },
+  "stats": {
+    "experience": "Anni di Esperienza",
+    "travelers": "Viaggiatori Felici",
+    "support": "Supporto Disponibile",
+    "certified": "Autorizzato e Certificato"
+  },
+  "whyUs": {
+    "label": "Perché Sceglierci",
+    "heading": "Rendiamo Semplice l'intero Processo",
+    "travelConfidence": "Viaggia con",
+    "confidence": "Fiducia",
+    "features": {
+      "agent": {
+        "title": "Miglior Agente di Viaggio",
+        "desc": "Operatore turistico di lusso leader che offre esperienze di viaggio premium in tutto lo Sri Lanka."
+      },
+      "places": {
+        "title": "Luoghi Splendidi",
+        "desc": "Spiagge dorate, città antiche, safari naturalistici e paesaggi paradisiaci tutto l'anno."
+      },
+      "tailor": {
+        "title": "Tour su Misura",
+        "desc": "Tour privati completamente personalizzati in base al tuo comfort e alle tue preferenze."
+      },
+      "transport": {
+        "title": "Trasporto Privato",
+        "desc": "Veicoli moderni e confortevoli con autisti multilingue professionisti."
+      },
+      "price": {
+        "title": "Miglior Prezzo Garantito",
+        "desc": "Qualità del servizio premium che rispecchia ogni dollaro investito."
+      },
+      "booking": {
+        "title": "Prenotazione VIP Rapida",
+        "desc": "Risposta prioritaria via WhatsApp ed Email — supporto concierge 24/7."
+      },
+      "licensed": {
+        "title": "Guide Autorizzate",
+        "desc": "Tutte le nostre guide sono professionisti autorizzati dal governo con sede a Colombo."
+      },
+      "rated": {
+        "title": "Servizio a 5 Stelle",
+        "desc": "Costantemente lodati su TripAdvisor per l'eccezionale ospitalità e conoscenza locale."
+      },
+      "private": {
+        "title": "Privato e Personalizzato",
+        "desc": "Ogni viaggio è su misura per il tuo gruppo: niente autobus condivisi, niente estranei."
+      },
+      "passionate": {
+        "title": "Passione per lo Sri Lanka",
+        "desc": "Siamo locali che amano questa isola e vogliamo che tu la viva al meglio."
+      },
+      "pata": {
+        "title": "Certificato PATA e Turismo",
+        "desc": "Membri riconosciuti dello Sri Lanka Tourism e della Pacific Asia Travel Association."
+      },
+      "transparent": {
+        "title": "Prezzi Trasparenti",
+        "desc": "Nessun costo nascosto. Prezzi chiari e anticipati per viaggiare in totale tranquillità."
+      }
+    }
+  },
+  "destinations": {
+    "label": "Migliori Destinazioni",
+    "heading": "Destinazioni Popolari in Sri Lanka",
+    "explore": "Esplora"
+  },
+  "contact": {
+    "title": "Contattaci",
+    "noWait": "Non aspettare oltre",
+    "cta": "Contattaci in qualsiasi momento!",
+    "name": "Nome Completo",
+    "namePlaceholder": "Il tuo nome completo",
+    "email": "Indirizzo Email",
+    "emailPlaceholder": "tua.email@esempio.it",
+    "whatsapp": "Numero WhatsApp",
+    "date": "Data del Viaggio",
+    "time": "Orario di Prelievo",
+    "notes": "Richieste Speciali / Note",
+    "notesPlaceholder": "Requisiti dietetici, fermate extra, numero di persone, ecc...",
+    "submit": "Invia Messaggio",
+    "nameRequired": "Per favore inserisci il tuo nome e la tua email."
+  },
+  "trustBar": {
+    "accredited": "Accreditato e Riconosciuto",
+    "trustedBy": "Scelto dalle Autorità del Turismo",
+    "stayConnected": "Rimani Connesso",
+    "followUs": "Seguici sui Social Media",
+    "available247": "Siamo qui per te 24/7",
+    "planDream": "Pianifichiamo il tuo Viaggio da Sogno",
+    "planDesc": "Il nostro team è pronto a creare il tuo viaggio perfetto in Sri Lanka.",
+    "callUs": "Chiamaci quando vuoi",
+    "emailUs": "Inviaci un'email",
+    "whatsappDesc": "Risposte rapide garantite",
+    "tagline": "⚡ Risposte rapide su WhatsApp • Pianificazione personalizzata • Miglior prezzo garantito"
+  },
+  "footer": {
+    "brand": "Sri Lanka Best Tours Driver",
+    "desc": "Tour privati di lusso in tutto lo Sri Lanka con autisti professionisti. Viaggia in totale comfort, esplora con stile.",
+    "quickLinks": "Link Rapidi",
+    "gallery": "Galleria",
+    "about": "Chi Siamo",
+    "tours": "Tour",
+    "contact": "Contatti",
+    "newsletter": "Ricevi Offerte di Lusso",
+    "emailPlaceholder": "La tua email",
+    "subscribe": "Iscriviti",
+    "copyright": "Sri Lanka Tours Driver — Tutti i diritti riservati",
+    "subscribed": "Iscrizione avvenuta con successo!"
+  },
+  "rates": {
+    "title": "Tariffe dei Pacchetti Tour",
+    "subtitle": "Tariffe Fisse dall'Aeroporto (CMB)",
+    "headers": {
+      "destination": "Destinazione",
+      "car": "Auto (USD)",
+      "van": "Van (USD)",
+      "bus": "Autobus (USD)",
+      "duration": "Durata Est.",
+      "distance": "Distanza"
+    },
+    "units": {
+      "km": "km"
+    },
+    "destinations": {
+      "airport": "Aeroporto (CMB)",
+      "aluthgama": "Aluthgama",
+      "anuradhapura": "Anuradhapura",
+      "arugam-bay": "Arugam Bay",
+      "beruwala": "Beruwala",
+      "colombo": "Colombo",
+      "dambulla": "Dambulla",
+      "ella": "Ella",
+      "galle": "Galle",
+      "hikkaduwa": "Hikkaduwa",
+      "kalutara": "Kalutara",
+      "kandy": "Kandy",
+      "mirissa": "Mirissa",
+      "negombo": "Negombo",
+      "nuwara-eliya": "Nuwara Eliya",
+      "pasikuda": "Pasikuda",
+      "sigiriya-habarana": "Sigiriya (Habarana)",
+      "trincomalee": "Trincomalee",
+      "udawalawa": "Udawalawa"
+    }
+  },
+  "booking": {
+    "fullName": "Nome Completo",
+    "namePlaceholder": "Il tuo nome",
+    "required": "*",
+    "email": "Indirizzo Email",
+    "emailPlaceholder": "tua.email@esempio.it",
+    "whatsapp": "Numero WhatsApp",
+    "date": "Data del Viaggio",
+    "time": "Orario di Prelievo",
+    "notes": "Richieste Speciali / Note",
+    "notesPlaceholder": "Esigenze alimentari, fermate, numero di persone...",
+    "bookTour": "Prenota questo Tour",
+    "sending": "Invio della richiesta...",
+    "sent": "✓ Richiesta Inviata",
+    "error": "Errore – Riprova",
+    "whatsappOpened": "WhatsApp è stato aperto — conferma la tua prenotazione lì.",
+    "noPayment": "🔒 Nessun pagamento richiesto ora",
+    "freeCancellation": "Cancellazione gratuita",
+    "fastResponse": "Risposta rapida",
+    "contactDirectly": "O contattaci direttamente:",
+    "from": "da",
+    "reserveYour": "Prenota il tuo Tour",
+    "perPerson": "/ persona",
+    "people": "Numero di persone",
+    "minimumPeople": "Minimo {count} persone",
+    "minimumPeopleError": "Sono richieste almeno {count} persone.",
+    "pricePerPerson": "Prezzo per persona",
+    "estimatedTotal": "Totale stimato"
+  },
+  "loader": {
+    "tagline": "Esplora l'Isola del Paradiso 🌴",
+    "loading": "Caricamento della tua avventura..."
+  },
+  "languageSwitcher": {
+    "label": "Lingua"
+  },
+  "destinationPage": {
+    "travelGuide": "Guida di Viaggio",
+    "subtitle": "Scopri i luoghi più belli della Perla dell'Océano Indiano.",
+    "pearl": "Perla dell'Oceano Indiano",
+    "planYourVisit": "Pianifica la tua Visita",
+    "contactUs": "Contattaci per i dettagli",
+    "needHelp": "Hai bisogno di aiuto?",
+    "speakToSpecialist": "Parla con i nostri specialisti",
+    "planTourHere": "Pianifica un Tour Qui",
+    "moreDestinations": "Altre Destinazioni",
+    "viewAll": "Vedi tutto",
+    "bestTime": "Periodo migliore",
+    "categories": {
+      "Heritage": "Patrimonio",
+      "Religious": "Religioso",
+      "City": "Città",
+      "Nature": "Natura",
+      "Wildlife": "Fauna selvatica"
+    },
+    "destinations": {
+      "old-parliament-building": {
+        "title": "Vecchio Palazzo del Parlamento",
+        "category": "Patrimonio",
+        "description": "Completato nel 1930, è una splendida struttura neobarocca."
+      },
+      "jami-ul-alfar-mosque": {
+        "title": "Moschea Jami Ul-Alfar",
+        "category": "Religioso",
+        "description": "Famosa per la sua facciata a strisce bianche e rosse."
+      },
+      "colombo-city": {
+        "title": "Città di Colombo",
+        "category": "Città",
+        "description": "La capitale commerciale, tra eredità coloniale e modernità."
+      },
+      "gangaramaya-temple": {
+        "title": "Tempio di Gangaramaya",
+        "category": "Religioso",
+        "description": "Uno dei templi più importanti e antichi di Colombo."
+      }
+    }
+  },
+  "excursions": {
+    "title": "I Nostri Viaggi",
+    "label": "Escursioni",
+    "explore": "Esplora",
+    "subtitle": "Scopri le esperienze più belle attraverso la perla dell'Oceano Indiano.",
+    "searchPlaceholder": "Cerca escursioni...",
+    "allCategories": "Tutte",
+    "sortLabel": "Ordina",
+    "sortAZ": "A - Z",
+    "sortZA": "Z - A",
+    "footerTagline": "Perla dell'Oceano Indiano"
+  },
+  "excursionPage": {
+    "details": "Dettagli",
+    "price": "Prezzo a persona",
+    "whatsIncluded": "Cosa è Incluso",
+    "planCustomTour": "Pianifica un Tour su Misura",
+    "excursionInfo": "Informazioni",
+    "pickupTime": "Orario",
+    "contactUs": "Contattaci per maggiori dettagli",
+    "needHelp": "Hai bisogno di aiuto?",
+    "speakToSpecialist": "Parla con uno Specialista",
+    "moreExcursions": "Altre Escursioni",
+    "viewAll": "Vedi Tutto",
+    "categories": {
+      "Heritage": "Patrimonio",
+      "Religious": "Religioso",
+      "City": "Città",
+      "Nature": "Natura",
+      "Wildlife": "Fauna selvatica",
+      "Cultural": "Culturale",
+      "Beach": "Spiaggia"
+    }
+  },
+  "seasonal": {
+    "label": "Selezione stagionale",
+    "heading": "Pacchetti stagionali",
+    "season": "(Maggio a Settembre)",
+    "description": "Esplora i nostri pacchetti stagionali esclusivi progettati per i momenti migliori."
+  },
+  "specialOffer": {
+    "label": "Offerte Speciali",
+    "heading": "Offerte Esclusive"
+  },
+  "tailorMade": {
+    "label": "Tour su misura",
+    "heading": "Progetta il tuo Viaggio Perfetto",
+    "desc": "Personalizza ogni dettaglio della tua avventura in Sri Lanka. I nostri esperti creeranno un itinerario unico per te.",
+    "whyChooseUs": "Perché sceglierci?",
+    "step1": "Preferenze di Viaggio",
+    "step2": "Attività della Vacanza",
+    "step3": "Alloggio e Pasti",
+    "step4": "Dettagli del Viaggio",
+    "step5": "Informazioni di Contatto",
+    "vehicleType": "Tipo di Veicolo",
+    "transportMethod": "Metodo di Trasporto",
+    "accommodation": "Tipo di Alloggio",
+    "mealPlan": "Piano Pasti (Opzionale)",
+    "startDate": "Data di Inizio",
+    "endDate": "Data di Fine",
+    "phName": "Nome Completo",
+    "phEmail": "Indirizzo Email",
+    "btnSubmit": "Invia la mia Richiesta",
+    "btnSending": "Invio codice...",
+    "tags": ["Media 14 giorni", "100% Privato", "Guide Esperte"],
+    "styles": {
+      "relaxed": "Rilassato",
+      "moderate": "Moderato",
+      "active": "Attivo",
+      "luxury": "Lusso"
+    },
+    "vehicles": {
+      "car": "Auto",
+      "van": "Van",
+      "bus": "Autobus"
+    },
+    "methods": {
+      "private": "Autista Privato",
+      "self": "Guida Autonoma",
+      "public": "Trasporto Pubblico",
+      "combo": "Combinazione"
+    },
+    "accTypes": {
+      "3star": "3 Stelle",
+      "4star": "4 Stelle",
+      "5star": "5 Stelle",
+      "own": "Organizzo io"
+    },
+    "meals": {
+      "roomOnly": "Solo camera",
+      "bb": "Colazione",
+      "hb": "Mezza Pensione",
+      "fb": "Pensione Completa",
+      "allInc": "All Inclusive"
+    },
+    "activities": {
+      "nature": "Natura e Safari",
+      "culture": "Patrimonio Culturale",
+      "beach": "Relax in Spiaggia",
+      "trekking": "Trekking e Scalate",
+      "activity": "Attività e Giochi",
+      "boat": "Gite in Barca",
+      "train": "Viaggi in Treno",
+      "factory": "Visite alle Fabbriche",
+      "watersports": "Sport Acquatici",
+      "diving": "Sub e Snorkeling",
+      "whales": "Avvistamento Balene"
+    }
+  },
+  "testimonials": {
+    "label": "Recensioni",
+    "heading": "Cosa Dicono i Nostri Ospiti"
+  },
+  "gallery": {
+    "label": "Galleria",
+    "heading": "Momenti dallo Sri Lanka"
+  }
+}

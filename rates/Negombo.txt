@@ -1,0 +1,24 @@
+Our Rates
+Destination	Car	Van	Estimated Duration	Mileage (Km)
+Airport	8,000LKR	10,000LKR	0.3 Hours	10Km
+Aluthgama	30,000LKR	38,000LKR	1.5 Hours (Toll Road)	110Km
+Anuradhapura	35,000LKR	42,000LKR	4 Hours	170Km
+Arugam Bay	67,000LKR	78,000LKR	6.3 Hours (Toll Road)	420Km
+Beruwala	28,000LKR	34,000LKR	2 Hours (Toll Road)	105Km
+Colombo	16,000LKR	21,000LKR	1 Hours (Toll Road)	36Km
+Dambulla	30,000LKR	38,000LKR	2.5 Hours (Toll Road)	135Km
+Ella	55,000LKR	65,000LKR	5.1 Hours (Toll Road)	340Km
+Galle	32,000LKR	39,000LKR	2.3 Hours (Toll Road)	155Km
+Hikkaduwa	30,000LKR	37,000LKR	2.2 Hours (Toll Road)	150Km
+Jaffna	63,000LKR	70,000LKR	7.3 Hours	365Km
+Kalpitiya	33,000LKR	40,000LKR	3.2 Hours	135Km
+Kalutara	26,000LKR	33,000LKR	1.4 Hours (Toll Road)	90Km
+Kandy	28,000LKR	34,000LKR	3 Hours (Toll Road)	120Km
+Mirissa	38,000LKR	45,000LKR	3 Hours (Toll Road)	185Km
+Nuwara Eliya	40,000LKR	48,000LKR	5.1 Hours	165Km
+Pasikuda	56,000LKR	65,000LKR	5.4 Hours (Toll Road)	275Km
+Pinnawala	27,000LKR	32,000LKR	2.1 Hours	80Km
+Sigiriya (Habarana)	32,000LKR	40,000LKR	3.3 Hours (Toll Road)	155Km
+Tissamaharama (Yala)	43,000LKR	52,000LKR	4.2 Hours (Toll Road)	295Km
+Trincomalee	46,000LKR	53,000LKR	4.3 Hours (Toll Road)	240Km
+Udawalawa	50,000LKR	58,000LKR	3.5 Hours (Toll Road)	265Km

@@ -1,0 +1,44 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "frontend"
+      ],
+      "port": 3000,
+      "env": {
+        "SWC_NATIVE_BINDING_CACHE": "C:\\Users\\samee\\.swcc"
+      }
+    },
+    {
+      "name": "backend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "backend"
+      ],
+      "port": 5000
+    },
+    {
+      "name": "backend-qa",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "backend"
+      ],
+      "port": 5000,
+      "env": {
+        "MONGODB_URI": "mongodb://127.0.0.1:27017/sltd_qa"
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "locales": [
+    {
+      "locale": "en",
+      "status": 200,
+      "nameChanged": false,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "si",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "ta",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "de",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "fr",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "es",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "it",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "zh",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "ja",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "ko",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "ru",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "ar",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "hi",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    },
+    {
+      "locale": "pt",
+      "status": 200,
+      "nameChanged": true,
+      "subtitle": false,
+      "experiences": 0,
+      "description": true,
+      "image": true,
+      "coordinates": false
+    }
+  ],
+  "api": [
+    {
+      "route": "destinations/not-a-real-destination-qa",
+      "status": 404
+    },
+    {
+      "route": "admin/destinations",
+      "status": 401
+    },
+    {
+      "route": "auth/me",
+      "status": 401
+    },
+    {
+      "route": "hero?locale=en",
+      "status": 200
+    },
+    {
+      "route": "branding",
+      "status": 200
+    }
+  ],
+  "cors": {
+    "allowedOrigin": "http://localhost:3000",
+    "credentials": "true",
+    "untrustedOriginHeader": null
+  }
+}

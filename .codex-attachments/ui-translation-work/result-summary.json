@@ -1,0 +1,54 @@
+[
+  {
+    "locale": "ar",
+    "translatedMessages": 190
+  },
+  {
+    "locale": "de",
+    "translatedMessages": 199
+  },
+  {
+    "locale": "es",
+    "translatedMessages": 192
+  },
+  {
+    "locale": "fr",
+    "translatedMessages": 205
+  },
+  {
+    "locale": "hi",
+    "translatedMessages": 190
+  },
+  {
+    "locale": "it",
+    "translatedMessages": 196
+  },
+  {
+    "locale": "ja",
+    "translatedMessages": 190
+  },
+  {
+    "locale": "ko",
+    "translatedMessages": 190
+  },
+  {
+    "locale": "pt",
+    "translatedMessages": 194
+  },
+  {
+    "locale": "ru",
+    "translatedMessages": 190
+  },
+  {
+    "locale": "si",
+    "translatedMessages": 126
+  },
+  {
+    "locale": "ta",
+    "translatedMessages": 188
+  },
+  {
+    "locale": "zh",
+    "translatedMessages": 190
+  }
+]

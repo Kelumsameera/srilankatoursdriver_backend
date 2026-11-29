@@ -1,0 +1,58 @@
+{
+  "backend": {
+    "branch": "fix/first-party-auth-cookies",
+    "status": [
+      " M src/models/Destination.ts",
+      " M src/services/public.service.ts",
+      " M src/services/settings.service.ts",
+      " M src/services/translation/registry.ts",
+      " M src/validations/content.ts",
+      "?? scripts/",
+      "?? tests/"
+    ],
+    "head": "48559a56999d40f99afd393c03ea0986dd8c0a60"
+  },
+  "frontend": {
+    "branch": "main",
+    "status": [
+      " M .gitignore",
+      " M messages/ar.json",
+      " M messages/de.json",
+      " M messages/en.json",
+      " M messages/es.json",
+      " M messages/fr.json",
+      " M messages/hi.json",
+      " M messages/it.json",
+      " M messages/ja.json",
+      " M messages/ko.json",
+      " M messages/pt.json",
+      " M messages/ru.json",
+      " M messages/si.json",
+      " M messages/ta.json",
+      " M messages/zh.json",
+      " M package.json",
+      " M playwright.config.ts",
+      " M src/app/[locale]/destinations/[slug]/page.tsx",
+      " M src/components/sections/HeroSlider.tsx",
+      " M src/components/sections/PageRenderer.tsx",
+      " M src/components/site/Breadcrumbs.tsx",
+      " M src/components/site/SiteHeader.tsx",
+      " M src/components/site/TransferRates.tsx",
+      " M src/features/admin/resources.ts",
+      " M src/lib/cloudinary-loader.ts",
+      " M src/types/cms.ts",
+      "?? e2e/",
+      "?? public/images/video-placeholder.svg",
+      "?? src/components/site/DestinationMap.tsx",
+      "?? src/components/site/FeaturedExperiences.tsx",
+      "?? src/lib/destination-map.ts",
+      "?? src/lib/hero-media.ts",
+      "?? src/lib/sri-lanka-coastline.ts",
+      "?? tests/destination-cms.test.ts",
+      "?? tests/destination-locales.test.ts",
+      "?? tests/destination-map.test.ts",
+      "?? tests/hero-media.test.ts"
+    ],
+    "head": "081c0c80c143670cecd1510f0df680303c6da9df"
+  }
+}

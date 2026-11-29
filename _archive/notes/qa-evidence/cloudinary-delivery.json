@@ -1,0 +1,66 @@
+[
+  {
+    "slide": 1,
+    "kind": "video",
+    "status": 206,
+    "contentType": "video/mp4; codecs=avc1",
+    "range": "bytes 0-1023/5740774",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 1,
+    "kind": "poster",
+    "status": 206,
+    "contentType": "image/jpeg",
+    "range": "bytes 0-1023/205868",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 1,
+    "kind": "video",
+    "status": 206,
+    "contentType": "video/mp4; codecs=avc1",
+    "range": "bytes 0-1023/1487462",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 1,
+    "kind": "poster",
+    "status": 206,
+    "contentType": "image/jpeg",
+    "range": "bytes 0-1023/107945",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 2,
+    "kind": "video",
+    "status": 206,
+    "contentType": "video/mp4; codecs=avc1",
+    "range": "bytes 0-1023/6712117",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 2,
+    "kind": "poster",
+    "status": 206,
+    "contentType": "image/jpeg",
+    "range": "bytes 0-1023/237898",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 3,
+    "kind": "video",
+    "status": 206,
+    "contentType": "video/mp4; codecs=avc1",
+    "range": "bytes 0-1023/975333",
+    "acceptRanges": "bytes"
+  },
+  {
+    "slide": 3,
+    "kind": "poster",
+    "status": 206,
+    "contentType": "image/jpeg",
+    "range": "bytes 0-1023/22079",
+    "acceptRanges": "bytes"
+  }
+]

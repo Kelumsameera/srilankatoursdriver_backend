@@ -1,0 +1,261 @@
+{
+  "runtime": "development",
+  "note": "Single local Chromium run. LCP/CLS are page-entry observations through slide switching; not field CWV. Cross-origin transferSize=0 can mean unavailable. No INP measured.",
+  "results": [
+    {
+      "width": 390,
+      "startupMs": 2118,
+      "slides": [
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.mp4",
+          "currentTime": 0.024347,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791487260/srilankatoursdriver/hero/dyrlis98tl4z7rstyngg.mp4",
+          "currentTime": 0.560235,
+          "paused": false,
+          "readyState": 2,
+          "error": null
+        },
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.mp4",
+          "currentTime": 0.233736,
+          "paused": false,
+          "readyState": 3,
+          "error": null
+        },
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791403522/srilankatoursdriver/hero/zip-heromirissa.mp4",
+          "currentTime": 0.065833,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        }
+      ],
+      "timing": {
+        "lcp": 944,
+        "cls": 0.0006797846153846153,
+        "resources": [
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_256,c_limit/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+            "duration": 474.09999999403954,
+            "transferSize": 6303
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/f_auto,q_auto,w_640,c_limit/so_1/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.jpg",
+            "duration": 445.8999999910593,
+            "transferSize": 45303
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/so_1,w_1280,c_limit,q_auto,f_jpg/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.jpg",
+            "duration": 684,
+            "transferSize": 206168
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_384,c_limit/v1791403471/srilankatoursdriver/tours/zip-toursgalle-one-day-tour.jpg",
+            "duration": 270.70000000298023,
+            "transferSize": 11028
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_256,c_limit/v1791403473/srilankatoursdriver/tours/zip-tourskandy-one-day-tour.jpg",
+            "duration": 247.20000000298023,
+            "transferSize": 8277
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_256,c_limit/v1791403475/srilankatoursdriver/tours/zip-tourssigiriya-one-day-tour.jpg",
+            "duration": 264.8999999910593,
+            "transferSize": 10387
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_640,c_limit/v1791403484/srilankatoursdriver/tours/zip-tours05-days-down-south-tour.jpg",
+            "duration": 480.70000000298023,
+            "transferSize": 27389
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_256,c_limit/v1791403484/srilankatoursdriver/tours/zip-tours05-days-down-south-tour.jpg",
+            "duration": 482.6000000089407,
+            "transferSize": 7967
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.mp4",
+            "duration": 10733.800000011921,
+            "transferSize": 5741074
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791487283/srilankatoursdriver/hero/woonfit9vnnnr9slpbli.png",
+            "duration": 7978.600000008941,
+            "transferSize": 2971669
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_640,c_limit/v1791487283/srilankatoursdriver/hero/woonfit9vnnnr9slpbli.png",
+            "duration": 768.2999999970198,
+            "transferSize": 45422
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791487260/srilankatoursdriver/hero/dyrlis98tl4z7rstyngg.mp4",
+            "duration": 8370,
+            "transferSize": 300
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/so_1,w_1280,c_limit,q_auto,f_jpg/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.jpg",
+            "duration": 4775.0999999940395,
+            "transferSize": 238198
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/f_auto,q_auto,w_640,c_limit/so_1/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.jpg",
+            "duration": 2410.2000000029802,
+            "transferSize": 56614
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403523/srilankatoursdriver/hero/zip-heromirissa-poster.webp",
+            "duration": 807.5,
+            "transferSize": 38058
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_640,c_limit/v1791403523/srilankatoursdriver/hero/zip-heromirissa-poster.webp",
+            "duration": 800.7999999970198,
+            "transferSize": 15933
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "startupMs": 1741,
+      "slides": [
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.mp4",
+          "currentTime": 0.152745,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791487260/srilankatoursdriver/hero/dyrlis98tl4z7rstyngg.mp4",
+          "currentTime": 0.07105,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.mp4",
+          "currentTime": 0.053561,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        {
+          "src": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791403522/srilankatoursdriver/hero/zip-heromirissa.mp4",
+          "currentTime": 0.093073,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        }
+      ],
+      "timing": {
+        "lcp": 868,
+        "cls": 0.0008475072187258873,
+        "resources": [
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_256,c_limit/v1791369735/srilankatoursdriver/branding/logo_zzhadr.png",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/f_auto,q_auto,w_1920,c_limit/so_1/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.jpg",
+            "duration": 534.5,
+            "transferSize": 310189
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/so_1,w_1280,c_limit,q_auto,f_jpg/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.jpg",
+            "duration": 4.4000000059604645,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/f_auto,q_auto,w_256,c_limit/so_1/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_256,c_limit/v1791487283/srilankatoursdriver/hero/woonfit9vnnnr9slpbli.png",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/f_auto,q_auto,w_640,c_limit/so_1/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_1920,c_limit/v1791403523/srilankatoursdriver/hero/zip-heromirissa-poster.webp",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_640,c_limit/v1791403471/srilankatoursdriver/tours/zip-toursgalle-one-day-tour.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_384,c_limit/v1791403473/srilankatoursdriver/tours/zip-tourskandy-one-day-tour.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_384,c_limit/v1791403475/srilankatoursdriver/tours/zip-tourssigiriya-one-day-tour.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_750,c_limit/v1791403484/srilankatoursdriver/tours/zip-tours05-days-down-south-tour.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791370233/srilankatoursdriver/hero/yssj1pmjrstbqikja3tp.mp4",
+            "duration": 89.70000000298023,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791487283/srilankatoursdriver/hero/woonfit9vnnnr9slpbli.png",
+            "duration": 15,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/f_auto,q_auto,w_1920,c_limit/v1791487283/srilankatoursdriver/hero/woonfit9vnnnr9slpbli.png",
+            "duration": 350.90000000596046,
+            "transferSize": 220666
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791487260/srilankatoursdriver/hero/dyrlis98tl4z7rstyngg.mp4",
+            "duration": 477.59999999403954,
+            "transferSize": 586696
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/so_1,w_1280,c_limit,q_auto,f_jpg/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.jpg",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/f_auto,q_auto,w_1920,c_limit/so_1/v1791485587/srilankatoursdriver/hero/j1n9ysodfmxjikqesvui.jpg",
+            "duration": 290.20000000298023,
+            "transferSize": 258597
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/image/upload/v1791403523/srilankatoursdriver/hero/zip-heromirissa-poster.webp",
+            "duration": 0,
+            "transferSize": 0
+          },
+          {
+            "name": "https://res.cloudinary.com/m3vlxnsr/video/upload/q_auto,vc_h264,f_mp4,w_1280,c_limit/v1791403522/srilankatoursdriver/hero/zip-heromirissa.mp4",
+            "duration": 1.5,
+            "transferSize": 0
+          }
+        ]
+      }
+    }
+  ]
+}
