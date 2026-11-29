@@ -1,0 +1,940 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens – "luxury Sri Lankan tourism": deep forest greens, tropical green,
+ * warm gold and earthy sand. Admin → Theme overrides the --brand-* and --theme-* variables at runtime
+ * (a <style> block from the [locale] layout).
+ */
+:root {
+  --brand-primary: #0f3d2e;
+  --brand-secondary: #1f7a4d;
+  --brand-accent: #c99a3b;
+  /* Darker / lighter greens of the brand (dark bands, hero overlays, footer). Admin → Theme recalculates them from
+     the primary and secondary colours when those change (src/lib/theme.ts); these are the original values. */
+  --brand-darkest: #04170f;
+  --brand-dark: #08261a;
+  --brand-deep: #155239;
+  --brand-bright: #2b9563;
+  /* Site Appearance colours (Admin → Theme, src/lib/theme.ts). Defaults = the original design. */
+  --theme-background: #faf6ec;
+  --theme-surface: #ffffff;
+  --theme-text: #17201b;
+  --theme-muted: #5d6b63;
+  --theme-border: #ece2cf;
+  --theme-success: #15803d;
+  --theme-warning: #b45309;
+  --theme-error: #b91c1c;
+
+  /* Colours that change in dark mode. Light values = the original design. */
+  --tone-heading: #08261a;
+  --tone-brand: var(--brand-primary);
+  --tone-brand-soft: #155239;
+  --tone-gold-ink: #89621c;
+  --tone-earth-700: #6b4f3a;
+  --tone-earth-500: #9a7a5f;
+  --tone-sand-100: #f3ead7;
+  --tone-forest-50: #f1f7f3;
+  --tone-forest-100: #e3efe8;
+  --tone-gold-100: #f8efdc;
+}
+
+/*
+ * Dark mode (Admin → Theme → Mode, visitor toggle in the header). The --theme-* colours come from the theme's dark
+ * palette (the <style> block from the layout); these tones follow them. Dark bands (forest-800/900/950), gold
+ * buttons and photos keep their colours.
+ */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --tone-heading: var(--theme-text);
+  --tone-brand: var(--brand-secondary);
+  --tone-brand-soft: var(--brand-secondary);
+  --tone-gold-ink: var(--brand-accent);
+  --tone-earth-700: var(--theme-muted);
+  --tone-earth-500: var(--theme-muted);
+  --tone-sand-100: color-mix(in oklab, var(--theme-surface) 55%, var(--theme-background));
+  --tone-forest-50: color-mix(in oklab, var(--brand-secondary) 14%, var(--theme-surface));
+  --tone-forest-100: color-mix(in oklab, var(--brand-secondary) 22%, var(--theme-surface));
+  --tone-gold-100: color-mix(in oklab, var(--brand-accent) 16%, var(--theme-surface));
+}
+
+/* dark: utilities for the few places that need their own dark colour (e.g. dark:bg-red-950/40) */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Admin dark mode (sun/moon button in the admin top bar). The admin is built from slate greys, white cards and
+ * light status tints, so dark mode re-points those palette colours instead of changing every component:
+ * the grey scale is inverted, white surfaces become dark panels and tints become dark tints with light text.
+ * The sidebar uses white-based text, so it looks the same in both modes.
+ */
+html[data-site="admin"][data-theme="dark"] {
+  color-scheme: dark;
+  --admin-surface: #121c18;
+  --color-slate-50: #0b1310;
+  --color-slate-100: #18241f;
+  --color-slate-200: #24332c;
+  --color-slate-300: #34463d;
+  --color-slate-400: #6b7f75;
+  --color-slate-500: #8a9b92;
+  --color-slate-600: #a9b8b0;
+  --color-slate-700: #c7d3cc;
+  --color-slate-800: #dfe7e2;
+  --color-slate-900: #eef3f0;
+  --color-slate-950: #f7faf8;
+  --color-emerald-50: #0f2a1f;
+  --color-emerald-700: #6ee7b7;
+  --color-amber-50: #2d2210;
+  --color-amber-200: #5b4318;
+  --color-amber-700: #fcd34d;
+  --color-amber-800: #fde68a;
+  --color-red-50: #2e1414;
+  --color-red-200: #5c2424;
+  --color-red-700: #fca5a5;
+  --color-sky-50: #0c2433;
+  --color-sky-700: #7dd3fc;
+  --color-violet-50: #211a38;
+  --color-violet-700: #c4b5fd;
+}
+html[data-site="admin"][data-theme="dark"] :is(.bg-white, .hover\:bg-white:hover) {
+  background-color: var(--admin-surface);
+}
+html[data-site="admin"][data-theme="dark"] :is(.bg-white\/90, .bg-white\/95, .bg-white\/80) {
+  background-color: rgb(18 28 24 / 0.9);
+}
+html[data-site="admin"][data-theme="dark"] :is(.bg-forest-50, .bg-forest-100) {
+  background-color: #17301f;
+}
+/* Green text links and active tabs: lighter green on dark panels */
+html[data-site="admin"][data-theme="dark"] :is(.text-forest-600, .text-forest-700, .text-forest-800, .hover\:text-forest-700:hover) {
+  color: #6fcf97;
+}
+/* Chart grid lines, empty rings and empty heat-map cells (SVG attributes) */
+html[data-site="admin"][data-theme="dark"] [stroke="#e8e7e1"] {
+  stroke: #24332c;
+}
+html[data-site="admin"][data-theme="dark"] [stroke="#c3c2b7"] {
+  stroke: #34463d;
+}
+html[data-site="admin"][data-theme="dark"] [stroke="#eef0f2"] {
+  stroke: #24332c;
+}
+html[data-site="admin"][data-theme="dark"] [fill="#f1f4f8"] {
+  fill: #18241f;
+}
+html[data-site="admin"][data-theme="dark"] [stroke="#fff"] {
+  stroke: var(--admin-surface);
+}
+
+@theme inline {
+  --font-sans: var(--font-travel-sans, "Poppins"), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-travel-display, "Playfair Display"), ui-serif, Georgia, serif;
+
+  --color-forest-950: var(--brand-darkest);
+  --color-forest-900: var(--brand-dark);
+  --color-forest-800: var(--brand-primary);
+  --color-forest-700: var(--brand-deep);
+  --color-forest-600: var(--brand-secondary);
+  --color-forest-500: var(--brand-bright);
+  --color-forest-100: var(--tone-forest-100);
+  --color-forest-50: var(--tone-forest-50);
+
+  --color-gold-600: var(--tone-gold-ink);
+  --color-gold-500: var(--brand-accent);
+  --color-gold-400: #dcb76a;
+  --color-gold-200: #efdcb1;
+  --color-gold-100: var(--tone-gold-100);
+
+  --color-sand-50: var(--theme-background);
+  --color-sand-100: var(--tone-sand-100);
+  --color-sand-200: var(--theme-border);
+  --color-earth-700: var(--tone-earth-700);
+  --color-earth-500: var(--tone-earth-500);
+  --color-ink: var(--theme-text);
+  --color-muted: var(--theme-muted);
+  --color-surface: var(--theme-surface);
+  --color-line: var(--theme-border);
+  --color-success: var(--theme-success);
+  --color-warning: var(--theme-warning);
+  --color-danger: var(--theme-error);
+  /* Semantic text colours (dark-mode aware) and fixed cream text for dark bands */
+  --color-heading: var(--tone-heading);
+  --color-brand: var(--tone-brand);
+  --color-brand-soft: var(--tone-brand-soft);
+  --color-cream: #faf6ec;
+  --color-whatsapp: #25d366;
+
+  --shadow-soft: 0 10px 40px -12px rgb(8 38 26 / 0.18);
+  --shadow-card: 0 2px 10px -2px rgb(8 38 26 / 0.08), 0 18px 40px -24px rgb(8 38 26 / 0.25);
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-ken-burns: ken-burns 18s ease-out both;
+  --animate-marquee: marquee var(--marquee-duration, 45s) linear infinite;
+}
+
+/*
+ * Fluid type and spacing tokens, shared by every public page. clamp() grows smoothly from phone to desktop,
+ * so pages need no per-breakpoint font sizes. Tailwind turns each token into a utility:
+ *   --text-h2         -> text-h2       --tracking-label  -> tracking-label
+ *   --spacing-section -> py-section, mt-section …     --spacing-grid -> gap-grid
+ * Desktop-exact: at desktop width (1440px) each token is exactly the Tailwind size it replaces (size AND line height),
+ * so desktop pages look the same; only phones and tablets get the smaller, fluid sizes.
+ * The smallest size is 12px (text-caption): use it instead of text-[10px], text-[11px], text-[0.7rem], text-[0.72rem].
+ */
+@theme {
+  --text-caption: 0.75rem; /* 12px. No line height of its own: inherits, like the text-[0.72rem] values it replaces */
+  --text-small: clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem); /* desktop = text-sm */
+  --text-small--line-height: calc(1.25 / 0.875);
+  --text-body: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem); /* desktop = text-base */
+  --text-body--line-height: 1.5;
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.125rem); /* desktop = text-lg */
+  --text-lead--line-height: calc(1.75 / 1.125);
+  --text-h3: clamp(1.125rem, 1rem + 0.4vw, 1.25rem); /* desktop = text-xl */
+  --text-h3--line-height: calc(1.75 / 1.25);
+  --text-h2: clamp(1.5rem, 1.2rem + 0.9vw, 1.875rem); /* desktop = text-3xl */
+  --text-h2--line-height: calc(2.25 / 1.875);
+  --text-h1: clamp(2rem, 1.5rem + 2.6vw, 3.75rem); /* desktop = text-6xl */
+  --text-h1--line-height: 1;
+  --text-display: clamp(2.25rem, 1.6rem + 3.4vw, 4.5rem); /* desktop = text-7xl */
+  --text-display--line-height: 1;
+
+  /* Letter spacing for small uppercase labels (replaces tracking-[0.18em] / tracking-[0.2em]) */
+  --tracking-label: 0.18em;
+  --tracking-eyebrow: 0.22em;
+
+  /* Vertical space between page sections, between blocks inside a section, and between cards in a grid */
+  --spacing-section: clamp(4rem, 3rem + 2.5vw, 5rem); /* desktop = py-20, phone = py-16 */
+  --spacing-section-sm: clamp(3rem, 2.25rem + 2vw, 4rem); /* desktop = py-16 */
+  --spacing-stack: clamp(1.5rem, 1rem + 2vw, 2.5rem); /* desktop = mt-10 */
+  --spacing-grid: clamp(1.25rem, 1rem + 1vw, 1.75rem); /* desktop = gap-7 */
+}
+
+/* Endless slider: the track holds the items twice and moves by half its width. */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+[dir="rtl"] .animate-marquee {
+  animation-name: marquee-rtl;
+}
+@keyframes marquee-rtl {
+  to {
+    transform: translateX(50%);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ken-burns {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Public website: no visible scrollbars (scrolling by wheel, touch and keyboard still works).
+   The admin keeps normal scrollbars – its wide tables need them. */
+html[data-site="public"],
+html[data-site="public"] * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html[data-site="public"]::-webkit-scrollbar,
+html[data-site="public"] *::-webkit-scrollbar {
+  display: none;
+}
+
+/*
+ * Design background (public site): warm ivory paper with a faint grain, pencil-line palm fronds in the corners of
+ * light bands and dark leaf silhouettes on the forest-green bands. Pure CSS/SVG, purely decorative.
+ */
+html[data-site="public"] {
+  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .34 0 0 0 0 .22 .16 0 0 0 -.04'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");
+  --frond-line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 320' fill='none' stroke='%232f5240' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M318 4Q160 80 52 316' fill='none'/%3E%3Cpath d='M305 11Q291 31 293 48' fill='none'/%3E%3Cpath d='M305 11Q283 -0 277 -17' fill='none'/%3E%3Cpath d='M292 18Q277 41 280 61' fill='none'/%3E%3Cpath d='M292 18Q266 6 258 -12' fill='none'/%3E%3Cpath d='M279 26Q263 53 267 75' fill='none'/%3E%3Cpath d='M279 26Q250 13 240 -7' fill='none'/%3E%3Cpath d='M267 34Q250 64 255 89' fill='none'/%3E%3Cpath d='M267 34Q234 22 222 -1' fill='none'/%3E%3Cpath d='M254 43Q237 76 244 103' fill='none'/%3E%3Cpath d='M254 43Q218 31 205 7' fill='none'/%3E%3Cpath d='M242 52Q225 89 234 117' fill='none'/%3E%3Cpath d='M242 52Q203 41 188 16' fill='none'/%3E%3Cpath d='M230 62Q214 101 224 130' fill='none'/%3E%3Cpath d='M230 62Q189 51 172 26' fill='none'/%3E%3Cpath d='M218 72Q203 114 214 144' fill='none'/%3E%3Cpath d='M218 72Q175 63 156 37' fill='none'/%3E%3Cpath d='M207 84Q192 126 204 157' fill='none'/%3E%3Cpath d='M207 84Q162 75 142 50' fill='none'/%3E%3Cpath d='M195 95Q182 139 195 169' fill='none'/%3E%3Cpath d='M195 95Q150 88 129 63' fill='none'/%3E%3Cpath d='M184 107Q172 151 186 181' fill='none'/%3E%3Cpath d='M184 107Q138 102 116 77' fill='none'/%3E%3Cpath d='M172 120Q162 164 177 193' fill='none'/%3E%3Cpath d='M172 120Q128 116 105 92' fill='none'/%3E%3Cpath d='M162 133Q152 176 168 204' fill='none'/%3E%3Cpath d='M162 133Q118 130 95 108' fill='none'/%3E%3Cpath d='M151 147Q143 189 159 215' fill='none'/%3E%3Cpath d='M151 147Q108 146 86 125' fill='none'/%3E%3Cpath d='M140 162Q134 201 149 226' fill='none'/%3E%3Cpath d='M140 162Q100 161 78 142' fill='none'/%3E%3Cpath d='M130 176Q125 214 140 236' fill='none'/%3E%3Cpath d='M130 176Q92 177 71 159' fill='none'/%3E%3Cpath d='M119 192Q116 226 130 247' fill='none'/%3E%3Cpath d='M119 192Q85 193 65 178' fill='none'/%3E%3Cpath d='M109 208Q107 239 120 257' fill='none'/%3E%3Cpath d='M109 208Q78 210 60 196' fill='none'/%3E%3Cpath d='M99 225Q97 252 110 268' fill='none'/%3E%3Cpath d='M99 225Q72 227 56 215' fill='none'/%3E%3Cpath d='M89 242Q88 266 99 279' fill='none'/%3E%3Cpath d='M89 242Q66 244 51 234' fill='none'/%3E%3Cpath d='M80 260Q79 280 89 291' fill='none'/%3E%3Cpath d='M80 260Q59 262 47 254' fill='none'/%3E%3Cpath d='M70 278Q70 298 80 310' fill='none'/%3E%3Cpath d='M70 278Q50 281 37 273' fill='none'/%3E%3Cpath d='M61 297Q62 317 72 328' fill='none'/%3E%3Cpath d='M61 297Q41 300 28 292' fill='none'/%3E%3Cpath d='M318 40Q230 120 200 300' fill='none'/%3E%3Cpath d='M307 50Q301 66 306 77' fill='none'/%3E%3Cpath d='M307 50Q291 49 283 40' fill='none'/%3E%3Cpath d='M297 62Q291 80 297 93' fill='none'/%3E%3Cpath d='M297 62Q277 61 267 51' fill='none'/%3E%3Cpath d='M287 74Q281 95 289 110' fill='none'/%3E%3Cpath d='M287 74Q264 74 252 63' fill='none'/%3E%3Cpath d='M278 86Q273 111 282 127' fill='none'/%3E%3Cpath d='M278 86Q253 88 238 76' fill='none'/%3E%3Cpath d='M269 100Q265 126 275 143' fill='none'/%3E%3Cpath d='M269 100Q242 103 226 91' fill='none'/%3E%3Cpath d='M260 114Q257 142 269 159' fill='none'/%3E%3Cpath d='M260 114Q232 118 215 107' fill='none'/%3E%3Cpath d='M252 129Q251 158 263 174' fill='none'/%3E%3Cpath d='M252 129Q224 135 206 124' fill='none'/%3E%3Cpath d='M244 145Q244 173 257 188' fill='none'/%3E%3Cpath d='M244 145Q217 152 199 142' fill='none'/%3E%3Cpath d='M237 162Q238 189 251 203' fill='none'/%3E%3Cpath d='M237 162Q212 169 194 161' fill='none'/%3E%3Cpath d='M231 179Q232 204 245 217' fill='none'/%3E%3Cpath d='M231 179Q207 187 190 180' fill='none'/%3E%3Cpath d='M224 197Q227 220 239 231' fill='none'/%3E%3Cpath d='M224 197Q203 205 188 199' fill='none'/%3E%3Cpath d='M219 216Q221 235 232 245' fill='none'/%3E%3Cpath d='M219 216Q201 224 187 219' fill='none'/%3E%3Cpath d='M213 236Q216 252 225 259' fill='none'/%3E%3Cpath d='M213 236Q199 243 188 239' fill='none'/%3E%3Cpath d='M208 257Q211 269 218 275' fill='none'/%3E%3Cpath d='M208 257Q197 262 188 260' fill='none'/%3E%3Cpath d='M204 278Q207 290 214 296' fill='none'/%3E%3Cpath d='M204 278Q193 284 184 282' fill='none'/%3E%3C/svg%3E");
+  --frond-solid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 320' fill='%2304170f' stroke='%2304170f' stroke-width='2'%3E%3Cpath d='M318 4Q160 80 52 316' fill='none'/%3E%3Cpath d='M305 11Q291 31 293 48Q303 33 305 11Z'/%3E%3Cpath d='M305 11Q283 -0 277 -17Q292 -8 305 11Z'/%3E%3Cpath d='M292 18Q277 41 280 61Q291 44 292 18Z'/%3E%3Cpath d='M292 18Q266 6 258 -12Q277 -4 292 18Z'/%3E%3Cpath d='M279 26Q263 53 267 75Q279 55 279 26Z'/%3E%3Cpath d='M279 26Q250 13 240 -7Q261 2 279 26Z'/%3E%3Cpath d='M267 34Q250 64 255 89Q267 66 267 34Z'/%3E%3Cpath d='M267 34Q234 22 222 -1Q246 9 267 34Z'/%3E%3Cpath d='M254 43Q237 76 244 103Q256 78 254 43Z'/%3E%3Cpath d='M254 43Q218 31 205 7Q231 16 254 43Z'/%3E%3Cpath d='M242 52Q225 89 234 117Q246 90 242 52Z'/%3E%3Cpath d='M242 52Q203 41 188 16Q216 25 242 52Z'/%3E%3Cpath d='M230 62Q214 101 224 130Q235 101 230 62Z'/%3E%3Cpath d='M230 62Q189 51 172 26Q201 34 230 62Z'/%3E%3Cpath d='M218 72Q203 114 214 144Q225 113 218 72Z'/%3E%3Cpath d='M218 72Q175 63 156 37Q188 45 218 72Z'/%3E%3Cpath d='M207 84Q192 126 204 157Q215 125 207 84Z'/%3E%3Cpath d='M207 84Q162 75 142 50Q174 56 207 84Z'/%3E%3Cpath d='M195 95Q182 139 195 169Q204 137 195 95Z'/%3E%3Cpath d='M195 95Q150 88 129 63Q161 68 195 95Z'/%3E%3Cpath d='M184 107Q172 151 186 181Q194 149 184 107Z'/%3E%3Cpath d='M184 107Q138 102 116 77Q149 82 184 107Z'/%3E%3Cpath d='M172 120Q162 164 177 193Q184 161 172 120Z'/%3E%3Cpath d='M172 120Q128 116 105 92Q138 96 172 120Z'/%3E%3Cpath d='M162 133Q152 176 168 204Q174 172 162 133Z'/%3E%3Cpath d='M162 133Q118 130 95 108Q127 111 162 133Z'/%3E%3Cpath d='M151 147Q143 189 159 215Q164 184 151 147Z'/%3E%3Cpath d='M151 147Q108 146 86 125Q117 126 151 147Z'/%3E%3Cpath d='M140 162Q134 201 149 226Q153 197 140 162Z'/%3E%3Cpath d='M140 162Q100 161 78 142Q108 143 140 162Z'/%3E%3Cpath d='M130 176Q125 214 140 236Q143 209 130 176Z'/%3E%3Cpath d='M130 176Q92 177 71 159Q99 159 130 176Z'/%3E%3Cpath d='M119 192Q116 226 130 247Q132 222 119 192Z'/%3E%3Cpath d='M119 192Q85 193 65 178Q91 177 119 192Z'/%3E%3Cpath d='M109 208Q107 239 120 257Q121 234 109 208Z'/%3E%3Cpath d='M109 208Q78 210 60 196Q83 195 109 208Z'/%3E%3Cpath d='M99 225Q97 252 110 268Q111 248 99 225Z'/%3E%3Cpath d='M99 225Q72 227 56 215Q76 214 99 225Z'/%3E%3Cpath d='M89 242Q88 266 99 279Q100 262 89 242Z'/%3E%3Cpath d='M89 242Q66 244 51 234Q69 233 89 242Z'/%3E%3Cpath d='M80 260Q79 280 89 291Q89 276 80 260Z'/%3E%3Cpath d='M80 260Q59 262 47 254Q62 252 80 260Z'/%3E%3Cpath d='M70 278Q70 298 80 310Q80 295 70 278Z'/%3E%3Cpath d='M70 278Q50 281 37 273Q52 271 70 278Z'/%3E%3Cpath d='M61 297Q62 317 72 328Q71 313 61 297Z'/%3E%3Cpath d='M61 297Q41 300 28 292Q43 290 61 297Z'/%3E%3Cpath d='M318 40Q230 120 200 300' fill='none'/%3E%3Cpath d='M307 50Q301 66 306 77Q310 65 307 50Z'/%3E%3Cpath d='M307 50Q291 49 283 40Q295 41 307 50Z'/%3E%3Cpath d='M297 62Q291 80 297 93Q301 80 297 62Z'/%3E%3Cpath d='M297 62Q277 61 267 51Q281 52 297 62Z'/%3E%3Cpath d='M287 74Q281 95 289 110Q293 94 287 74Z'/%3E%3Cpath d='M287 74Q264 74 252 63Q269 63 287 74Z'/%3E%3Cpath d='M278 86Q273 111 282 127Q285 109 278 86Z'/%3E%3Cpath d='M278 86Q253 88 238 76Q257 76 278 86Z'/%3E%3Cpath d='M269 100Q265 126 275 143Q278 123 269 100Z'/%3E%3Cpath d='M269 100Q242 103 226 91Q246 90 269 100Z'/%3E%3Cpath d='M260 114Q257 142 269 159Q271 138 260 114Z'/%3E%3Cpath d='M260 114Q232 118 215 107Q236 105 260 114Z'/%3E%3Cpath d='M252 129Q251 158 263 174Q264 153 252 129Z'/%3E%3Cpath d='M252 129Q224 135 206 124Q227 121 252 129Z'/%3E%3Cpath d='M244 145Q244 173 257 188Q257 168 244 145Z'/%3E%3Cpath d='M244 145Q217 152 199 142Q219 138 244 145Z'/%3E%3Cpath d='M237 162Q238 189 251 203Q250 183 237 162Z'/%3E%3Cpath d='M237 162Q212 169 194 161Q213 156 237 162Z'/%3E%3Cpath d='M231 179Q232 204 245 217Q244 199 231 179Z'/%3E%3Cpath d='M231 179Q207 187 190 180Q208 174 231 179Z'/%3E%3Cpath d='M224 197Q227 220 239 231Q237 214 224 197Z'/%3E%3Cpath d='M224 197Q203 205 188 199Q204 194 224 197Z'/%3E%3Cpath d='M219 216Q221 235 232 245Q230 231 219 216Z'/%3E%3Cpath d='M219 216Q201 224 187 219Q201 214 219 216Z'/%3E%3Cpath d='M213 236Q216 252 225 259Q223 248 213 236Z'/%3E%3Cpath d='M213 236Q199 243 188 239Q198 234 213 236Z'/%3E%3Cpath d='M208 257Q211 269 218 275Q216 266 208 257Z'/%3E%3Cpath d='M208 257Q197 262 188 260Q196 256 208 257Z'/%3E%3Cpath d='M204 278Q207 290 214 296Q212 287 204 278Z'/%3E%3Cpath d='M204 278Q193 284 184 282Q192 277 204 278Z'/%3E%3C/svg%3E");
+}
+html[data-site="public"] body,
+html[data-site="public"] main section.bg-sand-50,
+html[data-site="public"] main section.bg-sand-100 {
+  background-image: var(--paper-grain);
+  background-size: 220px 220px;
+}
+html[data-site="public"] main section:is(.bg-sand-50, .bg-sand-100, .bg-forest-800, .bg-forest-900, .bg-forest-950) {
+  position: relative;
+  isolation: isolate;
+}
+html[data-site="public"] main section:is(.bg-sand-50, .bg-sand-100, .bg-forest-800, .bg-forest-900, .bg-forest-950)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  /* Physical top/right, not inline-end: decorations do not mirror in RTL, so Arabic shows the frond exactly like English */
+  top: 0;
+  right: 0;
+  width: clamp(11rem, 26vw, 22rem);
+  aspect-ratio: 1;
+  pointer-events: none;
+  background: var(--frond-line) no-repeat top right / contain;
+  opacity: 0.2;
+}
+/* Dark mode: no paper grain, and the line-drawn fronds are drawn light instead of dark green. */
+html[data-site="public"][data-theme="dark"] body,
+html[data-site="public"][data-theme="dark"] main section:is(.bg-sand-50, .bg-sand-100) {
+  background-image: none;
+}
+html[data-site="public"][data-theme="dark"] main section:is(.bg-sand-50, .bg-sand-100)::before {
+  filter: invert(1);
+  opacity: 0.08;
+}
+
+/* A fixed utility control must never cover a mobile form field or submit action. Form pages already
+   provide their own contact actions, so the two floating controls stay out of the small-screen flow. */
+@media (max-width: 639px) {
+  html[data-site="public"] body:has(form) [data-testid="currency-toggle"],
+  html[data-site="public"] body:has(form) [data-testid="whatsapp-float"],
+  /* The reels player has its own buttons on the right edge of each video */
+  html[data-site="public"] body:has([data-reels]) [data-testid="currency-toggle"],
+  html[data-site="public"] body:has([data-reels]) [data-testid="whatsapp-float"] {
+    display: none;
+  }
+}
+
+/* AI-generated fallback images carry a visible label so they are never mistaken for real tour/vehicle photos. */
+[data-illustrative]::after {
+  content: var(--illustrative-label, "Illustrative image");
+  position: absolute;
+  inset-block-end: 0.5rem;
+  inset-inline-end: 0.5rem;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: 9999px;
+  background: rgb(6 38 27 / 0.7);
+  padding: 0.2rem 0.55rem;
+  font-size: 0.625rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: rgb(255 255 255 / 0.9);
+}
+/* Tall tour cards have their text at the bottom, so the label sits in the top corner */
+.tall-tour-card [data-illustrative]::after {
+  inset-block-start: 1rem;
+  inset-block-end: auto;
+  inset-inline-end: 1rem;
+}
+[data-illustrative="top"]::after {
+  inset-block-start: 6rem;
+  inset-block-end: auto;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-sand-50);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+  /* Long single words (Tamil, German, Russian …) wrap instead of pushing the layout wider than the screen. */
+  h1,
+  h2,
+  h3,
+  h4,
+  label,
+  dt,
+  dd {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+  :focus-visible {
+    outline: 2px solid var(--brand-accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--color-gold-200);
+    color: var(--color-forest-900);
+  }
+  /* Arabic & Indic scripts read better without the Latin display face */
+  html[lang="ar"] h1,
+  html[lang="ar"] h2,
+  html[lang="ar"] h3,
+  html[lang="si"] h1,
+  html[lang="si"] h2,
+  html[lang="si"] h3,
+  html[lang="ta"] h1,
+  html[lang="ta"] h2,
+  html[lang="ta"] h3,
+  html[lang="hi"] h1,
+  html[lang="hi"] h2,
+  html[lang="hi"] h3 {
+    font-family: var(--font-sans);
+    letter-spacing: 0;
+  }
+  /* Tamil/Sinhala/Hindi glyphs are taller than Latin, so tight leading makes wrapped lines overlap.
+     !important in the base layer outranks the leading-* / text-* utilities. */
+  html:is([lang="ta"], [lang="si"], [lang="hi"]) :is(h1, h2, h3, h4),
+  html:is([lang="ta"], [lang="si"], [lang="hi"])
+    :is(.leading-none, .leading-tight, .leading-snug, [class*="leading-["]) {
+    line-height: 1.45 !important;
+  }
+  html:is([lang="ta"], [lang="si"], [lang="hi"]) .eyebrow {
+    letter-spacing: 0.05em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Tailor-made photo: the wavy edge is cut out of the photo (mask) instead of painted over it,
+   so the section background – paper grain in light mode, plain in dark – shows through and always matches. */
+@utility tailor-photo-mask {
+  --edge: 2.5rem;
+  mask-image: linear-gradient(#000, #000), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath opacity='.55' d='M0 0V54C92 44 160 66 250 60s162-34 256-30 168 38 266 36 172-40 270-38 152 32 236 30 110-20 162-18V0Z'/%3E%3Cpath d='M0 0V38C70 30 130 52 214 46s150-30 236-26 150 34 246 32 168-36 262-34 160 30 250 28 120-22 182-20 54 10 50 10V0Z'/%3E%3C/svg%3E");
+  mask-size: 100% calc(100% - var(--edge) + 1px), 100% var(--edge);
+  mask-position: top, bottom;
+  mask-repeat: no-repeat;
+  @variant sm {
+    --edge: 3.5rem;
+  }
+  @variant lg {
+    --edge: 2.5rem;
+    mask-image: linear-gradient(#000, #000), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 800' preserveAspectRatio='none'%3E%3Cpath d='M0 0H38C22 70 46 130 30 200s-30 120-8 200 28 130 8 200-18 140 8 200H0Z'/%3E%3C/svg%3E");
+    mask-size: calc(100% - var(--edge) + 1px) 100%, var(--edge) 100%;
+    mask-position: left, right;
+    &:where([dir="rtl"], [dir="rtl"] *) {
+      mask-image: linear-gradient(#000, #000), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 800' preserveAspectRatio='none'%3E%3Cg transform='translate%2864 0%29 scale%28-1 1%29'%3E%3Cpath d='M0 0H38C22 70 46 130 30 200s-30 120-8 200 28 130 8 200-18 140 8 200H0Z'/%3E%3C/g%3E%3C/svg%3E");
+      mask-position: right, left;
+    }
+  }
+  @variant xl {
+    --edge: 4rem;
+  }
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+  @media (width >= 640px) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-gold-600);
+}
+
+/* Long-form CMS content (Markdown) */
+@utility prose-cms {
+  color: var(--color-ink);
+  line-height: 1.8;
+  font-size: 1rem;
+  & > * + * {
+    margin-top: 1.1em;
+  }
+  & h2 {
+    font-size: 1.6rem;
+    line-height: 1.25;
+    margin-top: 2em;
+    color: var(--color-heading);
+  }
+  & h3 {
+    font-size: 1.25rem;
+    margin-top: 1.6em;
+    color: var(--color-heading);
+  }
+  & a {
+    color: var(--color-forest-600);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  & ul {
+    list-style: disc;
+    padding-inline-start: 1.4em;
+  }
+  & ol {
+    list-style: decimal;
+    padding-inline-start: 1.4em;
+  }
+  & li + li {
+    margin-top: 0.35em;
+  }
+  & blockquote {
+    border-inline-start: 3px solid var(--brand-accent);
+    padding-inline-start: 1em;
+    font-style: italic;
+    color: var(--color-earth-700);
+  }
+  & img {
+    border-radius: 1rem;
+  }
+  & table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95em;
+  }
+  & th,
+  & td {
+    border-bottom: 1px solid var(--color-sand-200);
+    padding: 0.5em;
+    text-align: start;
+  }
+}
+
+/* Editorial pacing and restrained reveals for CMS-driven public sections. */
+.page-banner {
+  isolation: isolate;
+}
+
+.section-shell {
+  position: relative;
+  scroll-margin-top: 6rem;
+}
+
+/* Jumping to an anchor (#id) leaves room for the fixed header, so it does not cover the heading.
+   Header + 16px: 64px header -> 5rem, 80px header from xl (80rem = 1280px) -> 6rem.
+   Keep in sync with the header height in components/site/SiteHeader.tsx.
+   :where() has no specificity, so sections with their own scroll-mt-* class keep their value. */
+:where(html[data-site="public"] [id]) {
+  scroll-margin-top: 5rem;
+}
+@media (width >= 80rem) {
+  :where(html[data-site="public"] [id]) {
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* ── Scroll reveals ─────────────────────────────────────────────────────────────────────────────────
+   `data-scroll-reveal` hides an element until ScrollReveal adds `.is-visible`. Only active once
+   `html.motion-ready` is set (JS ran); without JS or with reduced motion everything stays visible.
+   Variants are the attribute value (see RevealVariant in lib/reveal.ts). Knobs:
+     --reveal-delay     stagger before the transition (ms)        --reveal-distance  slide distance
+     --reveal-duration  transition length (ms)                    --reveal-easing    timing function
+   Sections rise in with a slight 3D tilt (the bottom edge leans back, then stands up). */
+html.motion-ready [data-scroll-reveal]:not(.is-visible) {
+  opacity: 0;
+  transform: perspective(1600px) translateY(var(--reveal-distance, 28px)) rotateX(5deg);
+}
+
+[data-scroll-reveal] {
+  /* Timing + geometry knobs shared by every variant. */
+  --reveal-delay: 0ms;
+  --reveal-duration: 900ms;
+  --reveal-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --reveal-distance: 28px;
+  --reveal-scale: 0.94;
+  --reveal-blur: 12px;
+  --reveal-rotate: 8deg;
+  transform-origin: 50% 100%;
+  transition:
+    opacity calc(var(--reveal-duration) * 0.78) var(--reveal-easing),
+    transform var(--reveal-duration) var(--reveal-easing),
+    filter var(--reveal-duration) var(--reveal-easing),
+    clip-path var(--reveal-duration) var(--reveal-easing);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* Opacity + transform are promoted while animating; released once visible. */
+html.motion-ready [data-scroll-reveal]:not(.is-visible) {
+  will-change: opacity, transform;
+}
+
+/* 3-column card grids: a last card alone in its row sits in the middle column instead of on the left. */
+@media (width >= 64rem) {
+  .grid-center-last > :last-child:nth-child(3n + 1) {
+    grid-column-start: 2;
+  }
+  /* Two cards in the last row: move both half a column (plus half the ~28px gap) towards the middle */
+  .grid-center-last > :nth-last-child(2):nth-child(3n + 1),
+  .grid-center-last > :last-child:nth-child(3n + 2) {
+    position: relative;
+    inset-inline-start: calc(50% + 0.875rem);
+  }
+}
+
+/* Depth photos (CmsImage `depth`): the photo is a little bigger than its frame and drifts by --depth-y while
+   scrolling (set by components/ui/DepthScroll.tsx), so it looks further away than the card. Hover still zooms. */
+html.depth-ready [data-depth-img] > img {
+  scale: 1.14;
+  translate: 0 var(--depth-y, 0px);
+  transition: scale 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: translate;
+}
+html.depth-ready .group:hover [data-depth-img] > img {
+  scale: 1.2;
+}
+
+/* Cards (data-scroll-reveal="3d", set by reveal3d() in lib/reveal.ts) tip up from lying back, one after another
+   in each row. */
+html.motion-ready [data-scroll-reveal="3d"]:not(.is-visible) {
+  opacity: 0;
+  transform: perspective(1100px) translateY(56px) rotateX(22deg) scale(0.94);
+}
+
+[data-scroll-reveal="3d"] {
+  transition: opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 1000ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* ── Reveal variants (data-scroll-reveal="…"). Specificity beats the base rise; `.is-visible` resets. ── */
+
+/* Explicit rise + fade. */
+html.motion-ready [data-scroll-reveal="rise"]:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(var(--reveal-distance, 28px));
+}
+/* Opacity only. */
+html.motion-ready [data-scroll-reveal="fade"]:not(.is-visible) {
+  opacity: 0;
+  transform: none;
+}
+/* Slide down from above. */
+html.motion-ready [data-scroll-reveal="drop"]:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(calc(var(--reveal-distance, 28px) * -1));
+}
+/* Slide in from the left. */
+html.motion-ready [data-scroll-reveal="left"]:not(.is-visible) {
+  opacity: 0;
+  transform: translateX(calc(var(--reveal-distance, 28px) * -1));
+}
+/* Slide in from the right. */
+html.motion-ready [data-scroll-reveal="right"]:not(.is-visible) {
+  opacity: 0;
+  transform: translateX(var(--reveal-distance, 28px));
+}
+/* Grow from 94%. */
+html.motion-ready [data-scroll-reveal="scale"]:not(.is-visible) {
+  opacity: 0;
+  transform: scale(var(--reveal-scale, 0.94));
+}
+/* Shrink from 106% into place. */
+html.motion-ready [data-scroll-reveal="zoom"]:not(.is-visible) {
+  opacity: 0;
+  transform: scale(1.06);
+}
+/* Un-blur + slide up. */
+html.motion-ready [data-scroll-reveal="blur"]:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(calc(var(--reveal-distance, 28px) * 0.5));
+  filter: blur(var(--reveal-blur, 12px));
+}
+/* 3D flip in on the Y axis. */
+html.motion-ready [data-scroll-reveal="flip"]:not(.is-visible) {
+  opacity: 0;
+  transform: perspective(1200px) rotateY(var(--reveal-rotate, 8deg)) translateY(calc(var(--reveal-distance, 28px) * 0.5));
+  transform-origin: 50% 50%;
+}
+/* Small 3D swing in. */
+html.motion-ready [data-scroll-reveal="swing"]:not(.is-visible) {
+  opacity: 0;
+  transform: perspective(1200px) rotate(var(--reveal-rotate, 8deg)) scale(var(--reveal-scale, 0.94));
+}
+/* Wipe in from the inline-start edge. */
+html.motion-ready [data-scroll-reveal="clip"]:not(.is-visible) {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 100% 0 0);
+}
+html[dir="rtl"].motion-ready [data-scroll-reveal="clip"]:not(.is-visible),
+[dir="rtl"].motion-ready [data-scroll-reveal="clip"]:not(.is-visible) {
+  clip-path: inset(0 0 0 100%);
+}
+/* Wipe in from the bottom (line / section reveal). */
+html.motion-ready [data-scroll-reveal="mask"]:not(.is-visible) {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 0 100% 0);
+}
+
+[data-scroll-reveal="clip"],
+[data-scroll-reveal="mask"] {
+  /* Clip-wipe variants don't fade; keep them crisp. */
+  transition:
+    transform var(--reveal-duration) var(--reveal-easing),
+    clip-path var(--reveal-duration) var(--reveal-easing);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+/* Animate `inset(...)` → `inset(0)`, never → `none`, so the wipe actually transitions. */
+[data-scroll-reveal="clip"].is-visible,
+[data-scroll-reveal="mask"].is-visible {
+  clip-path: inset(0 0 0 0);
+}
+
+[data-scroll-reveal].is-visible {
+  opacity: 1;
+  /* "none", not translateY(0): any transform creates a stacking context, which would stop decorative foliage from
+     reaching over the edge into the next section. */
+  transform: none;
+  filter: none;
+  clip-path: none;
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-reveal],
+  html.motion-ready [data-scroll-reveal]:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    clip-path: none;
+    transition: none;
+    will-change: auto;
+  }
+}
+
+/* Destination pages. The reference palette (gold / magenta accent / ink / muted / soft) is mapped onto the
+   existing brand tokens, so Admin → Branding colours still apply. The accent dot uses the brand accent. */
+:root {
+  --gold: var(--brand-accent);
+  --magenta: var(--brand-accent);
+  --ink: #17201b;
+  --muted: #5d6b63;
+  --soft: #faf6ec;
+}
+
+.dest-dot {
+  display: inline-block;
+  width: 0.4375rem;
+  height: 0.4375rem;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background: var(--magenta);
+}
+
+.dest-card {
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+.dest-card:hover,
+.dest-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+}
+@media (prefers-reduced-motion: reduce) {
+  .dest-card:hover,
+  .dest-card:focus-within {
+    transform: none;
+  }
+}
+
+/* Christmas bells beside the header logo (components/site/ChristmasBells.tsx) */
+@keyframes bell-swing {
+  0%, 100% { transform: rotate(8deg); }
+  50% { transform: rotate(-8deg); }
+}
+.bell-swing {
+  transform-origin: 50% 12px;
+  animation: bell-swing 2.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bell-swing { animation: none; }
+}
+
+/* Hanging Christmas balls on the homepage (components/site/ChristmasOrnaments.tsx) */
+@keyframes ornament-sway {
+  0%, 100% { transform: rotate(4deg); }
+  50% { transform: rotate(-4deg); }
+}
+.ornament-sway {
+  transform-origin: 50% 0;
+  animation: ornament-sway 3.2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ornament-sway { animation: none; }
+}
+
+/* ───────────── Christmas (Admin → Theme → snow animation; html[data-festive]) ───────────── */
+
+/* Holly next to section headings, pops in when the section is lit */
+html[data-festive] [data-section]:not([data-section="hero"]) h2::after {
+  content: "";
+  display: inline-block;
+  width: 1.1em;
+  height: 0.8em;
+  margin-inline-start: 0.35em;
+  vertical-align: middle;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 30'%3E%3Cpath d='M22 16 q-10 -10 -20 -4 q5 1 4 5 q5 -2 6 3 q4 -4 10 -4z' fill='%231d6b3a'/%3E%3Cpath d='M22 16 q10 -10 20 -4 q-5 1 -4 5 q-5 -2 -6 3 q-4 -4 -10 -4z' fill='%2315803d'/%3E%3Ccircle cx='18' cy='14' r='3.4' fill='%23b91c1c'/%3E%3Ccircle cx='25' cy='13' r='3.4' fill='%23dc2626'/%3E%3Ccircle cx='21.5' cy='19' r='3.4' fill='%23ef4444'/%3E%3C/svg%3E") center / contain no-repeat;
+  transform: scale(0) rotate(-40deg);
+  transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s;
+}
+html[data-festive] [data-section][data-lit] h2::after {
+  transform: scale(1) rotate(0);
+}
+
+/* Santa's sleigh (ChristmasScrollDecor) */
+.xmas-sleigh {
+  transform: translateX(-460px);
+  animation: xmas-fly 7s linear forwards;
+}
+@keyframes xmas-fly {
+  0% { transform: translate(-460px, 40px) rotate(-4deg); }
+  50% { transform: translate(50vw, -20px) rotate(2deg); }
+  100% { transform: translate(calc(100vw + 40px), 10px) rotate(-3deg); }
+}
+
+/* Gift box (ChristmasScrollDecor) */
+.xmas-gift {
+  opacity: 0;
+  transform: translateY(30px) scale(0.6);
+  transition: opacity 0.4s, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.xmas-gift.is-open {
+  opacity: 1;
+  transform: none;
+}
+.xmas-gift-lid,
+.xmas-gift-sparkles {
+  transform-box: fill-box;
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s, opacity 0.4s 0.5s;
+}
+.xmas-gift-lid { transform-origin: 0 100%; }
+.xmas-gift-sparkles { opacity: 0; transform-origin: center; transform: scale(0.3); }
+.xmas-gift.is-open .xmas-gift-lid { transform: translate(-6px, -14px) rotate(-22deg); }
+.xmas-gift.is-open .xmas-gift-sparkles { opacity: 1; transform: scale(1); }
+
+/* Footer scene (ChristmasFooterScene) */
+.xmas-star { animation: xmas-twinkle 1.8s ease-in-out infinite alternate; }
+.xmas-bulb { animation: xmas-twinkle 0.9s ease-in-out infinite alternate; }
+.xmas-sky-sleigh {
+  pointer-events: none;
+  animation: xmas-sky-fly 32s linear infinite;
+  animation-delay: -10s;
+  filter: saturate(0.72) drop-shadow(0 1px 3px rgb(190 211 235 / 0.18));
+}
+@keyframes xmas-sky-fly {
+  0% { transform: translate(-440px, 30px) rotate(-6deg); }
+  25% { transform: translate(22vw, -6px) rotate(-2deg); }
+  50% { transform: translate(50vw, 8px) rotate(2deg); }
+  75% { transform: translate(76vw, -10px) rotate(-3deg); }
+  100% { transform: translate(calc(100vw + 40px), -30px) rotate(-6deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-star, .xmas-bulb, .xmas-sky-sleigh {
+    animation: none !important;
+  }
+  html[data-festive] [data-section] h2::after { transition: none; }
+  .xmas-sky-sleigh { transform: translate(55vw, 0); }
+}
+
+/* Safety net: decorations must never make the page wider than the screen (mobile crop). clip keeps sticky working. */
+html[data-festive],
+html[data-festive] body {
+  overflow-x: clip;
+}
+
+/* Galloping reindeer legs (ChristmasSleigh): each leg pivots at its hip (top of the leg) */
+.xmas-leg-front,
+.xmas-leg-back {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: xmas-gallop-front 0.55s ease-in-out infinite;
+}
+.xmas-leg-back { animation-name: xmas-gallop-back; }
+@keyframes xmas-gallop-front {
+  0%, 100% { transform: rotate(-55deg); }
+  50% { transform: rotate(25deg); }
+}
+@keyframes xmas-gallop-back {
+  0%, 100% { transform: rotate(45deg); }
+  50% { transform: rotate(-30deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xmas-leg-front { animation: none; transform: rotate(-40deg); }
+  .xmas-leg-back { animation: none; transform: rotate(35deg); }
+}
+
+/* The landscape stays still; four registered poses animate the harnessed team. */
+.xmas-footer-flight {
+  pointer-events: none;
+  animation: xmas-footer-crossing 28s linear infinite;
+  animation-delay: -7s;
+  will-change: transform;
+}
+.xmas-svg-team-still { display: none; }
+@keyframes xmas-footer-crossing {
+  from { transform: translateX(-320px); }
+  to { transform: translateX(calc(100vw + 20px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xmas-footer-flight { animation: none; transform: translateX(12vw); will-change: auto; }
+  .xmas-svg-team-motion { display: none; }
+  .xmas-svg-team-still { display: block; }
+}
+
+/* -- Scroll progress (components/ui/ScrollProgress.tsx) -------------------------------------------
+   --scroll-progress (0 ? 1) is written by JS on <html> for the whole page, on the bar, and on any
+   [data-scroll-progress] element for its own travel through the viewport. Fixed bar pinned to the top. */
+.scroll-progress {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 60;
+  height: 3px;
+  pointer-events: none;
+  background: transparent;
+  /* Keep the bar visually on top of the sticky header's bottom edge. */
+}
+.scroll-progress-bar {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transform: scaleX(var(--scroll-progress, 0));
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--brand-accent, #c9a227), var(--color-gold-500, #d8b24a));
+  will-change: transform;
+}
+[dir="rtl"] .scroll-progress-bar {
+  transform-origin: 100% 50%;
+}
+
+/* Scroll-linked helpers: applied only when motion is welcome. --scroll-progress comes from ScrollProgress. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-scroll-progress] {
+    --scroll-progress: 0;
+  }
+  /* Fade a fixed/sticky element in as the page scrolls. */
+  .scroll-fade-in { opacity: var(--scroll-progress, 1); }
+  /* Grow/shrink an element with scroll. */
+  .scroll-scale { scale: calc(0.9 + 0.1 * var(--scroll-progress, 1)); }
+  /* Parallax a decorative element against the scroll. */
+  .scroll-shift-y { translate: 0 calc((0.5 - var(--scroll-progress, 0.5)) * var(--scroll-shift, 40px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress { display: none; }
+}
