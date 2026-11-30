@@ -172,6 +172,7 @@ export async function createTailorMadeEnquiry(input: AnyRecord) {
       ["Days", durationDays],
       ["Adults", enquiry.travelers?.adults],
       ["Children", enquiry.travelers?.children],
+      ["Children's ages", enquiry.travelers?.childAges],
       ["Requirements", enquiry.additionalRequirements],
     ],
   );
