@@ -112,6 +112,8 @@ export const siteSettingsUpdate = z
         tables: z.array(z.object({ origin: shortText(120).min(1), rows: z.array(transferRateRow).max(80) })).max(40),
       })
       .partial(),
+    /** Extra social / profile links beyond the fixed networks (e.g. WhatsApp channel, Threads, Google). */
+    socialLinks: z.array(z.object({ name: shortText(60).min(1), url: httpUrl, icon: mediaAsset })).max(20),
     partners: z.array(z.object({ name: shortText(120).min(1), url: httpUrl.optional(), logo: mediaAsset })).max(20),
     team: z
       .object({

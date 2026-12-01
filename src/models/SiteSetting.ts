@@ -33,6 +33,16 @@ const partnerSchema = new Schema(
   { _id: false },
 );
 
+/** Extra social link added by admin (name + URL + optional icon image). */
+const socialLinkSchema = new Schema(
+  {
+    name: { type: String, trim: true, required: true },
+    url: { type: String, trim: true, required: true },
+    icon: mediaAssetSchema,
+  },
+  { _id: false },
+);
+
 /** One person on the "Our team" section (drivers, guides, owner …). */
 const teamMemberSchema = new Schema(
   {
@@ -113,6 +123,7 @@ const siteSettingSchema = new Schema(
         default: [],
       },
     },
+    socialLinks: { type: [socialLinkSchema], default: [] },
     partners: { type: [partnerSchema], default: [] },
     /** "Our team" section: member cards plus free group/team photos. Array order = display order. */
     team: {
