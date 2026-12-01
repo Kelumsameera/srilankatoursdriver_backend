@@ -21,6 +21,7 @@ export const SECTION_TYPES = [
   "contact",
   "offer",
   "team",
+  "registration",
 ] as const;
 export type SectionType = (typeof SECTION_TYPES)[number];
 
