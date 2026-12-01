@@ -125,6 +125,13 @@ const siteSettingSchema = new Schema(
     },
     socialLinks: { type: [socialLinkSchema], default: [] },
     partners: { type: [partnerSchema], default: [] },
+    registration: {
+      enabled: { type: Boolean, default: false },
+      title: { type: String, trim: true, default: "" },
+      text: { type: String, trim: true, default: "" },
+      registrationNumber: { type: String, trim: true, default: "" },
+      certificate: mediaAssetSchema,
+    },
     /** "Our team" section: member cards plus free group/team photos. Array order = display order. */
     team: {
       enabled: { type: Boolean, default: true },

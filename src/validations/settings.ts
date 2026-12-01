@@ -136,6 +136,16 @@ export const siteSettingsUpdate = z
         images: z.array(mediaAsset.unwrap().unwrap()).max(30),
       })
       .partial(),
+    /** Company registration certificate shown at the bottom of the homepage. */
+    registration: z
+      .object({
+        enabled: z.boolean(),
+        title: shortText(120),
+        text: shortText(2000),
+        registrationNumber: shortText(120),
+        certificate: mediaAsset,
+      })
+      .partial(),
     maintenanceMode: z.boolean(),
   })
   .partial();
