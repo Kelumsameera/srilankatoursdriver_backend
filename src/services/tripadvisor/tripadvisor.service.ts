@@ -9,10 +9,10 @@ export type { TripAdvisorReview, TripAdvisorSummary } from "./tripadvisor.mapper
  * configured it returns `configured: false` and the frontend shows a link to the profile.
  * Docs: https://tripadvisor-content-api.readme.io/
  * The free tier is 5,000 calls/month and /reviews returns at most 5 reviews, so the result is
- * cached for 6 h (≈ 240 calls/month). After a failure (bad key, 429 quota, API down) we wait
+ * cached for 3 days (≈ 20 calls/month; Admin → API Settings has a Refresh button). After a failure (bad key, 429 quota, API down) we wait
  * 15 min before trying again and keep serving the last good data, or nothing (CMS reviews only).
  */
-const TTL_MS = 6 * 60 * 60 * 1000;
+const TTL_MS = 3 * 24 * 60 * 60 * 1000; // 3 days
 const RETRY_MS = 15 * 60 * 1000;
 let cache: { at: number; data: TripAdvisorSummary } | null = null;
 let failedAt = 0;
