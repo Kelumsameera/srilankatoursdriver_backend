@@ -55,6 +55,7 @@ adminRouter.get("/dashboard", can("dashboard:read"), system.dashboard);
 adminRouter.get("/analytics", can("analytics:read"), validate({ query: analyticsQuery }), analytics.overview);
 adminRouter.get("/activity-logs", can("activityLogs:read"), validate({ query: listQuery }), system.activityLogs);
 adminRouter.get("/system/integrations", can("system:read"), system.integrations);
+adminRouter.post("/system/tripadvisor/refresh", can("settings:update"), system.refreshTripAdvisor);
 adminRouter.post(
   "/preview-token",
   can("pages:read"),

@@ -5,7 +5,8 @@ import { getDashboardStats } from "../services/dashboard.service.js";
 import { isCloudinaryConfigured } from "../services/cloudinary/index.js";
 import { isEmailConfigured } from "../services/email/index.js";
 import { isTranslationConfigured } from "../services/translation/index.js";
-import { isTripAdvisorConfigured } from "../services/tripadvisor/tripadvisor.service.js";
+import { isTripAdvisorConfigured, refreshTripAdvisorSummary } from "../services/tripadvisor/tripadvisor.service.js";
+import { CACHE_TAGS, revalidateFrontend } from "../services/revalidate.service.js";
 import { PREVIEW_TOKEN_MINUTES, signPreviewToken } from "../services/auth.service.js";
 import { env } from "../config/env.js";
 import { ok } from "../utils/response.js";
@@ -53,4 +54,11 @@ export async function integrations(_req: Request, res: Response) {
 export async function previewToken(req: Request, res: Response) {
   const { slug } = req.validated?.body as { slug: string };
   return ok(res, { token: signPreviewToken(req.user!.id, slug), expiresInMinutes: PREVIEW_TOKEN_MINUTES });
+}
+
+/** Fetches TripAdvisor again now (skipping the 6 h cache) and clears the site's cached pages that show it. */
+export async function refreshTripAdvisor(_req: Request, res: Response) {
+  const data = await refreshTripAdvisorSummary();
+  revalidateFrontend(CACHE_TAGS.pages, CACHE_TAGS.reviews, CACHE_TAGS.settings);
+  return ok(res, { configured: data.configured, rating: data.rating ?? null, numReviews: data.numReviews ?? null, reviews: data.reviews.length });
 }

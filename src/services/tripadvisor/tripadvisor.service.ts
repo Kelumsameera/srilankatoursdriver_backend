@@ -51,3 +51,10 @@ export async function getTripAdvisorSummary(): Promise<TripAdvisorSummary> {
     return fallback;
   }
 }
+
+/** Admin "Refresh" button: drops the cache and any failure back-off, then fetches straight from TripAdvisor. */
+export async function refreshTripAdvisorSummary(): Promise<TripAdvisorSummary> {
+  cache = null;
+  failedAt = 0;
+  return getTripAdvisorSummary();
+}
